@@ -1,0 +1,162 @@
+{
+  "product_id": "magnesium",
+  "name": "NOW Magnesium Glycinate",
+  "strength_and_package_label": "100 мг элементарного магния в таблетке • 180 таблеток",
+  "programme_portion": [
+    "Дополнительный вариант на этапе восстановления.",
+    "В расчёте - 2-4 таблетки, 200-400 мг элементарного магния в сутки."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    52
+  ],
+  "product_url": "https://deliherb.ru/products/now-foods-magnesium-glycinate-180-tablets",
+  "label_url": "https://www.nowfoods.com/products/supplements/magnesium-glycinate-tablets",
+  "optional": true,
+  "optional_source": "catalogue_20261119 items.magnesium.optional",
+  "use_status": "optional_individual_need_and_label_check",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.magnesium",
+      "pages": [
+        52
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "magnesium_2",
+    "magnesium_4"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "magnesium_2",
+      "product_id": "magnesium",
+      "dose_descriptor": "100 мг элементарного магния",
+      "strength_amount_per_stock_unit_as_source": 100,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[49]",
+        "scenario_key": "magnesium_2"
+      },
+      "arithmetic_only": true,
+      "use_status": "optional_individual_need_and_label_check",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "magnesium_2",
+            "unit": "tablet",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "magnesium_2",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "60",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "60",
+            "packages_to_buy": 1,
+            "quantity_after_course": "120",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "magnesium_4",
+      "product_id": "magnesium",
+      "dose_descriptor": "100 мг элементарного магния",
+      "strength_amount_per_stock_unit_as_source": 100,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[50]",
+        "scenario_key": "magnesium_4"
+      },
+      "arithmetic_only": true,
+      "use_status": "optional_individual_need_and_label_check",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "magnesium_4",
+            "unit": "tablet",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "4",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "magnesium_4",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "4",
+                "intake_days": 30,
+                "total_quantity": "120"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "120",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "120",
+            "packages_to_buy": 1,
+            "quantity_after_course": "60",
+            "warnings": [],
+            "full_intake_days_per_package": 45
+          }
+        }
+      ],
+      "daily_quantity": "4",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

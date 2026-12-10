@@ -1,0 +1,105 @@
+{
+  "product_id": "p15",
+  "name": "Эспенэль mHerbs",
+  "strength_and_package_label": "Концентрат коры осины • банка с маркировкой 200 мл",
+  "programme_portion": [
+    "По 2,5 мл (половина мерной чайной ложки 5 мл) утром и вечером.",
+    "Утром после сбора, вечером через 30-60 минут после ужина. Запить водой.",
+    "Активный этап - 51 день."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Расчёт относится именно к банке 200 мл. Если продавец указывает только массу в граммах, объём и расход уточняют отдельно.",
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days."
+  ],
+  "source_catalogue_pages": [
+    17
+  ],
+  "product_url": "https://natgard.ru/espenel",
+  "label_url": "https://mherbs.ru/catalog/espenel",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p15.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p15",
+      "pages": [
+        17
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p15"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p15",
+      "product_id": "p15",
+      "dose_descriptor": "концентрат осины",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "200",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[17]",
+        "scenario_key": "p15"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p15",
+            "unit": "ml",
+            "package_quantity": "200",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "5",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "p15",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "5",
+                "intake_days": 51,
+                "total_quantity": "255"
+              }
+            ],
+            "package_quantity": "200",
+            "total_quantity": "255",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "255",
+            "packages_to_buy": 2,
+            "quantity_after_course": "145",
+            "warnings": [],
+            "full_intake_days_per_package": 40
+          }
+        }
+      ],
+      "daily_quantity": "5",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

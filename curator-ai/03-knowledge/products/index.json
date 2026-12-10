@@ -1,0 +1,686 @@
+{
+  "knowledge_checked_date": "2026-11-26",
+  "products": [
+    {
+      "product_id": "p6",
+      "name": "Solgar Artichoke Leaf Extract",
+      "strength_and_package_label": "300 мг экстракта листьев артишока / капсула • 60 капсул",
+      "aliases": [
+        "артишок"
+      ],
+      "path": "p6.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p7",
+      "name": "Nature’s Way Artichoke",
+      "strength_and_package_label": "300 мг артишока + 150 мг расторопши / капсула • 60 капсул",
+      "aliases": [
+        "артишок"
+      ],
+      "path": "p7.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p8",
+      "name": "NOW Ashwagandha",
+      "strength_and_package_label": "450 мг экстракта корня и листьев / капсула • 90 капсул",
+      "aliases": [
+        "ашваганда"
+      ],
+      "path": "p8.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p9",
+      "name": "Life Extension Optimized Ashwagandha",
+      "strength_and_package_label": "125 мг Sensoril / капсула • 60 капсул",
+      "aliases": [
+        "ашваганда"
+      ],
+      "path": "p9.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p10",
+      "name": "Swanson Full Spectrum Ashwagandha",
+      "strength_and_package_label": "450 мг корня / капсула • 100 капсул",
+      "aliases": [
+        "ашваганда"
+      ],
+      "path": "p10.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "chl500",
+      "name": "NOW Organic Chlorella",
+      "strength_and_package_label": "500 мг / таблетка • 200 таблеток",
+      "aliases": [
+        "хлорелла"
+      ],
+      "path": "chl500.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p4",
+      "name": "NOW Chlorella",
+      "strength_and_package_label": "1 000 мг / таблетка • 60 таблеток",
+      "aliases": [
+        "хлорелла"
+      ],
+      "path": "p4.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p5",
+      "name": "Sun Chlorella A",
+      "strength_and_package_label": "500 мг / таблетка • 600 таблеток",
+      "aliases": [
+        "хлорелла"
+      ],
+      "path": "p5.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "sun200",
+      "name": "Sun Chlorella A",
+      "strength_and_package_label": "200 мг / таблетка • 300 таблеток",
+      "aliases": [
+        "хлорелла"
+      ],
+      "path": "sun200.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p3",
+      "name": "NOW Sunflower Lecithin",
+      "strength_and_package_label": "1 200 мг лецитина / мягкая капсула • 100 капсул",
+      "aliases": [
+        "лецитин",
+        "лицетин"
+      ],
+      "path": "p3.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p2",
+      "name": "NOW Sunflower Lecithin Powder",
+      "strength_and_package_label": "Порошок • 454 г",
+      "aliases": [
+        "лецитин",
+        "лицетин"
+      ],
+      "path": "p2.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p11",
+      "name": "ALLMAX TUDCA",
+      "strength_and_package_label": "250 мг TUDCA + 27,5 мг холина / капсула • 60 капсул",
+      "aliases": [
+        "тудка",
+        "тутка"
+      ],
+      "path": "p11.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p12",
+      "name": "Nutricost TUDCA",
+      "strength_and_package_label": "На фото: 500 мг TUDCA / капсула • 30 капсул",
+      "aliases": [
+        "тудка",
+        "тутка"
+      ],
+      "path": "p12.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p14",
+      "name": "Сбор №68-а «Травы Кавказа»",
+      "strength_and_package_label": "Многокомпонентный травяной сбор • 200 г",
+      "aliases": [],
+      "path": "p14.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p15",
+      "name": "Эспенэль mHerbs",
+      "strength_and_package_label": "Концентрат коры осины • банка с маркировкой 200 мл",
+      "aliases": [
+        "кора осины",
+        "эспенэль"
+      ],
+      "path": "p15.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p16",
+      "name": "Масло чёрного тмина • Life Extension",
+      "strength_and_package_label": "500 мг масла чёрного тмина / капсула • 60 капсул",
+      "aliases": [],
+      "path": "p16.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p20",
+      "name": "NOW Green Black Walnut Wormwood Complex",
+      "strength_and_package_label": "Жидкий комплекс • 59 мл; 2 пипетки NOW = 1,6 мл",
+      "aliases": [
+        "комплекс с полынью",
+        "полынь",
+        "черный орех",
+        "чёрный орех"
+      ],
+      "path": "p20.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF05",
+        "CF07"
+      ]
+    },
+    {
+      "product_id": "p21",
+      "name": "BIORAY Artemisia & Clove",
+      "strength_and_package_label": "Жидкий комплекс • 59 мл; 26 капель = 1 мл",
+      "aliases": [
+        "BIORAY",
+        "артемизия",
+        "биорей"
+      ],
+      "path": "p21.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF01",
+        "CF02",
+        "CF07"
+      ]
+    },
+    {
+      "product_id": "p23",
+      "name": "Enzymedica Immune Defense Extra Strength",
+      "strength_and_package_label": "90 капсул • ферментный комплекс с Mucolase",
+      "aliases": [
+        "иммун дефенс"
+      ],
+      "path": "p23.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF11",
+        "CF12",
+        "CF14"
+      ]
+    },
+    {
+      "product_id": "p24",
+      "name": "Enzymedica Candidase",
+      "strength_and_package_label": "Обычная версия • 42 капсулы; целлюлаза + протеаза",
+      "aliases": [
+        "кандидаза"
+      ],
+      "path": "p24.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF08",
+        "CF09",
+        "CF14"
+      ]
+    },
+    {
+      "product_id": "p25",
+      "name": "Enzymedica Repair Gold",
+      "strength_and_package_label": "120 капсул • протеолитический ферментный комплекс",
+      "aliases": [
+        "репейр голд"
+      ],
+      "path": "p25.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF10",
+        "CF14"
+      ]
+    },
+    {
+      "product_id": "p29",
+      "name": "Probielle Bio - Пробиэль Био",
+      "strength_and_package_label": "10 млрд КОЕ / капсула • 325 мг • на фото 10 капсул",
+      "aliases": [
+        "пробиель",
+        "пробиотик",
+        "пробиэль"
+      ],
+      "path": "p29.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF15"
+      ]
+    },
+    {
+      "product_id": "p27",
+      "name": "DAIGO • 10 мл",
+      "strength_and_package_label": "30 саше по 10 мл",
+      "aliases": [
+        "дайга",
+        "дайго",
+        "метабиотик"
+      ],
+      "path": "p27.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF18"
+      ]
+    },
+    {
+      "product_id": "p28",
+      "name": "DAIGO • 5 мл",
+      "strength_and_package_label": "30 саше по 5 мл",
+      "aliases": [
+        "дайга",
+        "дайго",
+        "метабиотик"
+      ],
+      "path": "p28.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF18"
+      ]
+    },
+    {
+      "product_id": "p30",
+      "name": "Meiji Amino Collagen Premium",
+      "strength_and_package_label": "196 г • в 7 г порошка 5 000 мг коллагена",
+      "aliases": [
+        "коллаген"
+      ],
+      "path": "p30.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p31",
+      "name": "Shiseido The Collagen Powder",
+      "strength_and_package_label": "126 г • в 6 г порошка 5 000 мг коллагена",
+      "aliases": [
+        "коллаген"
+      ],
+      "path": "p31.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p32",
+      "name": "DHC Collagen",
+      "strength_and_package_label": "540 таблеток • в 6 таблетках 2 050 мг коллагена",
+      "aliases": [
+        "коллаген"
+      ],
+      "path": "p32.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p35",
+      "name": "Flora Ferritin+",
+      "strength_and_package_label": "20 мг элементарного железа / капсула • 30 капсул",
+      "aliases": [],
+      "path": "p35.json",
+      "use_status": "individual_confirmed_iron_deficiency_only",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p36",
+      "name": "Host Defense Turkey Tail",
+      "strength_and_package_label": "500 мг / капсула • 120 капсул",
+      "aliases": [
+        "грибы",
+        "траметес"
+      ],
+      "path": "p36.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p37",
+      "name": "Host Defense Chaga",
+      "strength_and_package_label": "500 мг / капсула • 120 капсул",
+      "aliases": [
+        "грибы",
+        "чага"
+      ],
+      "path": "p37.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "p39",
+      "name": "Quality of Life Kinoko Gold AHCC",
+      "strength_and_package_label": "500 мг AHCC / капсула • 60 капсул",
+      "aliases": [
+        "грибы"
+      ],
+      "path": "p39.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "silver",
+      "name": "Sovereign Silver Fine Mist Spray",
+      "strength_and_package_label": "10 ppm • мелкодисперсный спрей • 59 мл",
+      "aliases": [
+        "серебро"
+      ],
+      "path": "silver.json",
+      "use_status": "excluded_from_daily_oral_protocol20.11",
+      "composition_fact_ids": [
+        "CF21"
+      ]
+    },
+    {
+      "product_id": "melatonin",
+      "name": "ProBioLab Liposomal Melatonin",
+      "strength_and_package_label": "1 мг мелатонина в 0,5 мл • 30 мл",
+      "aliases": [],
+      "path": "melatonin.json",
+      "use_status": "conditional_personal_scheme_with_manufacturer_course_limit",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "urso250",
+      "name": "Урсофальк / Урсосан 250 мг",
+      "strength_and_package_label": "Урсодезоксихолевая кислота • 50 капсул",
+      "aliases": [],
+      "path": "urso250.json",
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "urso500",
+      "name": "Урсофальк / Урсосан 500 мг",
+      "strength_and_package_label": "Урсодезоксихолевая кислота • 50 таблеток",
+      "aliases": [],
+      "path": "urso500.json",
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "enterosgel",
+      "name": "Энтеросгель",
+      "strength_and_package_label": "Полиметилсилоксана полигидрат • паста • 225 г",
+      "aliases": [],
+      "path": "enterosgel.json",
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "polisorb",
+      "name": "Полисорб МП",
+      "strength_and_package_label": "Кремния диоксид коллоидный • порошок • 50 г",
+      "aliases": [],
+      "path": "polisorb.json",
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "walnut_na",
+      "name": "Nature’s Answer Black Walnut Hull",
+      "strength_and_package_label": "2 000 мг экстракта в порции 2 мл • без спирта • 30 мл",
+      "aliases": [
+        "черный орех",
+        "чёрный орех"
+      ],
+      "path": "walnut_na.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF04"
+      ]
+    },
+    {
+      "product_id": "walnut_caps",
+      "name": "NOW Black Walnut Hulls",
+      "strength_and_package_label": "500 мг кожуры чёрного ореха • 100 капсул",
+      "aliases": [
+        "черный орех",
+        "чёрный орех"
+      ],
+      "path": "walnut_caps.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "wormwood",
+      "name": "Полынь горькая - «Отварчик пей»",
+      "strength_and_package_label": "200 мг полыни / капсула • 90 капсул",
+      "aliases": [],
+      "path": "wormwood.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF06",
+        "CF07"
+      ]
+    },
+    {
+      "product_id": "mucostop",
+      "name": "Enzymedica MucoStop",
+      "strength_and_package_label": "Ферментный комплекс с Mucolase • на фото 96 капсул",
+      "aliases": [
+        "муко-стоп",
+        "мукостоп"
+      ],
+      "path": "mucostop.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": [
+        "CF13",
+        "CF14"
+      ]
+    },
+    {
+      "product_id": "device",
+      "name": "BIOMEDIS TRINITY",
+      "strength_and_package_label": "Аппарат • не препарат и не добавка",
+      "aliases": [],
+      "path": "device.json",
+      "use_status": "optional_device_not_established_antiparasitic_treatment",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "ivermectin",
+      "name": "Ивермектин",
+      "strength_and_package_label": "Таблетки • пример фасовки: 12 мг, 10 таблеток",
+      "aliases": [],
+      "path": "ivermectin.json",
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "reishi",
+      "name": "Nature’s Answer Reishi",
+      "strength_and_package_label": "Экстракт рейши без спирта • 1 000 мг в 1 мл • 30 мл",
+      "aliases": [
+        "грибы",
+        "рейши"
+      ],
+      "path": "reishi.json",
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "magnesium",
+      "name": "NOW Magnesium Glycinate",
+      "strength_and_package_label": "100 мг элементарного магния в таблетке • 180 таблеток",
+      "aliases": [
+        "магний"
+      ],
+      "path": "magnesium.json",
+      "use_status": "optional_individual_need_and_label_check",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "potassium",
+      "name": "NOW Potassium Citrate",
+      "strength_and_package_label": "99 мг элементарного калия в капсуле • 180 капсул",
+      "aliases": [
+        "калий"
+      ],
+      "path": "potassium.json",
+      "use_status": "optional_individual_need_and_label_check",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "reamberin",
+      "name": "Реамберин",
+      "strength_and_package_label": "Меглюмина натрия сукцинат • 1,5% • 500 мл × 5 контейнеров",
+      "aliases": [],
+      "path": "reamberin.json",
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "heptral",
+      "name": "Гептрал",
+      "strength_and_package_label": "Адеметионин • 400 мг × 5 флаконов с растворителем",
+      "aliases": [],
+      "path": "heptral.json",
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "glation",
+      "name": "Глатион • глутатион",
+      "strength_and_package_label": "Глутатион • 600 мг × 5 флаконов",
+      "aliases": [],
+      "path": "glation.json",
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "laennec",
+      "name": "Лаеннек",
+      "strength_and_package_label": "Гидролизат плаценты человека • 112 мг / 2 мл • 10 ампул",
+      "aliases": [],
+      "path": "laennec.json",
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "composition_fact_ids": []
+    },
+    {
+      "product_id": "probielle_alt",
+      "name": "Metagenics UltraFlora Restore",
+      "strength_and_package_label": "20 млрд КОЕ / капсула • 30 капсул",
+      "aliases": [
+        "пробиотик"
+      ],
+      "path": "probielle_alt.json",
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "composition_fact_ids": [
+        "CF16"
+      ]
+    },
+    {
+      "product_id": "daigo_alt",
+      "name": "Актофлор-С",
+      "strength_and_package_label": "2 мл / тюбик-капельница • 30 тюбиков",
+      "aliases": [
+        "метабиотик"
+      ],
+      "path": "daigo_alt.json",
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "composition_fact_ids": [
+        "CF19"
+      ]
+    },
+    {
+      "product_id": "daigo_alt2",
+      "name": "Хилак форте",
+      "strength_and_package_label": "Капли для приёма внутрь • флакон 100 мл",
+      "aliases": [
+        "метабиотик"
+      ],
+      "path": "daigo_alt2.json",
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "composition_fact_ids": [
+        "CF19"
+      ]
+    },
+    {
+      "product_id": "probielle_alt2",
+      "name": "Максилак",
+      "strength_and_package_label": "4,5 млрд КОЕ / капсула • 10 капсул",
+      "aliases": [
+        "пробиотик"
+      ],
+      "path": "probielle_alt2.json",
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "composition_fact_ids": [
+        "CF17"
+      ]
+    },
+    {
+      "product_id": "wormwood_surskie500mg60",
+      "name": "Сурские БАДы - Полынь",
+      "strength_and_package_label": "500 мг / капсула, 60 капсул",
+      "aliases": [],
+      "path": "wormwood_surskie500mg60.json",
+      "use_status": "separate_labelled_product_not_automatic_200mg_programme_substitute",
+      "composition_fact_ids": [
+        "CF07"
+      ]
+    },
+    {
+      "product_id": "natures_answer_black_walnut_wormwood30ml",
+      "name": "Nature's Answer Black Walnut & Wormwood alcohol-free liquid CB5",
+      "strength_and_package_label": "30 мл; 2000 мг общей смеси сухого эквивалента / 2 мл, не отдельной полыни",
+      "aliases": [
+        "комплекс с полынью",
+        "полынь",
+        "черный орех",
+        "чёрный орех"
+      ],
+      "path": "natures_answer_black_walnut_wormwood30ml.json",
+      "use_status": "historical_individual_replacement_not_baseline_or_current_combined_regimen",
+      "composition_fact_ids": [
+        "CF03",
+        "CF07"
+      ]
+    }
+  ],
+  "product_count": 56,
+  "stock_scenario_count": 143,
+  "normalized_calculation_count": 177,
+  "use_rules": [
+    "Выбрать точный product_id, форму, дозировку на единицу и фасовку.",
+    "Programme_content не означает индивидуальное медицинское одобрение.",
+    "Optional null у дополнительного исторического товара означает, что он не утверждён как базовая позиция."
+  ],
+  "calculation_validation": {
+    "calculator_resource": "skills/participant-support/scripts/calculate_stock.py",
+    "calculator_sha256": "9359fbeeb77fc07737af77fe06bc18d9dea611eee35c02ef4bb089e5a6e57263",
+    "new_interface": "intake_days or segments; never arithmetic_intake_days",
+    "catalogue_scenarios": 140,
+    "additional_scenarios": 3,
+    "normalized_calculations": 177,
+    "batch_validation_passed": true,
+    "package_count_discrepancies": [],
+    "regression_valid_cases": 15,
+    "regression_invalid_cases": 8,
+    "regression_failures": [],
+    "recovery_restock_is_conditional": true,
+    "manufacturer_warning_does_not_authorize_extension": true,
+    "stock_input_days_are_actual_intake_days_not_pause_calendar_days": true,
+    "participant_data_included": false
+  }
+}

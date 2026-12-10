@@ -1,0 +1,1534 @@
+{
+  "review_date": "2026-11-26",
+  "use_rules": [
+    "Готовые черновики короткие, без имён, жирного форматирования, длинных тире и типографских кавычек.",
+    "Не переносить частный клинический совет или личную медицинскую историю в универсальный ответ.",
+    "Программный расход, инструкция производителя, срок приёма, календарный этап и бюджет хранятся раздельно.",
+    "Для новой замены сначала рассматривать присланный товар, затем проверять точную этикетку и инструкцию, считать запас с остатками.",
+    "Для одной формы и состава допускается арифметика по массе; не уравнивать неизвестный экстракт, порошок и ферментную активность.",
+    "Не направлять автоматически к врачу по обычному вопросу о закупке; при опасных симптомах медицинская помощь приоритетна.",
+    "Не утверждать, что выполнены сообщения, доступы, согласования или отправка в Telegram, если это не сделано.",
+    "Ничего не отправлялось участницам и плагин этой проверкой не изменялся."
+  ],
+  "source_priority": [
+    "Явные поздние решения пользователя",
+    "Каталог 19.11 и протокол 20.11",
+    "Восстановление v10 с учётом поправки артишока",
+    "Свежая официальная этикетка точного товара для состава/инструкции",
+    "Сообщения кураторов как история вопросов и решений, не медицинская истина",
+    "assistant-base04.11 только исторически"
+  ],
+  "faq": [
+    {
+      "id": "F01",
+      "topic": "Вход на GetCourse",
+      "user_facing_draft": "Войдите на neirooko.getcourse.ru с почтой вашего аккаунта. Если пароль не помните, нажмите \"Восстановить пароль\" и проверьте папку \"Спам\". Если нужный тренинг не появился, напишите почту службе поддержки в личные сообщения.",
+      "factual_basis": [
+        "INPUT"
+      ],
+      "question_source_ids": [
+        "TG2:1528",
+        "TG3:31",
+        "TG3:484",
+        "TG3:502",
+        "TG3:867"
+      ],
+      "limits": "Platform navigation from curator messages; do not claim an email has already been sent or request a password.",
+      "product_links": [
+        "https://neirooko.getcourse.ru"
+      ]
+    },
+    {
+      "id": "F02",
+      "topic": "Где искать материалы и актуальный список",
+      "user_facing_draft": "Список средств и трекеры находятся в материалах программы на GetCourse. Для закупки сверяйте последнюю карточку товара: название, дозировку и размер упаковки. Если файл и сообщение в чате расходятся, пришлите оба варианта - проверим конкретное отличие.",
+      "factual_basis": [
+        "CAT19",
+        "PL20",
+        "AR-C01"
+      ],
+      "question_source_ids": [
+        "TG2:356",
+        "TG2:1026",
+        "TG2:1178",
+        "TG2:1476",
+        "TG3:161",
+        "TG3:163",
+        "TG3:468",
+        "TG3:478"
+      ],
+      "limits": "Live course-page content and account access were not rechecked in this review. Do not present every historical linked cart as current.",
+      "product_links": [
+        "https://neirooko.getcourse.ru/antiparasite_count"
+      ]
+    },
+    {
+      "id": "F03",
+      "topic": "Вводная анкета и вопросы по программе",
+      "user_facing_draft": "Сначала заполните вводную анкету и изучите материалы своего этапа. В вопросе укажите день программы, полное название средства и что именно нужно уточнить. Личные анализы и другие чувствительные сведения лучше присылать в личную переписку.",
+      "factual_basis": [
+        "INPUT",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:327",
+        "TG3:31",
+        "TG3:52",
+        "TG2:2024"
+      ],
+      "limits": "Do not infer that a questionnaire medically approves the full programme; do not invent curator credentials or contacts."
+    },
+    {
+      "id": "F04",
+      "topic": "Срок доступа и пропущенный старт",
+      "user_facing_draft": "Срок доступа зависит от условий вашей программы. Напишите, к чему именно пропал доступ - к чату или материалам. Уточним срок и возможность продления для вашей ситуации.",
+      "factual_basis": [
+        "INPUT"
+      ],
+      "question_source_ids": [
+        "TG2:359",
+        "TG2:820",
+        "TG2:2265"
+      ],
+      "limits": "Six-month material/chat claims conflict with an earlier three-month chat claim. No automatic extension or refund promise.",
+      "user_decision_2026_12_08": "По решению пользователя 08.12.2026 (3 поток): доступ к программе и чату - 6 месяцев с момента старта программы; материалы, доступные для скачивания, остаются в личном пользовании участницы. Поздний старт из-за закупки: участница проходит программу в своём темпе по инструкциям протокола, пользователь и кураторы остаются на связи. Подробно: source-texts/user-decisions-2026-12-08.json"
+    },
+    {
+      "id": "F05",
+      "topic": "Что прислать для проверки замены",
+      "user_facing_draft": "Пришлите ссылку и читаемые фото состава, дозировки, инструкции и количества капсул или объёма. Сначала проверим ваш вариант и пересчитаем запас с учётом уже купленного. Менять бюджетный бренд только из-за названия не требуется.",
+      "factual_basis": [
+        "PL20",
+        "CAT19",
+        "STOCK-TOOL"
+      ],
+      "question_source_ids": [
+        "TG2:1065",
+        "TG2:1490",
+        "TG2:1384",
+        "TG3:436",
+        "TG3:486"
+      ],
+      "limits": "The original question or attached label may be missing from the exported reply; short historical approvals alone cannot identify a product."
+    },
+    {
+      "id": "F06",
+      "topic": "Если доставка задерживается",
+      "user_facing_draft": "Начало можно подстроить под готовность и доставку. Напишите, каких средств не хватает и на каком вы этапе, чтобы не соединить разные схемы. Продлевать строгие ограничения питания или курс трав на время ожидания автоматически не нужно.",
+      "factual_basis": [
+        "PL20",
+        "AR-C11"
+      ],
+      "question_source_ids": [
+        "TG2:317",
+        "TG2:1121",
+        "TG2:1681",
+        "TG2:1943",
+        "TG3:629"
+      ],
+      "limits": "Do not reuse generic advice to add any herb later, extend all courses or restart at half-dose without the exact product and schedule."
+    },
+    {
+      "id": "F07",
+      "topic": "Сроки этапов и отсчёт восстановления",
+      "user_facing_draft": "Подготовка длится 10 дней, активный этап - 51 день. Восстановление начинается после активного этапа или после полного отдельно назначенного лекарственного курса. Первый месячный трекер восстановления не означает окончание всех последующих курсов.",
+      "factual_basis": [
+        "PL20",
+        "REC10",
+        "AR-C07"
+      ],
+      "question_source_ids": [
+        "TG2:1412",
+        "TG2:2234",
+        "TG2:2273",
+        "TG3:741"
+      ],
+      "limits": "Calendar length is not permission for uninterrupted intake of every herb or medicine."
+    },
+    {
+      "id": "F08",
+      "topic": "Старт третьего потока",
+      "user_facing_draft": "По объявлению для третьего потока подготовка начинается 30 ноября, активный этап - 10 декабря. Если вы начинаете позже, даты личного календаря сдвигаются. Ориентируемся на свой фактический старт.",
+      "factual_basis": [
+        "INPUT",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG3:81",
+        "TG3:127",
+        "TG3:741",
+        "TG3:763",
+        "TG3:912",
+        "TG3:1091"
+      ],
+      "limits": "Historical cohort-specific notice as of 26.11.2026, not a reusable start date for future flows. The earlier approximate 9 December date is superseded by the 30 November announcement."
+    },
+    {
+      "id": "F09",
+      "topic": "Покупка по этапам и корзины магазинов",
+      "user_facing_draft": "Сначала удобно собрать подготовку и активный этап, а восстановление заказать ближе к его началу с учётом доставки. В разных корзинах товары повторяются - складывайте уже выбранные упаковки, чтобы не купить один препарат дважды. Цены и наличие проверяйте при оформлении.",
+      "factual_basis": [
+        "CAT19",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:335",
+        "TG2:638",
+        "TG2:674",
+        "TG3:372",
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:376"
+      ],
+      "limits": "Old shared-cart contents, discounts and prices are snapshots, not current recommendations. Do not re-add silver or obsolete pack counts from 05.11 carts."
+    },
+    {
+      "id": "F10",
+      "topic": "Как сравнивать аналоги",
+      "user_facing_draft": "Проверяем растение или вещество, его форму, количество в одной капсуле и дополнительные компоненты. Для одного и того же порошка или масла массу можно пересчитать. Разные экстракты и ферментные комплексы по одним миллиграммам равными не становятся.",
+      "factual_basis": [
+        "CF14",
+        "AR-C14",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:319",
+        "TG2:1467",
+        "TG2:1498",
+        "TG3:435",
+        "TG3:1225"
+      ],
+      "limits": "Do not manufacture a dose by rounding 550 mg to 500 mg for an unknown extract; exact product confirmation is still required."
+    },
+    {
+      "id": "F11",
+      "topic": "Порция на этикетке и одна капсула",
+      "user_facing_draft": "Посмотрите строку \"Serving Size\": количество может быть указано на две капсулы. Например, у Nature's Way Artichoke 600 мг артишока приходятся на две капсулы, то есть на одну - 300 мг. Поэтому число на лицевой стороне не всегда равно дозировке одной капсулы.",
+      "factual_basis": [
+        "NW-LABEL26",
+        "AR-C02"
+      ],
+      "question_source_ids": [
+        "TG2:458",
+        "TG2:1199",
+        "TG2:1207",
+        "TG2:1210",
+        "TG3:401",
+        "TG3:435",
+        "TG3:535"
+      ],
+      "limits": "Current Nature's Way formula also provides 150 mg milk thistle per capsule, not the 300 mg per capsule incorrectly stated in old carts."
+    },
+    {
+      "id": "F12",
+      "topic": "Сколько упаковок и недостающий последний день",
+      "user_facing_draft": "Упаковки считаем на все фактические дни приёма и округляем вверх. Если банка рассчитана на 50 дней, полный запас на 51 день она не закрывает; 60 порций не закрывают 61. Можно проверить меньшую дополнительную фасовку, но недостачу в расчёте не убираем.",
+      "factual_basis": [
+        "STOCK-TOOL",
+        "ARITHMETIC"
+      ],
+      "question_source_ids": [
+        "TG2:365",
+        "TG2:458",
+        "TG2:1250",
+        "TG3:706",
+        "TG3:1249",
+        "TG3:1251",
+        "TG3:1252"
+      ],
+      "limits": "This corrects inventory only. A separately shortened prescribed course is a different input and must be explicit."
+    },
+    {
+      "id": "F13",
+      "topic": "Покупка на двоих и остатки",
+      "user_facing_draft": "Посчитаем общий расход на двух человек, вычтем уже купленное и только потом округлим до целых упаковок. Просто удваивать округлённую закупку на одного иногда дороже. Для расчёта нужны дозировки, дни приёма и фактический остаток.",
+      "factual_basis": [
+        "STOCK-TOOL",
+        "ARITHMETIC"
+      ],
+      "question_source_ids": [
+        "TG2:739",
+        "TG2:1831",
+        "TG3:1226",
+        "TG3:1227"
+      ],
+      "limits": "Do not infer shared use or identical courses for relatives; do not approve the programme for family members automatically."
+    },
+    {
+      "id": "F14",
+      "topic": "Сомнения в оригинальности товара",
+      "user_facing_draft": "По одному фото или стране отправки подтвердить оригинальность нельзя. Проверьте продавца, защитную мембрану, номер партии и срок годности; при сомнениях запросите подтверждение у бренда или продавца. Повреждённую или сомнительную упаковку лучше не использовать.",
+      "factual_basis": [
+        "INPUT",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:639",
+        "TG2:1762"
+      ],
+      "limits": "Do not state that reviews prove authenticity, every Chinese shipment is counterfeit, or every personal cross-border purchase must have the same Russian retail marking."
+    },
+    {
+      "id": "F15",
+      "topic": "Постепенное увеличение дозировки и запас",
+      "user_facing_draft": "При постепенном введении точный расход зависит от числа дней на каждой порции. Можно посчитать запас по полной порции с резервом, но это не точный минимальный расход. Напишите, какую схему введения вы выбрали.",
+      "factual_basis": [
+        "AR-C06",
+        "STOCK-TOOL"
+      ],
+      "question_source_ids": [
+        "TG2:454",
+        "TG2:456",
+        "TG2:1146",
+        "TG2:1147",
+        "TG3:1226"
+      ],
+      "limits": "No new titration steps or medical dose increases are set by this answer."
+    },
+    {
+      "id": "F16",
+      "topic": "Что докупать на восстановление из базы",
+      "user_facing_draft": "TUDCA, артишок, ашваганду и хлореллу на восстановлении продолжают из оставшегося запаса по трекеру. Специально докупать эти четыре позиции для восстановления не требуется. Если хотите рассчитать более длинный приём, это отдельный расчёт.",
+      "factual_basis": [
+        "REC10",
+        "AR-C08"
+      ],
+      "question_source_ids": [
+        "TG2:2200",
+        "TG2:2203",
+        "TG2:2234",
+        "TG2:2317",
+        "TG2:2328"
+      ],
+      "limits": "Do not convert the catalogue 91-day scenario into compulsory replenishment. Continuation remains subject to the product's own limits."
+    },
+    {
+      "id": "F17",
+      "topic": "Полынь \"Отварчик пей\" 200 мг, 90 капсул",
+      "user_facing_draft": "В варианте списка \"Отварчик пей\" - 90 капсул по 200 мг, по одной капсуле дважды в день. Для запаса на 51 день приёма потребуются две упаковки. Это расчёт программы; инструкция производителя и допустимая длительность отличаются и проверяются отдельно.",
+      "factual_basis": [
+        "CF06",
+        "AR-C04",
+        "AR-C05"
+      ],
+      "question_source_ids": [
+        "TG2:1499",
+        "TG2:1501",
+        "TG3:1158",
+        "TG3:1191",
+        "TG3:1250"
+      ],
+      "limits": "Manufacturer says two capsules twice/day; conflicting manufacturer durations remain unresolved. This inventory statement must not be presented as a verified continuous 51-day manufacturer course."
+    },
+    {
+      "id": "F18",
+      "topic": "Почему полыни раньше считали две или три упаковки",
+      "user_facing_draft": "Две упаковки по 90 капсул нужны при расходе две капсулы в день на 51 день приёма. Три получались при четырёх капсулах в день - это другая схема. Полынь по 500 мг в упаковке 60 капсул - тоже другой товар, её нельзя считать той же дозировкой.",
+      "factual_basis": [
+        "CF06",
+        "AR-C04",
+        "WORM-PROVENANCE"
+      ],
+      "question_source_ids": [
+        "TG2:1499",
+        "TG3:894",
+        "TG3:897",
+        "TG3:1158",
+        "TG3:1191"
+      ],
+      "limits": "No automatic 500 mg replacement regimen is inferred. Capsule programme provenance is a staff clarification, not the liquid Google tracker."
+    },
+    {
+      "id": "F19",
+      "topic": "Полынь, орех и гвоздика: какие варианты покупать",
+      "user_facing_draft": "В списке выбирают один вариант: отдельная полынь плюс отдельный чёрный орех либо один комплекс, где они уже есть. Например, BIORAY Artemisia & Clove и NOW Green Black Walnut Wormwood содержат также гвоздику. Отдельную гвоздику докупать не требуется.",
+      "factual_basis": [
+        "CF01",
+        "CF03",
+        "CF05",
+        "CAT19",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1656",
+        "TG2:1660",
+        "TG2:2175",
+        "TG3:755",
+        "TG3:832",
+        "TG3:894",
+        "TG3:928",
+        "TG3:911"
+      ],
+      "limits": "Programme alternatives do not establish clinical equivalence of different products. Do not add all options or invent a separate clove requirement."
+    },
+    {
+      "id": "F20",
+      "topic": "Что есть в BIORAY и чем отличается Black Walnut Hull",
+      "user_facing_draft": "В BIORAY Artemisia & Clove уже есть чёрный орех, полынь и гвоздика. А Nature's Answer Black Walnut Hull - отдельный орех: не путайте его с Black Walnut & Wormwood того же бренда. Для отдельного Hull в списке принят расход 2 мл в сутки: четыре флакона по 30 мл на 51 день приёма.",
+      "factual_basis": [
+        "CF01",
+        "CF03",
+        "CF04",
+        "CAT19-AUDIT"
+      ],
+      "question_source_ids": [
+        "TG2:1660",
+        "TG3:832",
+        "TG3:894",
+        "TG3:1250"
+      ],
+      "limits": "Manufacturer's current Hull directions are 6 ml/day, not programme 2 ml/day. The four-bottle figure is conditional programme inventory; exact label and course still matter."
+    },
+    {
+      "id": "F21",
+      "topic": "Спирт в комплексах ореха и полыни",
+      "user_facing_draft": "Спирт зависит от конкретной версии. В BIORAY Artemisia & Clove он есть, в NOW Green Black Walnut Wormwood Liquid - тоже. У Nature's Answer есть варианты с маркировкой \"Alcohol Free\". Проверяем полное название и этикетку вашего флакона.",
+      "factual_basis": [
+        "CF01",
+        "CF03",
+        "CF04",
+        "CF05"
+      ],
+      "question_source_ids": [
+        "TG2:1178",
+        "TG2:1808",
+        "TG3:940"
+      ],
+      "limits": "Avoid the claim that small alcohol volume is automatically safe for everyone. Alcohol-free does not mean ingredients or duration are otherwise identical."
+    },
+    {
+      "id": "F22",
+      "topic": "Можно ли одновременно три средства с полынью",
+      "user_facing_draft": "В этих средствах повторяются полынь, орех и гвоздика, а отдельные количества трав в комплексах не раскрыты. Поэтому уменьшить каждый приём и гарантировать прежнюю суммарную дозу не получится. В списке они предусмотрены как варианты на выбор.",
+      "factual_basis": [
+        "CF01",
+        "CF03",
+        "CF07",
+        "AR-C14"
+      ],
+      "question_source_ids": [
+        "TG2:1527",
+        "TG2:1660",
+        "TG3:1157"
+      ],
+      "limits": "No concurrent triple-product schedule, percentages, guessed ingredient ratios or invented timing separation. Staying below each product's own daily amount does not establish combined safety."
+    },
+    {
+      "id": "F23",
+      "topic": "Курс производителя и активный этап 51 день",
+      "user_facing_draft": "51 день - длительность этапа программы, а не универсальный курс каждой травы. Если инструкция предусматривает паузу или более короткий приём, это сохраняется. Запас на 51 день приёма можно посчитать отдельно, не называя его разрешённым непрерывным курсом.",
+      "factual_basis": [
+        "CF02",
+        "CF05",
+        "CF06",
+        "AR-C11"
+      ],
+      "question_source_ids": [
+        "TG2:1527",
+        "TG3:475",
+        "TG3:888"
+      ],
+      "limits": "Do not invent repetitions or breaks where the brand has not established them. Current EMA wording is not the superseded absolute two-week maximum."
+    },
+    {
+      "id": "F24",
+      "topic": "Какой именно сбор №68 нужен",
+      "user_facing_draft": "Нужен сбор №68-а \"Глистогонный\" от \"Травы Кавказа\", 200 г. В заявленном составе нет полыни, гвоздики и чёрного ореха. Сбор №68 \"Антипротозойный\" и смесь этих трёх трав - другие составы.",
+      "factual_basis": [
+        "CAT19",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG3:168",
+        "TG3:806",
+        "TG3:834",
+        "TG3:889",
+        "TG3:890",
+        "TG3:894",
+        "TG3:1154",
+        "TG3:1231"
+      ],
+      "limits": "Do not reproduce the invented 30:30:40 formula or the approximate DIY recipe as the manufacturer's recipe. Product number and full title both matter.",
+      "user_decision_2026_12_05": "Если №68-а недоступен, по решению пользователя 05.12.2026 допустим сбор Green-world \"Збір Антипаразит 68а\" (Украина, 300 г): 10 из 12 трав совпадают; отличия - одуванчик корень, нет коры пихты, добавлены кора осины, полынь, чёрный тмин, аир. Доставка только по Украине. Подробно: source-texts/user-decisions-2026-12-05.json"
+    },
+    {
+      "id": "F25",
+      "topic": "Сколько упаковок сбора №68-а",
+      "user_facing_draft": "В закупочном списке предусмотрена одна упаковка 200 г. Точный расход двух ложек без взвешивания неизвестен, поэтому считать эту массу проверенной достаточностью на каждый день нельзя. Если запас заканчивается раньше, сверим фактический расход и способ приготовления.",
+      "factual_basis": [
+        "AR-C12",
+        "CAT19-AUDIT",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:968"
+      ],
+      "limits": "One pack is an agreed planning allowance, not a measured daily gram dose. No automatic spoon-density estimate or extension of the herbal course."
+    },
+    {
+      "id": "F26",
+      "topic": "Измельчать сбор или заваривать",
+      "user_facing_draft": "В материалах программы указан измельчённый сбор, но способ применения нужно сверить с вашей упаковкой и выбранной схемой до старта. Не переносите инструкцию другого чая и не собирайте смесь по приблизительным пропорциям. Пришлите фото инструкции именно вашего сбора.",
+      "factual_basis": [
+        "PL20",
+        "AR-C12"
+      ],
+      "question_source_ids": [
+        "TG2:1491",
+        "TG2:1501",
+        "TG3:168",
+        "TG3:968"
+      ],
+      "limits": "Preparation equivalence of swallowing dry powder versus a manufacturer infusion was not established by the purchase count. No new preparation method is invented."
+    },
+    {
+      "id": "F27",
+      "topic": "Осина, сосна и цветочные капли Aspen",
+      "user_facing_draft": "Для поиска осины используйте \"Populus tremula bark extract\" - экстракт коры осины. \"Pine bark\" означает кору сосны, это другое растение. Цветочные капли Баха Aspen также не заменяют экстракт коры.",
+      "factual_basis": [
+        "PL20",
+        "CAT19"
+      ],
+      "question_source_ids": [
+        "TG2:794",
+        "TG2:1665",
+        "TG3:168",
+        "TG3:1098"
+      ],
+      "limits": "Do not promise antiparasitic equivalence from the common name Aspen alone. Species, plant part, extraction and label must be checked."
+    },
+    {
+      "id": "F28",
+      "topic": "Расход Эспенэля и другого экстракта осины",
+      "user_facing_draft": "Для Эспенэля из списка, банка 200 мл, расчёт сделан на 5 мл в сутки: две банки на 51 день приёма. Густой экстракт в граммах или средство другой концентрации считаем по его собственной маркировке. Миллилитры нельзя перевести в граммы без данных производителя или измерения.",
+      "factual_basis": [
+        "PL20",
+        "CAT19-AUDIT",
+        "AR-C12"
+      ],
+      "question_source_ids": [
+        "TG2:434",
+        "TG2:1334",
+        "TG2:1728",
+        "TG2:1921",
+        "TG3:446",
+        "TG3:535",
+        "TG3:538",
+        "TG3:1176",
+        "TG3:1181"
+      ],
+      "limits": "Not all aspen extracts are confirmed equivalent. Do not use a different brand's spoon mass or invent Nibblio ml/day from 900 mg per serving without serving volume."
+    },
+    {
+      "id": "F29",
+      "topic": "Масло чёрного тмина: состав и упаковки",
+      "user_facing_draft": "Для приёма внутрь нужно пищевое масло Nigella sativa. В варианте Life Extension по 500 мг, 60 капсул, в списке указаны две капсулы в сутки: на 51 день приёма нужны две упаковки. Косметическое масло и эфирное масло этим расчётом не заменяем.",
+      "factual_basis": [
+        "PL20",
+        "CAT19-AUDIT"
+      ],
+      "question_source_ids": [
+        "TG2:1250",
+        "TG3:512",
+        "TG3:708",
+        "TG3:954",
+        "TG3:1226"
+      ],
+      "limits": "Compare mass of oil, not unknown extract potency. For a 1000 mg capsule count, verify actual per-capsule amount and brand directions; 50 capsules do not cover 51 once-daily doses."
+    },
+    {
+      "id": "F30",
+      "topic": "Какие ферменты входят в список",
+      "user_facing_draft": "Основной ферментный блок списка - Immune Defense Extra Strength, обычный Candidase и Repair Gold. MucoStop идёт по желанию. В выбранной схеме они указаны вечером, через 3-4 часа после последней еды; дополнительные пищеварительные ферменты автоматически не добавляются.",
+      "factual_basis": [
+        "PL20",
+        "CF08",
+        "CF10",
+        "CF11",
+        "CF13"
+      ],
+      "question_source_ids": [
+        "TG2:385",
+        "TG2:1486",
+        "TG2:1771",
+        "TG2:2330",
+        "TG3:565"
+      ],
+      "limits": "The project list is not proof that combined enzymes are necessary or safe for every participant. Programme amounts differ from manufacturer directions."
+    },
+    {
+      "id": "F31",
+      "topic": "Immune Defense Regular и Extra",
+      "user_facing_draft": "У Extra в одной капсуле вдвое больше четырёх основных активных компонентов, чем у Regular. Две капсулы Regular соответствуют одной Extra по этим показателям, но это сравнение состава. Упаковки считаем по фактически выбранной версии и числу приёмов.",
+      "factual_basis": [
+        "CF11",
+        "CF12",
+        "AR-C07"
+      ],
+      "question_source_ids": [
+        "TG3:476"
+      ],
+      "limits": "Do not equate one Regular to one Extra or call two capsules clinically identical; do not confuse total serving activity with one capsule."
+    },
+    {
+      "id": "F32",
+      "topic": "Есть ли папаин и серрапептаза",
+      "user_facing_draft": "Да, Repair Gold уже содержит и папаин, и серрапептазу. Серрапептаза есть также в Immune Defense. Отдельный папаин в список автоматически не добавляем.",
+      "factual_basis": [
+        "CF10",
+        "CF11",
+        "CF12",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG3:571",
+        "TG2:1467"
+      ],
+      "limits": "No separate papain dose has been established by the project. The current Repair label also lists sulfites."
+    },
+    {
+      "id": "F33",
+      "topic": "MucoStop вместо Candidase",
+      "user_facing_draft": "MucoStop не является равноценной заменой Candidase. Целлюлаза в нём есть, но её активность и весь состав отличаются: в одной капсуле MucoStop 400 CU, в обычном Candidase - 30000 CU. MucoStop остаётся дополнительным вариантом.",
+      "factual_basis": [
+        "CF08",
+        "CF13",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1771",
+        "TG3:376"
+      ],
+      "limits": "Do not repeat the false claim that MucoStop has no cellulase. Ingredient presence alone does not establish clinical equivalence."
+    },
+    {
+      "id": "F34",
+      "topic": "До какого дня считать ферменты",
+      "user_facing_draft": "81 день - только активный этап и первые 30 дней восстановления. Если выбран грибной курс, в списке ферменты считаются до его окончания: например, 110 дней при грибах на 45 дней с дня 15 восстановления. Для точного числа упаковок нужны выбранный курс и фасовки ферментов.",
+      "factual_basis": [
+        "PL20",
+        "AR-C07"
+      ],
+      "question_source_ids": [
+        "TG2:2201",
+        "TG2:2234",
+        "TG2:2411",
+        "TG2:2415",
+        "TG3:565",
+        "TG3:373",
+        "TG3:374",
+        "TG3:376"
+      ],
+      "limits": "Conditional horizons: 110/155 days for 45/90-day fungi; 121/149 for AHCC 8/12 weeks. No single duration established without fungi or during an intervening medicine course."
+    },
+    {
+      "id": "F35",
+      "topic": "Пищеварительные ферменты и грибной блок",
+      "user_facing_draft": "Обычные пищеварительные ферменты принимают с едой по их инструкции. Это другой состав и другой режим, они не становятся заменой трём комплексам программы только из-за слова \"enzymes\". Покупать их для грибов автоматически не требуется.",
+      "factual_basis": [
+        "PL20",
+        "CF14"
+      ],
+      "question_source_ids": [
+        "TG2:1467",
+        "TG2:2201",
+        "TG2:2299",
+        "TG2:2319",
+        "TG3:571"
+      ],
+      "limits": "Do not claim any digestive enzyme product contains chitinase or is required to digest every mushroom extract. NOW Candida Clear is not an enzyme-equivalent replacement."
+    },
+    {
+      "id": "F36",
+      "topic": "Артишок: два плюс один",
+      "user_facing_draft": "Для Solgar 300 мг и указанного Nature's Way 300 мг на капсулу актуальная порция списка - две капсулы с завтраком и одна с другим приёмом пищи. На 61 день приёма нужно четыре упаковки по 60 капсул. В восстановлении сначала учитываем остаток.",
+      "factual_basis": [
+        "DEC19",
+        "AR-C02",
+        "NW-LABEL26"
+      ],
+      "question_source_ids": [
+        "TG2:936",
+        "TG2:939",
+        "TG2:969",
+        "TG2:2330",
+        "TG3:569",
+        "TG3:435"
+      ],
+      "limits": "2+2 from the older recovery builder and 1+1 from old chat are superseded. Brand directions are not the programme portion. Combination with prescription UDCA is not approved by this count."
+    },
+    {
+      "id": "F37",
+      "topic": "Ашваганда: сколько приёмов",
+      "user_facing_draft": "В списке для указанных вариантов ашваганды - одна капсула дважды в день, всего две. Схема \"две плюс одна\" относится к артишоку. Экстракт Life Extension 125 мг и варианты по 450 мг имеют разный состав, их нельзя уравнивать только по массе.",
+      "factual_basis": [
+        "DEC19",
+        "AR-C03",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:2431",
+        "TG3:1225",
+        "TG3:708"
+      ],
+      "limits": "A newly proposed extract with one-capsule manufacturer directions requires its own check, not forced increase to another brand's capsule count."
+    },
+    {
+      "id": "F38",
+      "topic": "TUDCA: 250 или 500 мг",
+      "user_facing_draft": "В расчёте списка суточная порция TUDCA - 500 мг: одна капсула по 500 мг или две по 250 мг. У Double Wood 500 мг могут быть указаны на две капсулы - проверьте свою этикетку. Упаковки зависят от количества капсул, а не только от крупного числа на банке.",
+      "factual_basis": [
+        "PL20",
+        "ARITHMETIC"
+      ],
+      "question_source_ids": [
+        "TG2:396",
+        "TG2:458",
+        "TG2:1182",
+        "TG2:1199",
+        "TG2:1207",
+        "TG2:1210",
+        "TG3:535",
+        "TG3:1227"
+      ],
+      "limits": "Not a personal prescription. If actual one-capsule amount is unknown, do not confirm a count from a listing title. 180 capsules at two/day cover 90, not 91 days."
+    },
+    {
+      "id": "F39",
+      "topic": "TUDCA и Урсофальк",
+      "user_facing_draft": "TUDCA и урсодезоксихолевая кислота в Урсофальке или Урсосане - разные вещества. Одно автоматически не заменяет другое. Если УДХК уже назначена, совместимость и изменения её приёма проверяют по этому назначению; из закупочного списка это не следует.",
+      "factual_basis": [
+        "PL20",
+        "AR-C13"
+      ],
+      "question_source_ids": [
+        "TG2:1540",
+        "TG2:1543",
+        "TG2:2209",
+        "TG3:784",
+        "TG3:839",
+        "TG3:1152"
+      ],
+      "limits": "Do not universally approve concurrent use, discontinue a prescribed medicine, or assert absence of gallstones makes every combination safe."
+    },
+    {
+      "id": "F40",
+      "topic": "Хлорелла: 500 и 1000 мг",
+      "user_facing_draft": "Полная порция списка - 3000 мг: шесть таблеток по 500 мг или три по 1000 мг. Начало с половины таблетки относится к приведённой делимой таблетке NOW 1000 мг, а не к любой капсуле. Нужна пищевая хлорелла для людей.",
+      "factual_basis": [
+        "AR-C06",
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1146",
+        "TG2:1147",
+        "TG2:1436",
+        "TG2:2142",
+        "TG3:535",
+        "TG3:1226"
+      ],
+      "limits": "Titration calendar is not fixed here; no exact minimum packs without it. Do not increase to 4 g from an old reply or use gardening/animal products."
+    },
+    {
+      "id": "F41",
+      "topic": "Лецитин в порошке и капсулах",
+      "user_facing_draft": "Для NOW 1200 мг в списке указаны две капсулы в сутки. Порошковый вариант записан как чайная ложка с горкой, но её точная масса не измерена. Поэтому упаковки порошка считаем только приблизительно или после взвешивания вашей порции.",
+      "factual_basis": [
+        "PL20",
+        "AR-C12"
+      ],
+      "question_source_ids": [
+        "TG2:366",
+        "TG2:1501",
+        "TG2:2234",
+        "TG3:376"
+      ],
+      "limits": "Do not silently substitute tablespoon for teaspoon or state a heaped teaspoon is exactly 4/5 g. Capsule mass is not automatically phosphatidylcholine mass."
+    },
+    {
+      "id": "F42",
+      "topic": "Мелатонин: дозировка, упаковка и новая формула",
+      "user_facing_draft": "В списке мелатонин указан по 1 мг. У ProBioLab это 0,5 мл: одного флакона 30 мл достаточно на срок инструкции до 56 дней, но не на 61 приём. Проверяйте действующее вещество: нынешняя \"Липосомальная система сна\" SmartLife на сайте не содержит мелатонин.",
+      "factual_basis": [
+        "CF20",
+        "PL20",
+        "AR-C11"
+      ],
+      "question_source_ids": [
+        "TG2:365",
+        "TG3:392",
+        "TG3:479",
+        "TG3:766",
+        "TG3:967",
+        "TG3:994",
+        "TG3:1230",
+        "TG3:1249"
+      ],
+      "limits": "Do not extend the manufacturer course to 61 days from stock arithmetic, substitute 3 mg automatically, or carry old SmartLife approval onto a new formula."
+    },
+    {
+      "id": "F43",
+      "topic": "Как выбрать и разнести сорбент",
+      "user_facing_draft": "Энтеросгель и Полисорб отличаются по составу и порциям, поэтому ложку одного не переносим на другой. Для Энтеросгеля в памятке оставлен интервал 1,5-2 часа с едой и средствами; для нового товара сверяем его инструкцию. Полисорб принимают водной суспензией.",
+      "factual_basis": [
+        "PL20",
+        "CAT19-AUDIT"
+      ],
+      "question_source_ids": [
+        "TG2:1113",
+        "TG2:1545",
+        "TG2:1772",
+        "TG2:1959",
+        "TG3:993"
+      ],
+      "limits": "The listed 7.5 g Enterosgel /1.5 g Polysorb are programme stock scenarios, not universal adult treatment doses or approved 51-day courses. Do not falsely describe Silicea as incapable of adsorption."
+    },
+    {
+      "id": "F44",
+      "topic": "Пробиэль Био и упаковки",
+      "user_facing_draft": "Пробиэль Био из списка - четыре штамма, 10 млрд КОЕ в капсуле. Для указанного в программе месячного запаса по одной капсуле в день нужно три упаковки по 10 капсул или две по 20. Вкладыш предусматривает 10-дневный курс с возможностью повторения - это отдельно от расчёта запаса.",
+      "factual_basis": [
+        "CF15",
+        "AR-C10"
+      ],
+      "question_source_ids": [
+        "TG2:2234",
+        "TG3:376"
+      ],
+      "limits": "Do not substitute veterinary probiotics, Probielle Comfort/Immune or another formula merely because the brand is similar."
+    },
+    {
+      "id": "F45",
+      "topic": "Более доступные варианты пробиотика",
+      "user_facing_draft": "Можно рассмотреть UltraFlora Restore: у него те же четыре штамма, но в текущей версии 20 млрд КОЕ и 30 капсул. На месячный запас нужна одна упаковка. Максилак для взрослых - другой состав; при одной капсуле в день нужны три упаковки по 10.",
+      "factual_basis": [
+        "CF16",
+        "CF17",
+        "AR-C10"
+      ],
+      "question_source_ids": [
+        "TG2:1252",
+        "TG2:2299",
+        "TG2:2352"
+      ],
+      "limits": "These are separately labelled alternatives, not identical effects. More CFU or more strains is not proof of superiority.",
+      "product_links": [
+        "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic",
+        "https://maxilac.ru/for-adult/"
+      ]
+    },
+    {
+      "id": "F46",
+      "topic": "Что такое DAIGO и сколько саше",
+      "user_facing_draft": "DAIGO содержит продукты бактериальной ферментации, а не живые пробиотические бактерии. В списке принят расход 10 мл в день: одно саше 10 мл или два по 5 мл. На запас 90 дней нужны три коробки по 30 саше 10 мл либо шесть по 30 саше 5 мл.",
+      "factual_basis": [
+        "CF18",
+        "AR-C09"
+      ],
+      "question_source_ids": [
+        "TG2:2234",
+        "TG2:2300",
+        "TG3:185",
+        "TG3:376"
+      ],
+      "limits": "DAIGO is not an antibiotic. Current brand webpage also lists unquantified K2; do not promise a composition-identical alternative based on the word postbiotic."
+    },
+    {
+      "id": "F47",
+      "topic": "Бюджетные альтернативы DAIGO",
+      "user_facing_draft": "Можно рассмотреть Актофлор-С или Хилак форте, но составы отличаются от DAIGO. Для Актофлора-С при инструкции по одному тюбику дважды в день на месяц нужны две упаковки по 30 тюбиков. Для Хилака количество зависит от начальной порции и её уменьшения, поэтому нужен отдельный расчёт.",
+      "factual_basis": [
+        "CF19",
+        "AR-C09"
+      ],
+      "question_source_ids": [
+        "TG2:2478",
+        "TG3:441",
+        "TG3:1248"
+      ],
+      "limits": "Actoflor instruction course 14-30 days; do not automatically extend to 90. Hilak contains additional lactobacillus metabolites beyond E. coli/enterococcus. Do not transfer DAIGO ml.",
+      "product_links": [
+        "https://actoflor.ru/instructions-actS-ru.pdf",
+        "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf"
+      ]
+    },
+    {
+      "id": "F48",
+      "topic": "Пробиотик, пребиотик и метабиотик",
+      "user_facing_draft": "Пробиотик содержит живые микроорганизмы, пребиотическая часть служит питанием для микробиоты, а DAIGO относится к продуктам бактериальной ферментации. Probulin или Seed с живыми бактериями могут относиться к пробиотическому блоку, но состав DAIGO не повторяют. Надпись \"pro + pre + postbiotic\" сама по себе замену не подтверждает.",
+      "factual_basis": [
+        "CF15",
+        "CF18",
+        "CF19"
+      ],
+      "question_source_ids": [
+        "TG2:2299",
+        "TG2:2300",
+        "TG2:2302",
+        "TG2:2352"
+      ],
+      "limits": "Do not call any butyrate, inulin or postbiotic blend an equivalent of DAIGO. Need exact product label; CFU number alone does not establish effect."
+    },
+    {
+      "id": "F49",
+      "topic": "Когда нужны грибы и AHCC",
+      "user_facing_draft": "В программе грибной блок начинается с 15-го дня восстановления. Выбирают позиции под задачу, а не покупают все варианты автоматически; запас считают на выбранный срок. AHCC - название определённого состава из мицелия, а не другое название любого экстракта шиитаке.",
+      "factual_basis": [
+        "PL20",
+        "CAT19-AUDIT"
+      ],
+      "question_source_ids": [
+        "TG2:1608",
+        "TG2:1810",
+        "TG2:2234",
+        "TG2:2236",
+        "TG3:517",
+        "TG3:530"
+      ],
+      "limits": "Do not promise HPV treatment, universal immune stimulation or approve specific fungi from a disease label. Powder/extract, mycelium/fruiting body and standardization require separate comparison."
+    },
+    {
+      "id": "F50",
+      "topic": "Коллаген и масса порции",
+      "user_facing_draft": "Коллаген в программе начинается с 15-го дня восстановления, запас считают на 90 дней его приёма. У Meiji Premium порция порошка 7 г содержит 5 г коллагена; на такой расход нужны четыре упаковки по 196 г. Для другого продукта пересчитаем по его собственному составу.",
+      "factual_basis": [
+        "PL20",
+        "CAT19-AUDIT"
+      ],
+      "question_source_ids": [
+        "TG2:1251",
+        "TG2:1831",
+        "TG2:2454",
+        "TG3:376"
+      ],
+      "limits": "Powder weight is not collagen content. DHC 6 tablets provide 2050 mg, not 5000 mg. Do not state a sorbent removes all collagen regardless of timing or that reviews prove one brand safer."
+    },
+    {
+      "id": "F51",
+      "topic": "Питание: противоречащие запреты из чата",
+      "user_facing_draft": "Ориентируемся на актуальную памятку: достаточно еды и белка, овощи, крупы и бобовые по переносимости. Варка, тушение и запекание допустимы; общего запрета всех фруктов и варёной еды для всех нет. Старые сообщения с противоположными ограничениями не используем как новые правила.",
+      "factual_basis": [
+        "PL20",
+        "NIH-DETOX"
+      ],
+      "question_source_ids": [
+        "TG2:1082",
+        "TG2:1089",
+        "TG2:1100",
+        "TG2:1246",
+        "TG2:1544",
+        "TG2:1602",
+        "TG2:1815",
+        "TG2:1841",
+        "TG2:1957",
+        "TG2:2142",
+        "TG2:2174"
+      ],
+      "limits": "Do not claim restricting fruit/sugar starves all parasites, creates autophagy or guarantees detox. Individual dietary restrictions require their actual reason, not a new broad ban."
+    },
+    {
+      "id": "F52",
+      "topic": "Если было отступление от питания",
+      "user_facing_draft": "Один продукт не означает, что нужно начинать всё сначала. Вернитесь к обычному полноценному питанию без голодания и наказаний. Дополнительные сорбенты или травы, чтобы \"компенсировать\" еду, не нужны.",
+      "factual_basis": [
+        "PL20",
+        "NIH-DETOX"
+      ],
+      "question_source_ids": [
+        "TG2:1157",
+        "TG2:1365",
+        "TG2:2263",
+        "TG3:997"
+      ],
+      "limits": "Do not reuse advice to flush a meal with 2-3 litres of water or add a sorbent. Supportive wording is usable without unsupported detox explanations."
+    },
+    {
+      "id": "F53",
+      "topic": "Вздутие при смене рациона",
+      "user_facing_draft": "Если клетчатки и бобовых стало резко больше, начните с меньших порций и приготовленных овощей. Полезно записывать еду, размер порции и время появления дискомфорта, меняя по одному фактору. Вздутие само по себе не подтверждает паразитов или кандидоз.",
+      "factual_basis": [
+        "PL20",
+        "CDC-CANDIDA",
+        "CDC-PARASITES"
+      ],
+      "question_source_ids": [
+        "TG2:1731",
+        "TG2:2057",
+        "TG3:997"
+      ],
+      "limits": "Do not diagnose every case as legumes or recommend severe restriction. Persistent pain, vomiting, bleeding or worsening need assessment rather than normalization."
+    },
+    {
+      "id": "F54",
+      "topic": "Новые симптомы во время программы",
+      "user_facing_draft": "Тошноту, сыпь, боль или диарею нельзя автоматически считать \"выходом токсинов\". Не увеличивайте травы, воду или сорбент, чтобы это переждать. При затруднении дыхания, отёке лица или горла, обмороке, сильной боли, крови в стуле или выраженном обезвоживании нужна срочная медицинская помощь.",
+      "factual_basis": [
+        "PL20",
+        "NIH-DIARRHEA",
+        "NHS-ALLERGY"
+      ],
+      "question_source_ids": [
+        "TG2:1690",
+        "TG2:1720",
+        "TG2:1774",
+        "TG2:1839",
+        "TG2:1840",
+        "TG2:1899",
+        "TG2:1901",
+        "TG2:1914",
+        "TG2:2473"
+      ],
+      "limits": "Do not retain universal half-dose restart plans, fixed observation delays, antihistamine/laxative/potassium prescriptions or heating the liver. Urgent signs take priority over the programme."
+    },
+    {
+      "id": "F55",
+      "topic": "Анализы, Candida и ивермектин",
+      "user_facing_draft": "Тяга к сладкому, налёт на языке или один результат IgG не устанавливают диагноз. Анализы выбирают для конкретной инфекции; одного универсального теста на всех паразитов нет. Схему ивермектина нельзя взять из сообщения \"четыре таблетки\": нужны диагноз, дозировка таблетки и индивидуальное назначение.",
+      "factual_basis": [
+        "PL20",
+        "CDC-PARASITES",
+        "CDC-SEROLOGY",
+        "CDC-CANDIDA",
+        "AR-C13"
+      ],
+      "question_source_ids": [
+        "TG2:1029",
+        "TG2:1835",
+        "TG2:2241",
+        "TG2:2356",
+        "TG2:2357",
+        "TG2:2380",
+        "TG2:2381",
+        "TG2:2384",
+        "TG2:2394",
+        "TG2:2421",
+        "TG2:2559",
+        "TG3:552",
+        "TG3:564"
+      ],
+      "limits": "Do not universally prescribe repeated PCR/IgG panels, treat any positive test with ivermectin, infer that all negative tests conclusively rule out every infection, or give a single dose for every indication."
+    },
+    {
+      "id": "F56",
+      "topic": "Серебро внутрь и старые пересчёты ppm",
+      "user_facing_draft": "В актуальной памятке серебро для приёма внутрь не включено в ежедневную схему и закупку. Доказанной лечебной пользы такого применения нет, а риск накопления и взаимодействий есть. Поэтому прежние расчёты пшиков, капель и ppm не используем как питьевую рекомендацию.",
+      "factual_basis": [
+        "CF21",
+        "PL20",
+        "AR-C13"
+      ],
+      "question_source_ids": [
+        "TG2:396",
+        "TG2:1030",
+        "TG2:1039",
+        "TG2:1048",
+        "TG2:1113",
+        "TG2:2071",
+        "TG3:834",
+        "TG3:954"
+      ],
+      "limits": "Do not provide a substitute drinking schedule or imply lower ppm is clinically effective/safe. PPM and volume are inventory/mass data only."
+    },
+    {
+      "id": "F57",
+      "topic": "Капельницы и железо",
+      "user_facing_draft": "Инфузионная часть проводится в клинике по согласованному назначению. До покупки клиника подтверждает препараты, путь введения и количество флаконов; \"плюс\" в памятке не означает смешивание в одной капельнице. Пероральный сорбент не связывает железо, уже введённое внутривенно.",
+      "factual_basis": [
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1965",
+        "TG2:1967",
+        "TG2:2075",
+        "TG2:2085",
+        "TG3:761",
+        "TG3:803",
+        "TG3:804"
+      ],
+      "limits": "Do not substitute an oral glutathione millilitre for an IV protocol, set universal infusion speed, diagnose anemia from ferritin alone or delay needed iron treatment to a programme stage. 20 visits can represent 40 separate administrations in the budget example."
+    },
+    {
+      "id": "F58",
+      "topic": "Аппарат BIOMEDIS и биорезонанс",
+      "user_facing_draft": "Покупка аппарата не обязательна. По материалам программы этот блок расположен во второй половине активного этапа, но биорезонанс не подтверждает наличие или отсутствие паразитов и не заменяет лечение. Параметры и ограничения конкретного устройства не придумываем в переписке.",
+      "factual_basis": [
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1639",
+        "TG2:1997",
+        "TG2:1998",
+        "TG2:2000",
+        "TG2:2003",
+        "TG2:2249",
+        "TG2:2378",
+        "TG3:139"
+      ],
+      "limits": "Do not promise lymph drainage, detoxification, parasite killing or improved result from a frequency regimen. Avoid a fixed two-times-weekly \"safe\" schedule or inaccurate 25-to-51 inclusive day count."
+    },
+    {
+      "id": "F59",
+      "topic": "Железо, магний и калий",
+      "user_facing_draft": "В актуальной памятке минералы в первую очередь предусмотрены из пищи, добавки идут отдельно по потребности. Железо не добавляют всем на восстановлении, а калий не назначают автоматически от слабости или судорог. Для уже выбранной добавки проверим элементарное количество, инструкцию и упаковки.",
+      "factual_basis": [
+        "PL20"
+      ],
+      "question_source_ids": [
+        "TG2:1985",
+        "TG2:1986",
+        "TG2:2027",
+        "TG2:2035",
+        "TG2:2220",
+        "TG2:2448",
+        "TG2:2472",
+        "TG2:2589",
+        "TG3:954"
+      ],
+      "limits": "Do not carry over universal iron/vitamin D/potassium doses, unsupported mineral competition rules or claims that sub-1-mg \"living iron\" treats deficiency. These are actual medical issues, not routine shopping referrals."
+    },
+    {
+      "id": "F60",
+      "topic": "Постоянные лекарства и отдельные клинические средства",
+      "user_facing_draft": "Сочетание с постоянными лекарствами проверяется по конкретным названиям и инструкции, общего разрешения на все средства программы нет. Самостоятельно отменять назначенное лечение ради трекера не нужно. Пептидные препараты, гормон роста и инъекции не переводим в общую схему по сообщению из чата.",
+      "factual_basis": [
+        "PL20",
+        "CF07"
+      ],
+      "question_source_ids": [
+        "TG2:1165",
+        "TG2:1372",
+        "TG2:1427",
+        "TG2:1443",
+        "TG2:1481",
+        "TG2:1770",
+        "TG2:1915",
+        "TG2:2117",
+        "TG2:2298",
+        "TG2:2479",
+        "TG2:2578",
+        "TG3:56"
+      ],
+      "limits": "Do not copy individual diagnoses, cancer/pregnancy cases, invented fixed waiting periods for conception, blanket drug compatibility, half-dose medical adaptations or anti-age GH doses as universal advice."
+    }
+  ],
+  "source_map": {
+    "INPUT": {
+      "type": "curator_history_reviewed_locally",
+      "not_bundled": true,
+      "use": "Только темы и происхождение вопросов; не основание медицинской схемы."
+    },
+    "PL20": {
+      "path": "knowledge/source-texts/protocol-2026-11-20.txt",
+      "type": "project_protocol_2026-11-20",
+      "use": "Current programme structure, explicit limits, correction of older chat statements."
+    },
+    "CAT19": {
+      "path": "knowledge/source-texts/catalogue-2026-11-19.txt",
+      "type": "project_catalogue_2026-11-19"
+    },
+    "CAT19-AUDIT": {
+      "path": "knowledge/source-texts/catalogue-source-audit-2026-11-19.json",
+      "type": "catalogue_stock_and_source_audit"
+    },
+    "DEC19": {
+      "path": "knowledge/source-texts/user-decisions-2026-11-19.json",
+      "type": "explicit_user_decisions"
+    },
+    "REC10": {
+      "path": "knowledge/source-texts/recovery-tracker-v10.txt",
+      "type": "recovery_tracker",
+      "limit": "Artichoke 2+2 in this file is superseded by explicit 19.11 correction to 2+1."
+    },
+    "WORM-PROVENANCE": {
+      "type": "programme_portion_provenance",
+      "original_project_locator_not_bundled": "audit/wormwood-programme-2026-11-19/evidence.json"
+    },
+    "STOCK-TOOL": {
+      "path": "skills/participant-support/scripts/calculate_stock.py",
+      "type": "stock_calculator",
+      "use": "Inventory only; does not authorize a course."
+    },
+    "NW-LABEL26": {
+      "url": "https://naturesway.com/products/artichoke",
+      "checked": "2026-11-26",
+      "type": "official_current_label",
+      "fact": "Serving 2 capsules: artichoke 600 mg plus milk thistle 300 mg. Per capsule 300 mg plus 150 mg. Manufacturer directions 2 capsules twice daily; programme portion is different."
+    },
+    "SILICEA-OFFICIAL": {
+      "url": "https://huebner-vital.com/en/product/huebner-original-silicea-gastro-intestinal-gel_hu00522/",
+      "checked": "2026-11-26",
+      "type": "official_manufacturer",
+      "fact": "Manufacturer describes physical binding of gases, pathogens and toxins. Different composition from Enterosgel; absence of adsorption must not be claimed."
+    },
+    "CDC-PARASITES": {
+      "url": "https://www.cdc.gov/parasites/testing-diagnosis/index.html",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Testing depends on suspected infection and history; no blood test detects all parasites. Ova/parasite microscopy may require samples on separate days; this is not a universal repeated-PCR schedule."
+    },
+    "CDC-SEROLOGY": {
+      "url": "https://www.cdc.gov/dpdx/diagnosticProcedures/serum/antibodydetection.html",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Serology interpretation is infection-specific. An antibody result alone is not a universal treatment decision."
+    },
+    "CDC-CANDIDA": {
+      "url": "https://www.cdc.gov/candidiasis/testing/",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Diagnosis and sampling depend on the affected site. Nonspecific symptoms do not establish candidiasis."
+    },
+    "NIH-DIARRHEA": {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Diarrhea may cause dehydration and have many causes. Severe pain, blood, repeated vomiting or dehydration require prompt care; prolonged diarrhea is not to be normalized as detox."
+    },
+    "NHS-ALLERGY": {
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Breathing or swallowing difficulty, throat/tongue swelling or collapse may be a medical emergency."
+    },
+    "NIH-DETOX": {
+      "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "No established general detoxification benefit from cleansing programmes; restrictive diets and laxatives can cause harms."
+    },
+    "COMPOSITION": {
+      "path": "knowledge/composition.json",
+      "type": "independent_ai_primary_source_review"
+    },
+    "ARITHMETIC": {
+      "path": "knowledge/products/index.json",
+      "type": "independent_ai_inventory_review"
+    },
+    "CF01": {
+      "path": "knowledge/composition.json#/confirmed_facts/0",
+      "type": "verified_product_fact",
+      "product": "BIORAY Artemisia & Clove 59 ml",
+      "urls": [
+        "https://www.bioray.com/products/artemisia-clove-organic",
+        "https://cdn.shopify.com/s/files/1/0542/6082/6283/files/COA040725_Artemisia-Clove-Bioray.pdf?v=1750447182",
+        "https://dsld.od.nih.gov/label/333995"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не добавлять по умолчанию отдельные орех/полынь/гвоздику. Нельзя вычислить мг каждой травы из массы всей proprietary blend. Условный объём протокола не равен подтверждению безопасности сочетания."
+    },
+    "CF02": {
+      "path": "knowledge/composition.json#/confirmed_facts/1",
+      "type": "verified_product_fact",
+      "product": "BIORAY Artemisia & Clove: календарь",
+      "urls": [
+        "https://www.bioray.com/products/artemisia-clove-organic"
+      ],
+      "checked": "2026-11-25",
+      "limit": "В каталоге проекта13 капель трижды/сутки являются отдельным редакционным расходом. Запас на51 приёмный день не устанавливает непрерывный курс51 день."
+    },
+    "CF03": {
+      "path": "knowledge/composition.json#/confirmed_facts/2",
+      "type": "verified_product_fact",
+      "product": "Nature's Answer Black Walnut & Wormwood alcohol-free liquid",
+      "urls": [
+        "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+        "https://naturesanswer.com/cdn/shop/files/natures-answer-black-walnut-wormwood-extract-alcohol-free-liquid-1oz-supplement-facts-CB5.png?v=1782763607&width=2000"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не путать с отдельным Black Walnut Hulls.2000 мг не являются массой одной полыни. Старые этикетки460 мг экстракта/2000 мг эквивалента и срок до10 дней не переносить без сверки купленной версии."
+    },
+    "CF04": {
+      "path": "knowledge/composition.json#/confirmed_facts/3",
+      "type": "verified_product_fact",
+      "product": "Nature's Answer Black Walnut Hull Extract alcohol-free",
+      "urls": [
+        "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Редакционные2 мл/сутки из каталога не называть производительской дозой6 мл/сутки. Название/бренд сами по себе не определяют наличие полыни или гвоздики."
+    },
+    "CF05": {
+      "path": "knowledge/composition.json#/confirmed_facts/4",
+      "type": "verified_product_fact",
+      "product": "NOW Green Black Walnut Wormwood Complex liquid SKU4982",
+      "urls": [
+        "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не называть эту версию alcohol-free, не переносить её объём пипетки на другой бренд. Другая марка с надписью alcohol-free не изменяет состав NOW. Есть ограничения при заболеваниях печени/почек и беременности/ГВ."
+    },
+    "CF06": {
+      "path": "knowledge/composition.json#/confirmed_facts/5",
+      "type": "verified_product_fact",
+      "product": "«Отварчик пей», полынь90 капсул по200 мг",
+      "urls": [
+        "https://otvarchik-pei.ru/products/polyn-gorkaya-altaiyskaya-v-kapsulah-100046"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Неразрешённое расхождение срока. Редакционная схема1 капсула дважды/сутки=400 мг и51 приёмный день отличается от инструкции800 мг/сутки.90x200 нельзя подменять60x500; число упаковок должно ссылаться на выбранную фактическую схему."
+    },
+    "CF07": {
+      "path": "knowledge/composition.json#/confirmed_facts/6",
+      "type": "verified_product_fact",
+      "product": "Artemisia absinthium / EMA",
+      "urls": [
+        "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Текущая формулировка: при симптомах дольше двух недель обратиться к специалисту; абсолютное «максимум две недели» относится к старой монографии. Соблюдение доз отдельных средств не доказывает безопасность суммарной тройной комбинации."
+    },
+    "CF08": {
+      "path": "knowledge/composition.json#/confirmed_facts/7",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Candidase regular",
+      "urls": [
+        "https://enzymedica.com/products/candidase-candida-enzymes",
+        "https://enzymedica.com/cdn/shop/files/wQWAEhzg.jpg?v=1730897453&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Активности каталога19.11 на одну капсулу подтверждены; не брать данные порции2 капсулы как силу одной. Целлюлозные препараты с механизмом замедленного высвобождения требуют учёта отдельного предупреждения производителя."
+    },
+    "CF09": {
+      "path": "knowledge/composition.json#/confirmed_facts/8",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Candidase Extra Strength",
+      "urls": [
+        "https://enzymedica.com/products/candidase-extra-strength-enzymes"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не подтверждать замену стандартного Candidase только словомExtra и не переносить капсулы1:1 без состава/активностей."
+    },
+    "CF10": {
+      "path": "knowledge/composition.json#/confirmed_facts/9",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Repair Gold",
+      "urls": [
+        "https://enzymedica.com/products/repair-gold-muscle-joint-repair",
+        "https://enzymedica.com/cdn/shop/files/G6GZ_Qgc_587bcef1-a6a9-4931-9632-fe714bbeee1c.jpg?v=1730823844&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "На актуальной этикетке указано наличие сульфитов. Отдельный папаин не добавляется автоматически; протокольная1 капсула отличается от инструкции2 капсулы2-3 раза в день."
+    },
+    "CF11": {
+      "path": "knowledge/composition.json#/confirmed_facts/10",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Immune Defense Extra Strength",
+      "urls": [
+        "https://enzymedica.com/products/enzyme-defense-extra-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-extra-strength-2.png?v=1714151565&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Официальный приём1 капсула дважды/сутки, протокольный расчёт1/сутки является отдельной редакционной схемой."
+    },
+    "CF12": {
+      "path": "knowledge/composition.json#/confirmed_facts/11",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Immune Defense Regular Strength",
+      "urls": [
+        "https://enzymedica.com/products/immune-defense-regular-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-immune-support-2.png?v=1714151724&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Это арифметическое сравнение четырёх активных компонентов, не полная клиническая взаимозаменяемость и не автоматическое назначение."
+    },
+    "CF13": {
+      "path": "knowledge/composition.json#/confirmed_facts/12",
+      "type": "verified_product_fact",
+      "product": "Enzymedica MucoStop",
+      "urls": [
+        "https://enzymedica.com/products/mucostop-seasonal-allergies",
+        "https://enzymedica.com/cdn/shop/files/mucostop-seasonal-allergies-2.png?v=1714202747&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не говорить, что MucoStop вообще не содержит целлюлазу:она есть,но активность намного ниже Candidase. Состав и активности различаются; MucoStop не считать равноценной заменой. Его опциональность является правилом проекта."
+    },
+    "CF14": {
+      "path": "knowledge/composition.json#/confirmed_facts/13",
+      "type": "verified_product_fact",
+      "product": "Сравнение ферментов",
+      "urls": [
+        "https://enzymedica.com/pages/faq"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не считать550 мг экстракта/комплекса автоматически эквивалентом500 мг и не выдавать порцию производителя за утверждённую дозу программы."
+    },
+    "CF15": {
+      "path": "knowledge/composition.json#/confirmed_facts/14",
+      "type": "verified_product_fact",
+      "product": "Пробиэль Био / Probielle Bio",
+      "urls": [
+        "https://probielle.ru/upload/iblock/9ff/Probielle_Bio.pdf"
+      ],
+      "checked": "2026-11-26",
+      "limit": "30 дней из программы-отдельный горизонт/схема,не исходная длительность инструкции. Пробиэль Comfort/Immune/ветеринарные средства не считать тем же продуктом."
+    },
+    "CF16": {
+      "path": "knowledge/composition.json#/confirmed_facts/15",
+      "type": "verified_product_fact",
+      "product": "Metagenics UltraFlora Restore",
+      "urls": [
+        "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Количество КОЕ и пропорции не означают идентичную эффективность. Старый каталог2016 указывал10 млрд-проверять фактическую версию; не менять на другойUltraFlora по названию."
+    },
+    "CF17": {
+      "path": "knowledge/composition.json#/confirmed_facts/16",
+      "type": "verified_product_fact",
+      "product": "Максилак стандартный для взрослых",
+      "urls": [
+        "https://maxilac.ru/for-adult/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Другой штаммовый состав относительно Пробиэль Био. Продуктовая альтернатива по задаче,не подтверждённый точный эквивалент;другие формыМаксилак требуют отдельной проверки."
+    },
+    "CF18": {
+      "path": "knowledge/composition.json#/confirmed_facts/17",
+      "type": "verified_product_fact",
+      "product": "DAIGO10 мл",
+      "urls": [
+        "https://daigo.ru/catalog/metabiotik-daigo-10ml"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не заменять по одному совпадению словаpostbiotic. ДозыDAIGO не переносят наАктофлор/Хилак. Новая карточка добавляетK2 без установленного здесь количества-при необходимости сверять точную этикетку."
+    },
+    "CF19": {
+      "path": "knowledge/composition.json#/confirmed_facts/18",
+      "type": "verified_product_fact",
+      "product": "Актофлор-С и Хилак форте",
+      "urls": [
+        "https://actoflor.ru/instructions-actS-ru.pdf",
+        "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf"
+      ],
+      "checked": "2026-11-19",
+      "limit": "Число упаковок на90 дней не устанавливает непрерывный90-дневный курс. Не называть лекарства иБАДы идентичными;Хилак нельзя автоматически заменить пробиотиком с живыми бактериями."
+    },
+    "CF20": {
+      "path": "knowledge/composition.json#/confirmed_facts/19",
+      "type": "verified_product_fact",
+      "product": "SmartLife «Липосомальная система сна» текущая веб-версия",
+      "urls": [
+        "https://smartlife.bio/catalog/vitaminy-i-mineraly/liposomalnaya-sistema-sna/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не переносить прежнее одобрение или прежнюю формулу:актуальная веб-версия не является мелатонином1 мг. Требуется этикетка купленного флакона. Количество5-HTP из массыэкстракта гриффонии не установлено."
+    },
+    "CF21": {
+      "path": "knowledge/composition.json#/confirmed_facts/20",
+      "type": "verified_product_fact",
+      "product": "Коллоидное серебро для приёма внутрь",
+      "urls": [
+        "https://www.nccih.nih.gov/health/colloidal-silver-what-you-need-to-know"
+      ],
+      "checked": "2026-11-26",
+      "limit": "PPM/миллилитры/число распылений позволяют условно посчитать массу/объём,но не безопасную лечебную дозу и не эквивалентность. В протоколе20.11 приём внутрь исключён;не возвращать из старого каталога."
+    },
+    "AR-C01": {
+      "path": "knowledge/products/index.json#/corrections/0",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Source priority"
+    },
+    "AR-C02": {
+      "path": "knowledge/products/index.json#/corrections/1",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Artichoke"
+    },
+    "AR-C03": {
+      "path": "knowledge/products/index.json#/corrections/2",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Ashwagandha"
+    },
+    "AR-C04": {
+      "path": "knowledge/products/index.json#/corrections/3",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Wormwood"
+    },
+    "AR-C05": {
+      "path": "knowledge/products/index.json#/corrections/4",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Wormwood provenance"
+    },
+    "AR-C06": {
+      "path": "knowledge/products/index.json#/corrections/5",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Chlorella titration"
+    },
+    "AR-C07": {
+      "path": "knowledge/products/index.json#/corrections/6",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Enzyme horizon"
+    },
+    "AR-C08": {
+      "path": "knowledge/products/index.json#/corrections/7",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Base leftovers"
+    },
+    "AR-C09": {
+      "path": "knowledge/products/index.json#/corrections/8",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "DAIGO versus alternatives"
+    },
+    "AR-C10": {
+      "path": "knowledge/products/index.json#/corrections/9",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Probielle exact packs"
+    },
+    "AR-C11": {
+      "path": "knowledge/products/index.json#/corrections/10",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Finite courses"
+    },
+    "AR-C12": {
+      "path": "knowledge/products/index.json#/corrections/11",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Spoons and drops"
+    },
+    "AR-C13": {
+      "path": "knowledge/products/index.json#/corrections/12",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Silver and prescription drugs"
+    },
+    "AR-C14": {
+      "path": "knowledge/products/index.json#/corrections/13",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Proprietary herbal mixtures"
+    }
+  },
+  "coverage": {
+    "input_path": "audit/plugin-knowledge-2026-11-26/curator-replies-for-review.json",
+    "input_sha256": "3e6aba9b9af6620ddd30f29c3e57fc0a6fafd4a17ae69059faf5d374201ec9cc",
+    "records_total": 454,
+    "records_read_in_full": 454,
+    "unique_source_ids": 454,
+    "by_flow": {
+      "TG2": 317,
+      "TG3": 137
+    },
+    "full_text_unique_count": 454,
+    "source_text_characters": 224207,
+    "earliest_source_date": "2026-09-01T19:43:58+03:00",
+    "latest_source_date": "2026-11-25T07:13:01+03:00",
+    "faq_count": 60,
+    "excluded_claim_group_count": 58,
+    "unresolved_count": 11,
+    "status_counts": {
+      "topic_example_only_recheck_against_sources": 214,
+      "context_required": 30,
+      "contains_claims_to_exclude_or_correct": 173,
+      "historical_notice_or_support_only": 37
+    },
+    "reading_method": "Полное чтение всех 454 записей по порядку, затем тематическая сверка с актуальными локальными документами и двумя независимыми обзорами. Неполные одобрения не считаются проверенными карточками товара.",
+    "record_index_count": 454,
+    "raw_replies_copied": false,
+    "participant_names_or_medical_histories_copied": false,
+    "limit": "Related FAQ IDs are a retrieval index, not confirmation of every claim in the source reply. A record can contain both useful context and excluded claims.",
+    "records_with_excluded_claim_flags": 203,
+    "source_date_limit": "В предоставленном экспорте последняя запись датирована 25.11.2026 07:13 МСК; проверка выполнена 26.11.2026. Это не утверждение о наличии или отсутствии более поздних сообщений в Telegram."
+  },
+  "not_raw_curator_replies": true,
+  "individual_context_required": true
+}

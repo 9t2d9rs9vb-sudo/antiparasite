@@ -1,0 +1,347 @@
+{
+  "product_id": "p2",
+  "name": "NOW Sunflower Lecithin Powder",
+  "strength_and_package_label": "Порошок • 454 г",
+  "programme_portion": [
+    "1 чайная ложка с горкой с завтраком.",
+    "Подготовка, активный этап и первые 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "4 и 5 г - расчётные сценарии для закупки. Ложка с горкой не взвешена; её фактическая масса может отличаться. Приём ложкой в программе сохранён.",
+    "Base 10 preparation + 51 active days; conditional 91-day inventory is distinct from recovery leftover-only policy."
+  ],
+  "source_catalogue_pages": [
+    13
+  ],
+  "product_url": "https://enzym.ru/product/now-sunflower-lecithin-pure-powder/",
+  "label_url": "https://www.nowfoods.com/products/supplements/sunflower-lecithin-pure-powder",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p2.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p2",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "source_id": "user_decisions_20261119",
+      "location": "Подтверждённые порции/разгон; конкретная карточка"
+    }
+  ],
+  "stock_scenario_ids": [
+    "lecithin_powder_4",
+    "lecithin_powder_5"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "lecithin_powder_4",
+      "product_id": "p2",
+      "dose_descriptor": "расчётный вес, не измеренная ложка",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "г",
+      "unit": "g",
+      "package_quantity": "454",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[11]",
+        "scenario_key": "lecithin_powder_4"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "lecithin_powder_4:start",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "4",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "lecithin_powder_4:start",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "4",
+                "intake_days": 61,
+                "total_quantity": "244"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "244",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "244",
+            "packages_to_buy": 1,
+            "quantity_after_course": "210",
+            "warnings": [],
+            "full_intake_days_per_package": 113
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "lecithin_powder_4:full",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "4",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "4",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "lecithin_powder_4:full",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "4",
+                "intake_days": 61,
+                "total_quantity": "244"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "4",
+                "intake_days": 30,
+                "total_quantity": "120"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "364",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "364",
+            "packages_to_buy": 1,
+            "quantity_after_course": "90",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "lecithin_powder_4:continuation",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "210",
+            "daily_quantity": "4",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "lecithin_powder_4:continuation",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "4",
+                "intake_days": 30,
+                "total_quantity": "120"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "120",
+            "remaining_quantity": "210",
+            "quantity_to_buy": "0",
+            "packages_to_buy": 0,
+            "quantity_after_course": "90",
+            "warnings": [],
+            "full_intake_days_per_package": 113
+          }
+        }
+      ],
+      "daily_quantity": "4",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 1,
+        "total": 1,
+        "additional": 0
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "lecithin_powder_5",
+      "product_id": "p2",
+      "dose_descriptor": "расчётный вес, не измеренная ложка",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "г",
+      "unit": "g",
+      "package_quantity": "454",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[12]",
+        "scenario_key": "lecithin_powder_5"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "lecithin_powder_5:start",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "5",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "lecithin_powder_5:start",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "5",
+                "intake_days": 61,
+                "total_quantity": "305"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "305",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "305",
+            "packages_to_buy": 1,
+            "quantity_after_course": "149",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "lecithin_powder_5:full",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "5",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "5",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "lecithin_powder_5:full",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "5",
+                "intake_days": 61,
+                "total_quantity": "305"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "5",
+                "intake_days": 30,
+                "total_quantity": "150"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "455",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "455",
+            "packages_to_buy": 2,
+            "quantity_after_course": "453",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "lecithin_powder_5:continuation",
+            "unit": "g",
+            "package_quantity": "454",
+            "people": 1,
+            "remaining_quantity": "149",
+            "daily_quantity": "5",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "lecithin_powder_5:continuation",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "5",
+                "intake_days": 30,
+                "total_quantity": "150"
+              }
+            ],
+            "package_quantity": "454",
+            "total_quantity": "150",
+            "remaining_quantity": "149",
+            "quantity_to_buy": "1",
+            "packages_to_buy": 1,
+            "quantity_after_course": "453",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "5",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 1,
+        "total": 2,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

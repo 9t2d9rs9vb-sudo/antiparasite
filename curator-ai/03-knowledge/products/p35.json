@@ -1,0 +1,103 @@
+{
+  "product_id": "p35",
+  "name": "Flora Ferritin+",
+  "strength_and_package_label": "20 мг элементарного железа / капсула • 30 капсул",
+  "programme_portion": [
+    "1 капсула в день с едой.",
+    "Запас на первый месяц восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    46
+  ],
+  "product_url": "https://deliherb.ru/products/flora-ferritin-30-delayed-release-vegan-capsules-20-mg-per-capsule",
+  "label_url": "https://www.florahealth.com/products/ferritin/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p35.optional",
+  "use_status": "individual_confirmed_iron_deficiency_only",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p35",
+      "pages": [
+        46
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p35"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p35",
+      "product_id": "p35",
+      "dose_descriptor": "20 мг элементарного железа / капсула • 30 капсул",
+      "strength_amount_per_stock_unit_as_source": 20,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[47]",
+        "scenario_key": "p35"
+      },
+      "arithmetic_only": true,
+      "use_status": "individual_confirmed_iron_deficiency_only",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p35",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p35",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 1,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "product_id": "daigo_alt2",
+  "name": "Хилак форте",
+  "strength_and_package_label": "Капли для приёма внутрь • флакон 100 мл",
+  "programme_portion": [
+    "Начальная порция по инструкции - 2-3 мл (40-60 капель) трижды в день.",
+    "После ослабления симптомов дозу можно уменьшить вдвое; срок определяют индивидуально.",
+    "Разводить в небольшом количестве жидкости. Не смешивать с молоком."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Это лекарство с собственными показаниями и режимом. Содержит лактозу. Не является тождественным составом DAIGO; закупочный горизонт 90 дней не задаёт курс лечения.",
+    "Individual medical decision and manufacturer instructions; catalogue arithmetic is not a universal programme prescription.",
+    "Use the manufacturer wording 2-3 ml = 40-60 drops for this precise product; never apply 0.05 ml/drop to other brands."
+  ],
+  "source_catalogue_pages": [
+    37
+  ],
+  "product_url": "https://uteka.ru/product/hilak-forte-34336/",
+  "label_url": "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.daigo_alt2.optional",
+  "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.daigo_alt2",
+      "pages": [
+        37
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "hylak_6_30",
+    "hylak_6_90",
+    "hylak_9_30",
+    "hylak_9_90"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF19"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "hylak_6_30",
+      "product_id": "daigo_alt2",
+      "dose_descriptor": "флакон 100 мл, капля 0,05 мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "100",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[38]",
+        "scenario_key": "hylak_6_30"
+      },
+      "arithmetic_only": true,
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "hylak_6_30",
+            "unit": "ml",
+            "package_quantity": "100",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "6",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "hylak_6_30",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "6",
+                "intake_days": 30,
+                "total_quantity": "180"
+              }
+            ],
+            "package_quantity": "100",
+            "total_quantity": "180",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "180",
+            "packages_to_buy": 2,
+            "quantity_after_course": "20",
+            "warnings": [],
+            "full_intake_days_per_package": 16
+          }
+        }
+      ],
+      "daily_quantity": "6",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "hylak_6_90",
+      "product_id": "daigo_alt2",
+      "dose_descriptor": "флакон 100 мл, капля 0,05 мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "100",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[39]",
+        "scenario_key": "hylak_6_90"
+      },
+      "arithmetic_only": true,
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "hylak_6_90",
+            "unit": "ml",
+            "package_quantity": "100",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "6",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "hylak_6_90",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "6",
+                "intake_days": 90,
+                "total_quantity": "540"
+              }
+            ],
+            "package_quantity": "100",
+            "total_quantity": "540",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "540",
+            "packages_to_buy": 6,
+            "quantity_after_course": "60",
+            "warnings": [],
+            "full_intake_days_per_package": 16
+          }
+        }
+      ],
+      "daily_quantity": "6",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 6
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "hylak_9_30",
+      "product_id": "daigo_alt2",
+      "dose_descriptor": "флакон 100 мл, капля 0,05 мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "100",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[40]",
+        "scenario_key": "hylak_9_30"
+      },
+      "arithmetic_only": true,
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "hylak_9_30",
+            "unit": "ml",
+            "package_quantity": "100",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "9",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "hylak_9_30",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "9",
+                "intake_days": 30,
+                "total_quantity": "270"
+              }
+            ],
+            "package_quantity": "100",
+            "total_quantity": "270",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "270",
+            "packages_to_buy": 3,
+            "quantity_after_course": "30",
+            "warnings": [],
+            "full_intake_days_per_package": 11
+          }
+        }
+      ],
+      "daily_quantity": "9",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "hylak_9_90",
+      "product_id": "daigo_alt2",
+      "dose_descriptor": "флакон 100 мл, капля 0,05 мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "100",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[41]",
+        "scenario_key": "hylak_9_90"
+      },
+      "arithmetic_only": true,
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "hylak_9_90",
+            "unit": "ml",
+            "package_quantity": "100",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "9",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "hylak_9_90",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "9",
+                "intake_days": 90,
+                "total_quantity": "810"
+              }
+            ],
+            "package_quantity": "100",
+            "total_quantity": "810",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "810",
+            "packages_to_buy": 9,
+            "quantity_after_course": "90",
+            "warnings": [],
+            "full_intake_days_per_package": 11
+          }
+        }
+      ],
+      "daily_quantity": "9",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 9
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

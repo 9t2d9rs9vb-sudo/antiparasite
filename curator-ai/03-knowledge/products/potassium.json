@@ -1,0 +1,163 @@
+{
+  "product_id": "potassium",
+  "name": "NOW Potassium Citrate",
+  "strength_and_package_label": "99 мг элементарного калия в капсуле • 180 капсул",
+  "programme_portion": [
+    "По инструкции производителя - 1 капсула 1-5 раз в день, предпочтительно с едой.",
+    "Количество приёмов согласуют индивидуально; расчёт запаса ниже - на 30 дней."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Калий в добавках согласуют с врачом, особенно при заболеваниях почек и приёме лекарств, влияющих на калий крови.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    52
+  ],
+  "product_url": "https://deliherb.ru/products/now-foods-potassium-citrate-99-mg-180-veg-capsules",
+  "label_url": "https://www.nowfoods.com/products/supplements/potassium-citrate-99-mg-veg-capsules",
+  "optional": true,
+  "optional_source": "catalogue_20261119 items.potassium.optional",
+  "use_status": "optional_individual_need_and_label_check",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.potassium",
+      "pages": [
+        52
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "potassium_1",
+    "potassium_5"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "potassium_1",
+      "product_id": "potassium",
+      "dose_descriptor": "99 мг элементарного калия",
+      "strength_amount_per_stock_unit_as_source": 99,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[51]",
+        "scenario_key": "potassium_1"
+      },
+      "arithmetic_only": true,
+      "use_status": "optional_individual_need_and_label_check",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "potassium_1",
+            "unit": "capsule",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "potassium_1",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 1,
+            "quantity_after_course": "150",
+            "warnings": [],
+            "full_intake_days_per_package": 180
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "potassium_5",
+      "product_id": "potassium",
+      "dose_descriptor": "99 мг элементарного калия",
+      "strength_amount_per_stock_unit_as_source": 99,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[52]",
+        "scenario_key": "potassium_5"
+      },
+      "arithmetic_only": true,
+      "use_status": "optional_individual_need_and_label_check",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "potassium_5",
+            "unit": "capsule",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "5",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "potassium_5",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "5",
+                "intake_days": 30,
+                "total_quantity": "150"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "150",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "150",
+            "packages_to_buy": 1,
+            "quantity_after_course": "30",
+            "warnings": [],
+            "full_intake_days_per_package": 36
+          }
+        }
+      ],
+      "daily_quantity": "5",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

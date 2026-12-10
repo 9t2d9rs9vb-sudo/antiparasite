@@ -1,0 +1,108 @@
+{
+  "product_id": "probielle_alt2",
+  "name": "Максилак",
+  "strength_and_package_label": "4,5 млрд КОЕ / капсула • 10 капсул",
+  "programme_portion": [
+    "По инструкции - 1 капсула в день.",
+    "Закупка на 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Состав и штаммы отличаются от Пробиэль Био. Этот вариант оценивают по задаче поддержки микрофлоры; одинаковое действие автоматически не предполагается.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    41,
+    70
+  ],
+  "product_url": "https://maxilac.ru/for-adult/",
+  "label_url": "https://maxilac.ru/for-adult/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.probielle_alt2.optional",
+  "use_status": "alternative_option_not_identical_formula_or_effect",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.probielle_alt2",
+      "pages": [
+        41,
+        70
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "maxilac"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF17"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "maxilac",
+      "product_id": "probielle_alt2",
+      "dose_descriptor": "4,5 млрд КОЕ",
+      "strength_amount_per_stock_unit_as_source": 4.5,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "10",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[42]",
+        "scenario_key": "maxilac"
+      },
+      "arithmetic_only": true,
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "maxilac",
+            "unit": "capsule",
+            "package_quantity": "10",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "maxilac",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "10",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 3,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 10
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

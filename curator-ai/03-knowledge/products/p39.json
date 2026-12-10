@@ -1,0 +1,162 @@
+{
+  "product_id": "p39",
+  "name": "Quality of Life Kinoko Gold AHCC",
+  "strength_and_package_label": "500 мг AHCC / капсула • 60 капсул",
+  "programme_portion": [
+    "2 капсулы по 500 мг до завтрака - всего 1000 мг AHCC в сутки.",
+    "С 15-го дня восстановления. Варианты расчёта: 8 или 12 недель от начала приёма."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    48
+  ],
+  "product_url": "https://usmall.ru/product/16290812-quality-of-life-kinoko-gold-ahcc-500-mg-60-vegicaps-quality-of-life",
+  "label_url": "https://qualityoflife.net/products/ahcc-kinoko-gold-500-mg",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p39.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p39",
+      "pages": [
+        48
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p39",
+    "p39_84"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p39",
+      "product_id": "p39",
+      "dose_descriptor": "AHCC 500 мг",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[138]",
+        "scenario_key": "p39"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p39",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 56
+          },
+          "result": {
+            "id": "p39",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 56,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 56,
+                "total_quantity": "112"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "112",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "112",
+            "packages_to_buy": 2,
+            "quantity_after_course": "8",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 56,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p39_84",
+      "product_id": "p39",
+      "dose_descriptor": "AHCC 500 мг",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[139]",
+        "scenario_key": "p39_84"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p39_84",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 84
+          },
+          "result": {
+            "id": "p39_84",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 84,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 84,
+                "total_quantity": "168"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "168",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "168",
+            "packages_to_buy": 3,
+            "quantity_after_course": "12",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 84,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "product_id": "device",
+  "name": "BIOMEDIS TRINITY",
+  "strength_and_package_label": "Аппарат • не препарат и не добавка",
+  "programme_portion": [
+    "Аппаратный блок предусмотрен со второй половины активной фазы.",
+    "При желании можно приобрести аппарат для дома или найти клинику, предлагающую биорезонансные процедуры."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Эффективность биорезонанса для диагностики и лечения паразитарных инфекций не подтверждена. Этот блок не заменяет медицинское лечение.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    53
+  ],
+  "product_url": "https://biomedis-shop.ru/products/biomedis-5",
+  "label_url": "https://biomedis-shop.ru/products/biomedis-5",
+  "optional": true,
+  "optional_source": "catalogue_20261119 items.device.optional",
+  "use_status": "optional_device_not_established_antiparasitic_treatment",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.device",
+      "pages": [
+        53
+      ]
+    }
+  ],
+  "stock_scenario_ids": [],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

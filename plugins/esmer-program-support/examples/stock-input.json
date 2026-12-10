@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "synthetic-capsules-not-a-prescription",
+      "unit": "capsule",
+      "daily_quantity": 2,
+      "intake_days": 51,
+      "package_quantity": 90,
+      "remaining_quantity": 0
+    },
+    {
+      "id": "synthetic-liquid-not-a-prescription",
+      "unit": "ml",
+      "package_quantity": 50,
+      "remaining_quantity": 10,
+      "segments": [
+        { "label": "Этап А", "daily_quantity": "0.5", "intake_days": 10 },
+        { "label": "Этап Б", "daily_quantity": "1.5", "intake_days": 30 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "product_id": "p6",
+  "name": "Solgar Artichoke Leaf Extract",
+  "strength_and_package_label": "300 мг экстракта листьев артишока / капсула • 60 капсул",
+  "programme_portion": [
+    "2 капсулы с завтраком и 1 капсула с обедом - всего 3 капсулы в сутки.",
+    "Суточная порция - 900 мг артишока.",
+    "Подготовка, активный этап и первые 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Base 10 preparation + 51 active days; conditional 91-day inventory is distinct from recovery leftover-only policy.",
+    "Таблицы на 91 день - условная полная закупка. На восстановлении v10 продолжение четырёх базовых групп из остатка не требует обязательной докупки."
+  ],
+  "source_catalogue_pages": [
+    3
+  ],
+  "product_url": "https://www.rigla.ru/product/solgar-ekstrakt-listyev-artishoka-kaps-no60-88221",
+  "label_url": "https://solgarvitamin.ru/product/ekstrakt-iz-listev-artishoka/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p6.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p6",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "source_id": "user_decisions_20261119",
+      "location": "Подтверждённые порции/разгон; конкретная карточка"
+    }
+  ],
+  "stock_scenario_ids": [
+    "p6"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p6",
+      "product_id": "p6",
+      "dose_descriptor": "300 мг экстракта артишока",
+      "strength_amount_per_stock_unit_as_source": 300,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[0]",
+        "scenario_key": "p6"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p6:start",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "3",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p6:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "3",
+                "intake_days": 61,
+                "total_quantity": "183"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "183",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "183",
+            "packages_to_buy": 4,
+            "quantity_after_course": "57",
+            "warnings": [],
+            "full_intake_days_per_package": 20
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p6:full",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "3",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "3",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p6:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "3",
+                "intake_days": 61,
+                "total_quantity": "183"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "3",
+                "intake_days": 30,
+                "total_quantity": "90"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "273",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "273",
+            "packages_to_buy": 5,
+            "quantity_after_course": "27",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p6:continuation",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "57",
+            "daily_quantity": "3",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p6:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "3",
+                "intake_days": 30,
+                "total_quantity": "90"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "90",
+            "remaining_quantity": "57",
+            "quantity_to_buy": "33",
+            "packages_to_buy": 1,
+            "quantity_after_course": "27",
+            "warnings": [],
+            "full_intake_days_per_package": 20
+          }
+        }
+      ],
+      "daily_quantity": "3",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 4,
+        "total": 5,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "product_id": "urso500",
+  "name": "Урсофальк / Урсосан 500 мг",
+  "strength_and_package_label": "Урсодезоксихолевая кислота • 50 таблеток",
+  "programme_portion": [
+    "Пример при назначении 500 мг УДХК в сутки: 1 таблетка по 500 мг.",
+    "Для расчёта принят период 51 день. Режим приёма - по назначению врача."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Individual medical decision and manufacturer instructions; catalogue arithmetic is not a universal programme prescription."
+  ],
+  "source_catalogue_pages": [
+    32
+  ],
+  "product_url": "https://uteka.ru/product/ursofalk-330533/",
+  "label_url": "https://uteka.ru/product/ursofalk-330533/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.urso500.optional",
+  "use_status": "individual_prescription_only_not_universal_programme_dose",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.urso500",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "urso500"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "urso500",
+      "product_id": "urso500",
+      "dose_descriptor": "500 мг УДХК",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "50",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[27]",
+        "scenario_key": "urso500"
+      },
+      "arithmetic_only": true,
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "urso500",
+            "unit": "tablet",
+            "package_quantity": "50",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "urso500",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 51,
+                "total_quantity": "51"
+              }
+            ],
+            "package_quantity": "50",
+            "total_quantity": "51",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "51",
+            "packages_to_buy": 2,
+            "quantity_after_course": "49",
+            "warnings": [],
+            "full_intake_days_per_package": 50
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

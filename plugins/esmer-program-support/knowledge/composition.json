@@ -1,0 +1,309 @@
+{
+  "checked_date": "2026-11-26",
+  "confirmed_facts": [
+    {
+      "product": "BIORAY Artemisia & Clove 59 ml",
+      "fact": "Содержит чёрный орех, Wormwood, Artemisia annua и гвоздику; всего девять активных компонентов. Спирт около 20%. Общая смесь 2856 мг на 208 капель; индивидуальные количества трав и туйона не раскрыты.",
+      "source": [
+        "https://www.bioray.com/products/artemisia-clove-organic",
+        "https://cdn.shopify.com/s/files/1/0542/6082/6283/files/COA040725_Artemisia-Clove-Bioray.pdf?v=1750447182",
+        "https://dsld.od.nih.gov/label/333995"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не добавлять по умолчанию отдельные орех/полынь/гвоздику. Нельзя вычислить мг каждой травы из массы всей proprietary blend. Условный объём протокола не равен подтверждению безопасности сочетания.",
+      "fact_id": "CF01",
+      "original_project_evidence_locator": "tmp/herbal-ratios-deep-20261125/bioray.json",
+      "original_project_evidence_bundled": false
+    },
+    {
+      "product": "BIORAY Artemisia & Clove: календарь",
+      "fact": "Производитель задаёт приём по весу; два приёма в день, две недели приёма, неделя перерыва, ещё две недели.",
+      "source": [
+        "https://www.bioray.com/products/artemisia-clove-organic"
+      ],
+      "checked": "2026-11-25",
+      "limit": "В каталоге проекта13 капель трижды/сутки являются отдельным редакционным расходом. Запас на51 приёмный день не устанавливает непрерывный курс51 день.",
+      "fact_id": "CF02"
+    },
+    {
+      "product": "Nature's Answer Black Walnut & Wormwood alcohol-free liquid",
+      "fact": "Четыре компонента: гвоздика, чёрный орех, Artemisia annua и Artemisia absinthium. На новой официальной этикетке2000 мг общего dry-herb equivalent на2 мл(1:1); индивидуальных долей нет.",
+      "source": [
+        "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+        "https://naturesanswer.com/cdn/shop/files/natures-answer-black-walnut-wormwood-extract-alcohol-free-liquid-1oz-supplement-facts-CB5.png?v=1782763607&width=2000"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не путать с отдельным Black Walnut Hulls.2000 мг не являются массой одной полыни. Старые этикетки460 мг экстракта/2000 мг эквивалента и срок до10 дней не переносить без сверки купленной версии.",
+      "fact_id": "CF03"
+    },
+    {
+      "product": "Nature's Answer Black Walnut Hull Extract alcohol-free",
+      "fact": "Отдельный экстракт кожуры чёрного ореха; текущий сайт рекомендует2 мл трижды в день.",
+      "source": [
+        "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Редакционные2 мл/сутки из каталога не называть производительской дозой6 мл/сутки. Название/бренд сами по себе не определяют наличие полыни или гвоздики.",
+      "fact_id": "CF04"
+    },
+    {
+      "product": "NOW Green Black Walnut Wormwood Complex liquid SKU4982",
+      "fact": "Кожура чёрного ореха+Artemisia absinthium+гвоздика; спирт около52%. Две собственные пипетки=1,6 мл. Инструкция:1/2-2 пипетки дважды в день, постепенное повышение в течение двух недель и неделя перерыва перед повторением.",
+      "source": [
+        "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не называть эту версию alcohol-free, не переносить её объём пипетки на другой бренд. Другая марка с надписью alcohol-free не изменяет состав NOW. Есть ограничения при заболеваниях печени/почек и беременности/ГВ.",
+      "fact_id": "CF05"
+    },
+    {
+      "product": "«Отварчик пей», полынь90 капсул по200 мг",
+      "fact": "Монокомпонентная микронизированная горькая полынь. Маркировка производителя:2 капсулы дважды до еды; текст сайта15 дней, изображение инструкции3-4 недели.",
+      "source": [
+        "https://otvarchik-pei.ru/products/polyn-gorkaya-altaiyskaya-v-kapsulah-100046"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Неразрешённое расхождение срока. Редакционная схема1 капсула дважды/сутки=400 мг и51 приёмный день отличается от инструкции800 мг/сутки.90x200 нельзя подменять60x500; число упаковок должно ссылаться на выбранную фактическую схему.",
+      "fact_id": "CF06",
+      "original_project_evidence_locator": "audit/flow3-open-questions-2026-11-21/revision/independent-dose-stock-review.json",
+      "original_project_evidence_bundled": false
+    },
+    {
+      "product": "Artemisia absinthium / EMA",
+      "fact": "Действующая монография требует указания туйона и экспозиции ниже6 мг/сутки. Туйон нейротоксичен; противопоказания включают обструкцию желчных путей, холангит, заболевания печени и аллергию на астровые. Беременность/ГВ и возраст до18 лет не рекомендуются.",
+      "source": [
+        "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Текущая формулировка: при симптомах дольше двух недель обратиться к специалисту; абсолютное «максимум две недели» относится к старой монографии. Соблюдение доз отдельных средств не доказывает безопасность суммарной тройной комбинации.",
+      "fact_id": "CF07"
+    },
+    {
+      "product": "Enzymedica Candidase regular",
+      "fact": "Стандартная версия содержит целлюлазу и протеазу. Официальная этикетка:на2 капсулы60000 CU и230000 HUT; на1 капсулу30000 CU и115000 HUT.",
+      "source": [
+        "https://enzymedica.com/products/candidase-candida-enzymes",
+        "https://enzymedica.com/cdn/shop/files/wQWAEhzg.jpg?v=1730897453&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Активности каталога19.11 на одну капсулу подтверждены; не брать данные порции2 капсулы как силу одной. Целлюлозные препараты с механизмом замедленного высвобождения требуют учёта отдельного предупреждения производителя.",
+      "label_serving_capsules": 2,
+      "per_capsule": {
+        "cellulase_CU": 30000,
+        "protease_HUT": 115000
+      },
+      "fact_id": "CF08"
+    },
+    {
+      "product": "Enzymedica Candidase Extra Strength",
+      "fact": "Это иной состав:добавлены гемицеллюлаза, Bacillus subtilis, калий, растительные компоненты и эфирные масла.",
+      "source": [
+        "https://enzymedica.com/products/candidase-extra-strength-enzymes"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не подтверждать замену стандартного Candidase только словомExtra и не переносить капсулы1:1 без состава/активностей.",
+      "fact_id": "CF09"
+    },
+    {
+      "product": "Enzymedica Repair Gold",
+      "fact": "Содержит папаин и серрапептазу. Официальная порция2 капсулы; на1 капсулу:бромелайн600 GDU,протеаза65000 HUT,амилаза4000 DU,каталаза50 Baker,папаин1500000 PU,серрапептаза40000 SPU,липаза345 FIP.",
+      "source": [
+        "https://enzymedica.com/products/repair-gold-muscle-joint-repair",
+        "https://enzymedica.com/cdn/shop/files/G6GZ_Qgc_587bcef1-a6a9-4931-9632-fe714bbeee1c.jpg?v=1730823844&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "На актуальной этикетке указано наличие сульфитов. Отдельный папаин не добавляется автоматически; протокольная1 капсула отличается от инструкции2 капсулы2-3 раза в день.",
+      "label_serving_capsules": 2,
+      "per_capsule": {
+        "bromelain_GDU": 600,
+        "protease_HUT": 65000,
+        "amylase_DU": 4000,
+        "catalase_Baker": 50,
+        "papain_PU": 1500000,
+        "serrapeptase_SPU": 40000,
+        "lipase_FIP": 345
+      },
+      "fact_id": "CF10"
+    },
+    {
+      "product": "Enzymedica Immune Defense Extra Strength",
+      "fact": "На1 капсулу:протеаза300000 HUT,каталаза100 Baker,серрапептаза80000 SPU,Mucolase16 мг.",
+      "source": [
+        "https://enzymedica.com/products/enzyme-defense-extra-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-extra-strength-2.png?v=1714151565&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Официальный приём1 капсула дважды/сутки, протокольный расчёт1/сутки является отдельной редакционной схемой.",
+      "label_serving_capsules": 1,
+      "per_capsule": {
+        "protease_HUT": 300000,
+        "catalase_Baker": 100,
+        "serrapeptase_SPU": 80000,
+        "mucolase_mg": 16
+      },
+      "fact_id": "CF11"
+    },
+    {
+      "product": "Enzymedica Immune Defense Regular Strength",
+      "fact": "На1 капсулу:протеаза150000 HUT,каталаза50 Baker,серрапептаза40000 SPU,Mucolase8 мг. Две Regular соответствуют одной Extra по этим четырём показателям.",
+      "source": [
+        "https://enzymedica.com/products/immune-defense-regular-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-immune-support-2.png?v=1714151724&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Это арифметическое сравнение четырёх активных компонентов, не полная клиническая взаимозаменяемость и не автоматическое назначение.",
+      "label_serving_capsules": 1,
+      "per_capsule": {
+        "protease_HUT": 150000,
+        "catalase_Baker": 50,
+        "serrapeptase_SPU": 40000,
+        "mucolase_mg": 8
+      },
+      "fact_id": "CF12"
+    },
+    {
+      "product": "Enzymedica MucoStop",
+      "fact": "12 ферментов. Официальная порция2 капсулы:29700 DU амилазы,90000 HUT протеазы,Mucolase60 мг,целлюлаза800 CU и другие. На1 капсулу Mucolase30 мг,целлюлаза400 CU.",
+      "source": [
+        "https://enzymedica.com/products/mucostop-seasonal-allergies",
+        "https://enzymedica.com/cdn/shop/files/mucostop-seasonal-allergies-2.png?v=1714202747&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не говорить, что MucoStop вообще не содержит целлюлазу:она есть,но активность намного ниже Candidase. Состав и активности различаются; MucoStop не считать равноценной заменой. Его опциональность является правилом проекта.",
+      "label_serving_capsules": 2,
+      "per_capsule": {
+        "amylase_DU": 14850,
+        "protease_HUT": 45000,
+        "glucoamylase_AGU": 50,
+        "mucolase_mg": 30,
+        "beta_glucanase_BGU": 60,
+        "alpha_galactosidase_GalU": 100,
+        "cellulase_CU": 400,
+        "pectinase_Endo_PGU": 350,
+        "xylanase_XU": 550,
+        "lipase_FIP": 570,
+        "invertase_SU": 15,
+        "hemicellulase_HCU": 30
+      },
+      "fact_id": "CF13"
+    },
+    {
+      "product": "Сравнение ферментов",
+      "fact": "Масса капсулы и единицы ферментативной активности не взаимозаменяемы. Сравнивают фермент,активность,размер порции и состав.",
+      "source": [
+        "https://enzymedica.com/pages/faq"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не считать550 мг экстракта/комплекса автоматически эквивалентом500 мг и не выдавать порцию производителя за утверждённую дозу программы.",
+      "fact_id": "CF14"
+    },
+    {
+      "product": "Пробиэль Био / Probielle Bio",
+      "fact": "10 млрд КОЕ;L.acidophilus NCFM,L.paracasei Lpc-37,B.lactis Bi-07 иBl-04. Капсула325 мг;фасовки10/20. По вкладышу1 капсула с едой,10 дней с возможностью повторения.",
+      "source": [
+        "https://probielle.ru/upload/iblock/9ff/Probielle_Bio.pdf"
+      ],
+      "checked": "2026-11-26",
+      "limit": "30 дней из программы-отдельный горизонт/схема,не исходная длительность инструкции. Пробиэль Comfort/Immune/ветеринарные средства не считать тем же продуктом.",
+      "fact_id": "CF15"
+    },
+    {
+      "product": "Metagenics UltraFlora Restore",
+      "fact": "Четыре штамма совпадают с Пробиэль Био:NCFM,Lpc-37,Bi-07,Bl-04. Текущая версия20 млрд КОЕ/капсула,30 капсул,1 капсула/день.",
+      "source": [
+        "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Количество КОЕ и пропорции не означают идентичную эффективность. Старый каталог2016 указывал10 млрд-проверять фактическую версию; не менять на другойUltraFlora по названию.",
+      "fact_id": "CF16"
+    },
+    {
+      "product": "Максилак стандартный для взрослых",
+      "fact": "Синбиотик:9 штаммов,4,5 млрд КОЕ/капсула и пребиотический компонент;на официальном сайте1 капсула/сутки.",
+      "source": [
+        "https://maxilac.ru/for-adult/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Другой штаммовый состав относительно Пробиэль Био. Продуктовая альтернатива по задаче,не подтверждённый точный эквивалент;другие формыМаксилак требуют отдельной проверки.",
+      "fact_id": "CF17"
+    },
+    {
+      "product": "DAIGO10 мл",
+      "fact": "Метабиотический продукт:метаболиты16 штаммовLactobacillus,вода,молочная/лимонная кислоты;текущая карточка также перечисляет витаминK2. Не является живым пробиотиком или антибиотиком.",
+      "source": [
+        "https://daigo.ru/catalog/metabiotik-daigo-10ml"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не заменять по одному совпадению словаpostbiotic. ДозыDAIGO не переносят наАктофлор/Хилак. Новая карточка добавляетK2 без установленного здесь количества-при необходимости сверять точную этикетку.",
+      "fact_id": "CF18"
+    },
+    {
+      "product": "Актофлор-С и Хилак форте",
+      "fact": "В каталоге проекта указаны как возможные альтернативы метабиотического блока с собственным составом и инструкциями;тождественностьDAIGO не установлена.",
+      "source": [
+        "https://actoflor.ru/instructions-actS-ru.pdf",
+        "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf"
+      ],
+      "checked": "2026-11-19",
+      "limit": "Число упаковок на90 дней не устанавливает непрерывный90-дневный курс. Не называть лекарства иБАДы идентичными;Хилак нельзя автоматически заменить пробиотиком с живыми бактериями.",
+      "source_kind": "local_catalog_and_previously_verified_official_instructions",
+      "fact_id": "CF19"
+    },
+    {
+      "product": "SmartLife «Липосомальная система сна» текущая веб-версия",
+      "fact": "Текущая официальная карточка не перечисляет мелатонин:на0,2 млB6 2 мг,экстракт гриффонии1 мг,масляные экстракты4 мг.2 нажатия=0,2 мл;30 мл=150 заявленных порций.",
+      "source": [
+        "https://smartlife.bio/catalog/vitaminy-i-mineraly/liposomalnaya-sistema-sna/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не переносить прежнее одобрение или прежнюю формулу:актуальная веб-версия не является мелатонином1 мг. Требуется этикетка купленного флакона. Количество5-HTP из массыэкстракта гриффонии не установлено.",
+      "fact_id": "CF20"
+    },
+    {
+      "product": "Коллоидное серебро для приёма внутрь",
+      "fact": "NCCIH/FDA:доказанной лечебной пользы приёма внутрь нет;возможны аргирия,взаимодействия и другие серьёзные нежелательные эффекты.",
+      "source": [
+        "https://www.nccih.nih.gov/health/colloidal-silver-what-you-need-to-know"
+      ],
+      "checked": "2026-11-26",
+      "limit": "PPM/миллилитры/число распылений позволяют условно посчитать массу/объём,но не безопасную лечебную дозу и не эквивалентность. В протоколе20.11 приём внутрь исключён;не возвращать из старого каталога.",
+      "fact_id": "CF21"
+    }
+  ],
+  "official_urls": {
+    "bioray": "https://www.bioray.com/products/artemisia-clove-organic",
+    "bioray_coa_2025": "https://cdn.shopify.com/s/files/1/0542/6082/6283/files/COA040725_Artemisia-Clove-Bioray.pdf?v=1750447182",
+    "bioray_nih_label": "https://dsld.od.nih.gov/label/333995",
+    "natures_answer_blend": "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+    "natures_answer_blend_label": "https://naturesanswer.com/cdn/shop/files/natures-answer-black-walnut-wormwood-extract-alcohol-free-liquid-1oz-supplement-facts-CB5.png?v=1782763607&width=2000",
+    "natures_answer_single": "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz",
+    "now_blend": "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid",
+    "otvarchik": "https://otvarchik-pei.ru/products/polyn-gorkaya-altaiyskaya-v-kapsulah-100046",
+    "ema_wormwood": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf",
+    "candidase": "https://enzymedica.com/products/candidase-candida-enzymes",
+    "candidase_extra": "https://enzymedica.com/products/candidase-extra-strength-enzymes",
+    "repair_gold": "https://enzymedica.com/products/repair-gold-muscle-joint-repair",
+    "immune_extra": "https://enzymedica.com/products/enzyme-defense-extra-strength",
+    "immune_regular": "https://enzymedica.com/products/immune-defense-regular-strength",
+    "mucostop": "https://enzymedica.com/products/mucostop-seasonal-allergies",
+    "enzyme_activity_units": "https://enzymedica.com/pages/faq",
+    "probielle": "https://probielle.ru/upload/iblock/9ff/Probielle_Bio.pdf",
+    "ultraflora": "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic",
+    "maxilac": "https://maxilac.ru/for-adult/",
+    "daigo": "https://daigo.ru/catalog/metabiotik-daigo-10ml",
+    "actoflor": "https://actoflor.ru/instructions-actS-ru.pdf",
+    "hylak": "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf",
+    "silver_nccih": "https://www.nccih.nih.gov/health/colloidal-silver-what-you-need-to-know",
+    "smartlife_sleep": "https://smartlife.bio/catalog/vitaminy-i-mineraly/liposomalnaya-sistema-sna/",
+    "label_candidase": "https://enzymedica.com/cdn/shop/files/wQWAEhzg.jpg?v=1730897453&width=1600",
+    "label_repair-gold": "https://enzymedica.com/cdn/shop/files/G6GZ_Qgc_587bcef1-a6a9-4931-9632-fe714bbeee1c.jpg?v=1730823844&width=1600",
+    "label_immune-extra": "https://enzymedica.com/cdn/shop/files/enzyme-defense-extra-strength-2.png?v=1714151565&width=1600",
+    "label_immune-regular": "https://enzymedica.com/cdn/shop/files/enzyme-defense-immune-support-2.png?v=1714151724&width=1600",
+    "label_mucostop": "https://enzymedica.com/cdn/shop/files/mucostop-seasonal-allergies-2.png?v=1714202747&width=1600"
+  },
+  "use_rules": [
+    "Подтверждено первичными источниками в указанную дату; это не одобрение всех сочетаний.",
+    "Полная инструкция точного товара имеет приоритет над описанием продавца и старой перепиской.",
+    "Количества на порцию и на капсулу различать. Долю травы в proprietary blend не выводить из DER."
+  ]
+}

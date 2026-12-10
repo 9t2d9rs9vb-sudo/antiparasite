@@ -1,0 +1,172 @@
+{
+  "product_id": "daigo_alt",
+  "name": "Актофлор-С",
+  "strength_and_package_label": "2 мл / тюбик-капельница • 30 тюбиков",
+  "programme_portion": [
+    "По 1 тюбику 2 мл дважды в день во время еды, разводя каждый в стакане воды.",
+    "В инструкции курс - от двух недель до месяца; повторение согласуют отдельно."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Альтернатива по направлению поддержки микрофлоры, не копия DAIGO. Запас на 90 дней не означает автоматически назначенный непрерывный курс.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate.",
+    "Курс производителя 14-30 дней;90-дневный запас не разрешает продление."
+  ],
+  "source_catalogue_pages": [
+    36
+  ],
+  "product_url": "https://uteka.ru/product/aktoflor-s-342575/",
+  "label_url": "https://actoflor.ru/instructions-actS-ru.pdf",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.daigo_alt.optional",
+  "use_status": "alternative_option_not_identical_formula_or_effect",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.daigo_alt",
+      "pages": [
+        36
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "actoflor_30",
+    "actoflor_90"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF19"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "actoflor_30",
+      "product_id": "daigo_alt",
+      "dose_descriptor": "2 мл",
+      "strength_amount_per_stock_unit_as_source": 2,
+      "source_unit_label": "тюбик",
+      "unit": "portion",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[36]",
+        "scenario_key": "actoflor_30"
+      },
+      "arithmetic_only": true,
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "actoflor_30",
+            "unit": "portion",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 30,
+            "manufacturer_course_days": 30
+          },
+          "result": {
+            "id": "actoflor_30",
+            "unit": "portion",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "60",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "60",
+            "packages_to_buy": 2,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 30,
+      "manufacturer_course_field_basis": "Верхняя граница указанного курса Актофлор-С:2 недели-месяц.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "actoflor_90",
+      "product_id": "daigo_alt",
+      "dose_descriptor": "2 мл",
+      "strength_amount_per_stock_unit_as_source": 2,
+      "source_unit_label": "тюбик",
+      "unit": "portion",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[37]",
+        "scenario_key": "actoflor_90"
+      },
+      "arithmetic_only": true,
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "actoflor_90",
+            "unit": "portion",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 90,
+            "manufacturer_course_days": 30
+          },
+          "result": {
+            "id": "actoflor_90",
+            "unit": "portion",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 90,
+                "total_quantity": "180"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "180",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "180",
+            "packages_to_buy": 6,
+            "quantity_after_course": "0",
+            "warnings": [
+              "Расчётные приёмные дни превышают указанный курс производителя. Расчёт запаса не разрешает продление или повторение курса."
+            ],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 90,
+      "manufacturer_course_field_basis": "Верхняя граница указанного курса Актофлор-С:2 недели-месяц.",
+      "expected_catalogue_packages": {
+        "packages": 6
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

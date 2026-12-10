@@ -1,0 +1,33 @@
+# Секреты Telegram и любые ключи — никогда не коммитить
+.telegram-local/
+*.session
+*.session-journal
+api_hash
+.env
+.env.*
+*.pem
+*.key
+
+# Данные участниц (переписки, анкеты, карточки, отзывы, разборы) — только на Mac
+audit/
+plugins/esmer-program-support/knowledge/cohort3/
+outputs/elizzbet-unsent-*/
+outputs/flow2-contacts-*/
+outputs/flow2-results-*/
+outputs/marathon-monitoring-*/
+outputs/response-rhythm-*/
+outputs/Отзывы*
+outputs/Полные отзывы*
+outputs/Результаты второго потока*
+разборы от эсмер/
+project-files/protocol-db/chat-audit/
+antiparasite-chat-audit.html
+antiparasite-new-webinars-review.html
+
+# Черновое и служебное
+tmp/
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+output/plugins/*.zip

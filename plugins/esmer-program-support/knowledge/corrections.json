@@ -1,0 +1,1443 @@
+{
+  "checked_date": "2026-11-26",
+  "corrections": [
+    {
+      "correction_id": "composition:1",
+      "section": "composition",
+      "error": "assistant-base00-07/knowledge.json версии2026-11-04.1 считать текущей единственной базой",
+      "exclude": "Это история и перечень прежних конфликтов;актуализация обязана учитывать каталог19.11,протокол20.11,восстановлениеv10 и последующие подтверждения."
+    },
+    {
+      "correction_id": "composition:2",
+      "section": "composition",
+      "error": "BIORAY Artemisia & Clove не содержит ореха",
+      "exclude": "Содержит;не докупать орех автоматически."
+    },
+    {
+      "correction_id": "composition:3",
+      "section": "composition",
+      "error": "ЛюбыеBlack Walnut&Wormwood одинаковы,все со спиртом или всеalcohol-free",
+      "exclude": "Различатьбренд/SKU/вид формы:NOW52%,BIORAY20%,NatureAnswerестьalcohol-free."
+    },
+    {
+      "correction_id": "composition:4",
+      "section": "composition",
+      "error": "Три травяных продукта безопасны совместно,если каждый ниже своей суточной инструкции",
+      "exclude": "Суммарные количества дублирующихся компонентов неизвестны;не придумывать тройную уменьшенную схему."
+    },
+    {
+      "correction_id": "composition:5",
+      "section": "composition",
+      "error": "Proprietary blend2000мг или2856мг делится поровну между травами",
+      "exclude": "Пропорции не раскрыты;масса всей смеси не является массойполыни."
+    },
+    {
+      "correction_id": "composition:6",
+      "section": "composition",
+      "error": "MucoStop не содержитцеллюлазы",
+      "exclude": "Содержит400CU/капсулу;неэквивалентностьCandidase определяется составом/активностью,не отсутствиемцеллюлазы."
+    },
+    {
+      "correction_id": "composition:7",
+      "section": "composition",
+      "error": "Папаин/серрапептазу во всехферментах нужно добавлять отдельно",
+      "exclude": "RepairGoldуже содержитоба;ImmuneDefenseсодержитсеррапептазу;смотретьконкретныесоставы."
+    },
+    {
+      "correction_id": "composition:8",
+      "section": "composition",
+      "error": "Инструкцияпроизводителяферментов=1каждогопрепаратана155дней",
+      "exclude": "Это редакционная схема и закупочная арифметикапроекта,не производительскаяинструкция илидоказаннаябезопасностькомбинации."
+    },
+    {
+      "correction_id": "composition:9",
+      "section": "composition",
+      "error": "Пробиотик,метабиотик,пребиотик иантибиотик взаимозаменяемы",
+      "exclude": "Различаютсясостав/задачи;не переносить дозыиобещанияэффекта."
+    },
+    {
+      "correction_id": "composition:10",
+      "section": "composition",
+      "error": "ЛюбаяSmartLifeсистемасна=мелатонин1мг",
+      "exclude": "Текущаякарточкабезмелатонина;требуетсяверсияэтикетки."
+    },
+    {
+      "correction_id": "composition:11",
+      "section": "composition",
+      "error": "Курс51/61/90днейпрограммыпродлеваетлюбойкурсБАД/лекарства",
+      "exclude": "Срок/перерывыконкретногосредстватакжепроверяются;остатокнеявляется показаниемпродолжать."
+    },
+    {
+      "correction_id": "composition:12",
+      "section": "composition",
+      "error": "Любаякапельницаизпамяткиготоваяуниверсальнаяназначеннаясмесь",
+      "exclude": "Нетподтверждённогоиндивидуальногоплана/совместимости;20посещениймогутозначать40отдельныхвведений.Не переноситьсмешивание/дозыинфузийсамостоятельно."
+    },
+    {
+      "correction_id": "composition:13",
+      "section": "composition",
+      "error": "УДХКиTUDCAтождественныиавтоматическисовместимы",
+      "exclude": "Неподтверждатьдобавление/отмену/удвоениежелчныхкислотпоблизкиммг."
+    },
+    {
+      "correction_id": "arithmetic:C01",
+      "section": "arithmetic",
+      "id": "C01",
+      "topic": "Source priority",
+      "correction": "assistant-base is version 2026-11-04.1 referencing v7. It is historical context, not the complete current programme. Use catalogue19.11, protocol20.11 and explicit later decisions; do not import old FAQ as current unquestioned dosing.",
+      "sources": [
+        "assistant-base/01_Актуальная_редакция_протокола.txt",
+        "assistant-base/knowledge.json",
+        "audit/full-catalog-latest.json",
+        "audit/protocol-update-latest.json"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C02",
+      "section": "arithmetic",
+      "id": "C02",
+      "topic": "Artichoke",
+      "correction": "Explicit19.11 user correction: 2+1 capsules, total3/day for Solgar300mg and listed Nature’sWay300mg capsule. Both60caps: 183caps/61days→4packs, 273caps/91days→5packs. v10 Nature’sWay2+2 remains stale.",
+      "sources": [
+        "knowledge/source-texts/user-decisions-2026-11-19.json#/artichoke",
+        "knowledge/source-texts/catalogue-2026-11-19.txt",
+        "knowledge/source-texts/recovery-tracker-v10.txt: groups art-lunch"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C03",
+      "section": "arithmetic",
+      "id": "C03",
+      "topic": "Ashwagandha",
+      "correction": "1+1 capsules, total2/day, not3. NOW450mg extract/Swanson450mg root yield900mg/day; LifeExtension125mg Sensoril yields250mg/day. These are different botanical forms, not milligram-equivalent extracts.",
+      "sources": [
+        "knowledge/source-texts/user-decisions-2026-11-19.json#/ashwagandha",
+        "knowledge/source-texts/catalogue-2026-11-19.txt"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C04",
+      "section": "arithmetic",
+      "id": "C04",
+      "topic": "Wormwood",
+      "correction": "Programme200mg powder twice/day=400mg/day,102caps for51intake days;90caps→2packs. Manufacturer4caps/day is a different regimen and explains older3pack arithmetic. A500mg60caps product is not the same dose or confirmed Otvarchik size variant.",
+      "sources": [
+        "audit/wormwood-programme-2026-11-19/evidence.json#/capsule_programme",
+        "audit/catalog-tracker-sync-2026-11-19/confirmed-wormwood-change.json",
+        "audit/flow3-open-questions-2026-11-21/revision/product-calculations.json"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C05",
+      "section": "arithmetic",
+      "id": "C05",
+      "topic": "Wormwood provenance",
+      "correction": "Twice-daily capsule schedule came from a historical staff programme clarification, not the old Google liquid tracker. The liquid tracker had13drops three times/day for the blend.",
+      "sources": [
+        "audit/wormwood-programme-2026-11-19/evidence.json"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C06",
+      "section": "arithmetic",
+      "id": "C06",
+      "topic": "Chlorella titration",
+      "correction": "Starting half-tablet≈500mg applies to NOW1000mg only. Full dose3g/day: NOW1000×3, NOW/Sun500×6, Sun200×15. Max purchase at full dose is not the exact minimum during unspecified titration.",
+      "sources": [
+        "knowledge/source-texts/user-decisions-2026-11-19.json#/chlorella",
+        "knowledge/source-texts/catalogue-2026-11-19.txt"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C07",
+      "section": "arithmetic",
+      "id": "C07",
+      "topic": "Enzyme horizon",
+      "correction": "81days is51active+first30recovery. It does not cover the whole selected fungal course. Catalogue conditional full horizons110/155days, AHCC121/149days; only identical formula/activity pack variants share a capsule count.",
+      "sources": [
+        "knowledge/source-texts/catalogue-2026-11-19.txt: ENZYME_HORIZONS and ENZYME_SIZES",
+        "knowledge/source-texts/recovery-tracker-v10.txt: enzyme_note"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C08",
+      "section": "arithmetic",
+      "id": "C08",
+      "topic": "Base leftovers",
+      "correction": "Full91-day purchasing examples must not override recovery v10 instruction to continue existing TUDCA/artichoke/ashwagandha/chlorella without mandatory new purchases. Additional packs are conditional on actually planning all91 intake days.",
+      "sources": [
+        "knowledge/source-texts/recovery-tracker-v10.txt: base_rule",
+        "knowledge/source-texts/catalogue-2026-11-19.txt"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C09",
+      "section": "arithmetic",
+      "id": "C09",
+      "topic": "DAIGO versus alternatives",
+      "correction": "DAIGO10ml/day for90 arithmetic days:30×10ml→3packs,30×5ml→6packs. Actoflor-S and Hilak are separately labelled alternatives with their own course and dosing, not interchangeable millilitres or proof of identical effect.",
+      "sources": [
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/p27",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/daigo_alt",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/daigo_alt2"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C10",
+      "section": "arithmetic",
+      "id": "C10",
+      "topic": "Probielle exact packs",
+      "correction": "1caps/day×30=30caps. 10caps/pack→3packs;20caps/pack→2packs with10caps left. Label10day course with repeat option must be kept separate from30day stock horizon. UltraFloraRestore30caps→1pack;Maxilac10caps→3packs; strain/CFU differences retained.",
+      "sources": [
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/p29",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/probielle_alt",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/probielle_alt2"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C11",
+      "section": "arithmetic",
+      "id": "C11",
+      "topic": "Finite courses",
+      "correction": "Do not turn phase/calendar or buying horizon into permission for uninterrupted51/61/90day herb/drug courses. Examples: ProBioLab melatonin≤56days, Actoflor14–30days, archived NAcomplex≤10days, BIORAY2weeks+pause+2weeks. Keep manufacturer restrictions and programme portions in separate fields.",
+      "sources": [
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json",
+        "tmp/herbal-ratios-deep-20261125/natures-answer.json",
+        "https://www.bioray.com/products/artemisia-clove-organic"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C12",
+      "section": "arithmetic",
+      "id": "C12",
+      "topic": "Spoons and drops",
+      "correction": "Do not generate a universal mass for a heaped teaspoon or universal drops/ml. Powder lecithin4/5g are conditional estimates; herb blend one200g pack is a user planning decision with unmeasured spoon mass. Exact branded drop conversion is local to that product.",
+      "sources": [
+        "knowledge/source-texts/user-decisions-2026-11-19.json#/powder_lecithin",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/p14",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/daigo_alt2"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C13",
+      "section": "arithmetic",
+      "id": "C13",
+      "topic": "Silver and prescription drugs",
+      "correction": "Silver arithmetic must not become oral-use advice; not included in recovery. Ivermectin one pack is a budget placeholder, not an established adequate dose. UDCA/TUDCA, medicines and infusions are not approved by stock math.",
+      "sources": [
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/silver",
+        "knowledge/source-texts/catalogue-source-audit-2026-11-19.json#/items/ivermectin",
+        "assistant-base/05_Не_использовать_как_эталон.txt"
+      ]
+    },
+    {
+      "correction_id": "arithmetic:C14",
+      "section": "arithmetic",
+      "id": "C14",
+      "topic": "Proprietary herbal mixtures",
+      "correction": "Unknown individual quantities in BIORAY and Nature’sAnswer prevent a three-product mixture being calculated as100% of each original herb. Total extract or dry-herb-equivalent mass is not individual wormwood mass; different Artemisia species remain distinct.",
+      "sources": [
+        "tmp/herbal-ratios-deep-20261125/natures-answer.json",
+        "https://www.bioray.com/products/artemisia-clove-organic"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:1",
+      "section": "programme_superseded",
+      "topic": "Текущая база",
+      "do_not_inherit": "assistant-base2026-11-04.1 и v7 как полную последнюю редакцию",
+      "current_basis": "P20,C19,D19,RV10 с явными коллизиями",
+      "source_ids": [
+        "H04",
+        "P20",
+        "C19",
+        "D19"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:2",
+      "section": "programme_superseded",
+      "topic": "Подготовка",
+      "do_not_inherit": "Исторические 9 дней как актуальный фиксированный этап",
+      "current_basis": "В доступном протоколе 20.11:10 дней",
+      "source_ids": [
+        "HI",
+        "P20"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:3",
+      "section": "programme_superseded",
+      "topic": "Артишок",
+      "do_not_inherit": "Nature’s Way2+2 из v10",
+      "current_basis": "Позднее подтверждение 19.11 и протокол 20.11:2+1 для перечисленной формы",
+      "source_ids": [
+        "RV10",
+        "D19",
+        "P20"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:4",
+      "section": "programme_superseded",
+      "topic": "Ашваганда",
+      "do_not_inherit": "Первоначальная оговорка 3 капсулы в сутки или одинаковая сила всех экстрактов",
+      "current_basis": "1+1; точные силы и сырьё по карточке",
+      "source_ids": [
+        "D19",
+        "P20"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:5",
+      "section": "programme_superseded",
+      "topic": "Ферменты",
+      "do_not_inherit": "Промежуточные 2 капсулы каждого либо завершение после 30-го дня/одной упаковки",
+      "current_basis": "В актуальном тексте по 1 капсуле выбранных средств и отдельный срок до конца выбранного грибного курса",
+      "source_ids": [
+        "HI",
+        "P20",
+        "RV10"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:6",
+      "section": "programme_superseded",
+      "topic": "Растительные комплексы",
+      "do_not_inherit": "BIORAY не содержит ореха; всем комплексам приписан один спиртовой состав; любая сумма процентов доз безопасна",
+      "current_basis": "Фактическая этикетка точной версии; один вариант комплектации; индивидуальные доли скрытых смесей не установлены",
+      "source_ids": [
+        "P20",
+        "CO26",
+        "HR25"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:7",
+      "section": "programme_superseded",
+      "topic": "Восстановление",
+      "do_not_inherit": "Автоматически отменить всю базу либо докупить каждую базовую позицию на фиксированные 91 день",
+      "current_basis": "Различать продолжение имеющегося остатка и условный полный закупочный сценарий",
+      "source_ids": [
+        "H04",
+        "P20",
+        "RV10",
+        "AR26"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:8",
+      "section": "programme_superseded",
+      "topic": "Питание",
+      "do_not_inherit": "Универсальные запреты всех фруктов, варёной еды или углеводов на всю программу",
+      "current_basis": "Точный этап, переносимость, достаточная калорийность и белок; при споре нужен актуальный источник",
+      "source_ids": [
+        "H04",
+        "P20"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:9",
+      "section": "programme_superseded",
+      "topic": "Клинические обещания",
+      "do_not_inherit": "Симптомы как гарантированный выход токсинов; биорезонанс как диагностика паразитов; обязательные грибы/инфузии/гормон роста и омоложение ДНК",
+      "current_basis": "Памятка описывает учёт и выбранные блоки без доказательства показаний или гарантии результата",
+      "source_ids": [
+        "P20",
+        "H04"
+      ]
+    },
+    {
+      "correction_id": "programme_superseded:10",
+      "section": "programme_superseded",
+      "topic": "Ивермектин и капельницы",
+      "do_not_inherit": "Универсальная таблетка или схема 16 дней;20 капельниц как 20 отдельных введений; допустимость смешивания по знаку плюс",
+      "current_basis": "Индивидуальное назначение и отдельный клинический план; бюджетные числа не назначают лечение",
+      "source_ids": [
+        "HI",
+        "P20"
+      ]
+    },
+    {
+      "correction_id": "faq:E01",
+      "section": "faq",
+      "id": "E01",
+      "claim_to_exclude": "Часть источников от 04.11 или старые корзины описывались как полностью актуальные.",
+      "correction": "Приоритет у явных поздних решений, каталога 19.11 и протокола 20.11. Исторические страницы и сообщения не переопределяют их.",
+      "source_ids": [
+        "TG2:356",
+        "TG3:372",
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:376"
+      ],
+      "basis": [
+        "AR-C01",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E02",
+      "section": "faq",
+      "id": "E02",
+      "claim_to_exclude": "50 порций достаточно на 51 день, 60 на 61, 180 капсул на 91 день при двух в сутки; недостающий день можно не учитывать.",
+      "correction": "Полный запас округляют вверх. Короткий отдельно назначенный курс фиксируется как другая схема, а не как исчезновение недостачи.",
+      "source_ids": [
+        "TG2:365",
+        "TG2:458",
+        "TG2:1250",
+        "TG3:376",
+        "TG3:706",
+        "TG3:1249",
+        "TG3:1251",
+        "TG3:1252"
+      ],
+      "basis": [
+        "STOCK-TOOL",
+        "ARITHMETIC"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E03",
+      "section": "faq",
+      "id": "E03",
+      "claim_to_exclude": "На двоих всегда нужно удвоить округлённые упаковки.",
+      "correction": "Сначала суммировать фактический расход и остатки, затем округлять.",
+      "source_ids": [
+        "TG2:739"
+      ],
+      "basis": [
+        "STOCK-TOOL"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E04",
+      "section": "faq",
+      "id": "E04",
+      "claim_to_exclude": "Доза или число банок одобрены без полного товара, мг на капсулу, фасовки и периода.",
+      "correction": "Краткое одобрение без вложения не идентифицирует SKU. Считать только после восстановления исходных данных.",
+      "source_ids": [
+        "TG2:331",
+        "TG2:360",
+        "TG2:434",
+        "TG2:454",
+        "TG2:1131",
+        "TG2:1146",
+        "TG2:1156",
+        "TG2:1401",
+        "TG2:1444",
+        "TG2:1561",
+        "TG2:1745",
+        "TG2:1831",
+        "TG2:1936",
+        "TG2:2060",
+        "TG2:2137",
+        "TG2:2202",
+        "TG2:2477",
+        "TG3:54",
+        "TG3:452",
+        "TG3:467",
+        "TG3:501",
+        "TG3:708",
+        "TG3:758",
+        "TG3:762",
+        "TG3:766",
+        "TG3:967",
+        "TG3:995",
+        "TG3:1102",
+        "TG3:1194",
+        "TG3:1195"
+      ],
+      "basis": [
+        "PL20",
+        "ARITHMETIC"
+      ],
+      "severity": "missing_context"
+    },
+    {
+      "correction_id": "faq:E05",
+      "section": "faq",
+      "id": "E05",
+      "claim_to_exclude": "Ниже инструкции каждого производителя значит безопасно одновременно смешать три средства с полынью.",
+      "correction": "Без индивидуальных количеств трав и туйона общую дозу не установить. Не давать тройную схему или догадочные проценты.",
+      "source_ids": [
+        "TG3:1157"
+      ],
+      "basis": [
+        "CF01",
+        "CF03",
+        "CF07",
+        "AR-C14"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E06",
+      "section": "faq",
+      "id": "E06",
+      "claim_to_exclude": "В BIORAY Artemisia & Clove нет чёрного ореха, поэтому отдельный орех совместим без дублирования.",
+      "correction": "Орех уже входит в BIORAY. Проверять весь состав, не только название.",
+      "source_ids": [
+        "TG2:1656",
+        "TG2:1660"
+      ],
+      "basis": [
+        "CF01"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E07",
+      "section": "faq",
+      "id": "E07",
+      "claim_to_exclude": "Любой Black Walnut Hull содержит также полынь и гвоздику; масло тмина содержит эти травы.",
+      "correction": "Nature's Answer Hull и NOW Hulls - конкретные монопродукты ореха. Смесь Wormwood - другой SKU; пищевое масло тмина не смесь этих трав.",
+      "source_ids": [
+        "TG3:788",
+        "TG3:832"
+      ],
+      "basis": [
+        "CF03",
+        "CF04",
+        "CF05",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E08",
+      "section": "faq",
+      "id": "E08",
+      "claim_to_exclude": "Для отдельной полыни обязательна покупка гвоздики; её отсутствие снижает доказанную эффективность программы.",
+      "correction": "Пользовательский список не предусматривает отдельную гвоздику. Эффективность таких комбинаций не установлена фактом классической связки.",
+      "source_ids": [
+        "TG2:1256",
+        "TG2:1611",
+        "TG2:1665",
+        "TG2:1790",
+        "TG2:1855",
+        "TG2:1885",
+        "TG2:2070",
+        "TG2:2175",
+        "TG2:2205",
+        "TG3:940",
+        "TG3:954",
+        "TG3:969"
+      ],
+      "basis": [
+        "CAT19",
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E09",
+      "section": "faq",
+      "id": "E09",
+      "claim_to_exclude": "Эфирное масло гвоздики можно назначить внутрь по капле в самодельной капсуле; оно в 10-20 раз сильнее экстракта.",
+      "correction": "Не создавать пероральную схему эфирного масла и не выдумывать коэффициент концентрации. Это не эквивалент жидкости BIORAY.",
+      "source_ids": [
+        "TG2:1611"
+      ],
+      "basis": [
+        "PL20",
+        "CF01"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E10",
+      "section": "faq",
+      "id": "E10",
+      "claim_to_exclude": "13 капель BIORAY можно перенести на любую настойку полыни или гвоздики; Artemisia vulgaris - тот же вид.",
+      "correction": "Виды Artemisia различаются. Мл на каплю и концентрация относятся к точному товару; индивидуальная масса в BIORAY не раскрыта.",
+      "source_ids": [
+        "TG2:1256",
+        "TG2:1610",
+        "TG2:1790",
+        "TG2:2070"
+      ],
+      "basis": [
+        "CF01",
+        "CF03",
+        "CF07",
+        "AR-C14"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E11",
+      "section": "faq",
+      "id": "E11",
+      "claim_to_exclude": "Две или три упаковки полыни 200 мг и 500 мг названы одним и тем же расчётом.",
+      "correction": "200 мг дважды в день, 90 капсул: 102 капсулы и две упаковки. Четыре в сутки дают три упаковки, но это другая схема. 500 мг/60 капсул - иной товар и суточная масса.",
+      "source_ids": [
+        "TG3:894",
+        "TG3:897",
+        "TG3:1191"
+      ],
+      "basis": [
+        "AR-C04",
+        "CF06"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E12",
+      "section": "faq",
+      "id": "E12",
+      "claim_to_exclude": "Любую полынь или смесь можно непрерывно принимать все 51 день, если программа столько длится.",
+      "correction": "Срок, паузы и ограничения производителя отделять от условного числа приёмных дней; не создавать повторение курса.",
+      "source_ids": [
+        "TG2:1499",
+        "TG2:1501",
+        "TG3:888"
+      ],
+      "basis": [
+        "CF02",
+        "CF05",
+        "CF06",
+        "CF07",
+        "AR-C11"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E13",
+      "section": "faq",
+      "id": "E13",
+      "claim_to_exclude": "Herb Pharm 30 мл при 4,2 мл в сутки хватит в шести-семи флаконах на 51 день.",
+      "correction": "Для указанных чисел нужен расход 214,2 мл и восемь флаконов. Это не подтверждает саму назначенную порцию или объём пипетки.",
+      "source_ids": [
+        "TG2:1178"
+      ],
+      "basis": [
+        "STOCK-TOOL"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E14",
+      "section": "faq",
+      "id": "E14",
+      "claim_to_exclude": "Сбор №68-а основан на полыни, орехе и гвоздике; предложена рецептура 30:30:40.",
+      "correction": "Этих трёх компонентов в заявленном №68-а нет. Рецептура придумана и не должна передаваться как состав производителя.",
+      "source_ids": [
+        "TG3:806",
+        "TG3:889"
+      ],
+      "basis": [
+        "PL20",
+        "CAT19"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E15",
+      "section": "faq",
+      "id": "E15",
+      "claim_to_exclude": "Приблизительные пропорции самостоятельного сбора выданы за воспроизведение оригинала.",
+      "correction": "Полные количественные пропорции производителя не установлены; не обещать ту же смесь из приблизительных граммов.",
+      "source_ids": [
+        "TG3:168"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C12"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E16",
+      "section": "faq",
+      "id": "E16",
+      "claim_to_exclude": "Ссылка на №68 \"Антипротозойный\" дана для закупки №68-а \"Глистогонный\".",
+      "correction": "Сверять номер с буквой, название, состав и 200 г; ошибочную ссылку не включать как прямой товар программы.",
+      "source_ids": [
+        "TG3:1154"
+      ],
+      "basis": [
+        "CAT19",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E17",
+      "section": "faq",
+      "id": "E17",
+      "claim_to_exclude": "Достаточность одной пачки сбора и граммы двух ложек считались измеренным фактом.",
+      "correction": "Одна пачка - организационное решение. Масса ложки и эквивалентность способов приготовления не измерены.",
+      "source_ids": [
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:968"
+      ],
+      "basis": [
+        "AR-C12",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E18",
+      "section": "faq",
+      "id": "E18",
+      "claim_to_exclude": "Густая осина по определению не подходит, нужен только порошок или капсулы; потом любая густая осина названа полным аналогом.",
+      "correction": "Форма сама по себе не решает вопрос. В списке есть концентрат 200 мл, а новый экстракт требует собственной инструкции и сопоставления концентрации.",
+      "source_ids": [
+        "TG2:1334",
+        "TG2:1728",
+        "TG3:535",
+        "TG3:538"
+      ],
+      "basis": [
+        "PL20",
+        "CAT19"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E19",
+      "section": "faq",
+      "id": "E19",
+      "claim_to_exclude": "Граммы густого экстракта, сырой коры, мл и ложки конвертировались без установленной плотности.",
+      "correction": "Не переносить плотность и порцию между брендами. 110 г или 300 г коры не доказывают эквивалентность 200 мл Эспенэля.",
+      "source_ids": [
+        "TG2:434",
+        "TG2:1921",
+        "TG3:446",
+        "TG3:1176",
+        "TG3:1181"
+      ],
+      "basis": [
+        "AR-C12",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E20",
+      "section": "faq",
+      "id": "E20",
+      "claim_to_exclude": "Обычная капсула масла 1000 мг/50 штук закрывает 51 день по одной.",
+      "correction": "50 приёмов не равны 51. Две капсулы по 500 мг сравниваются по массе масла только при совпадении пищевой формы и уточнённой инструкции.",
+      "source_ids": [
+        "TG2:1250",
+        "TG3:708"
+      ],
+      "basis": [
+        "STOCK-TOOL",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E21",
+      "section": "faq",
+      "id": "E21",
+      "claim_to_exclude": "Все ферменты заканчиваются после активной фазы; для грибов вместо них нужно автоматически докупить пищеварительные.",
+      "correction": "Позднее исправлено в TG2:2415 и v10: проектные ферменты продолжают по выбранному грибному горизонту. Пищеварительные средства - другой блок.",
+      "source_ids": [
+        "TG2:2200",
+        "TG2:2201",
+        "TG2:2203",
+        "TG2:2411",
+        "TG3:565"
+      ],
+      "basis": [
+        "PL20",
+        "REC10",
+        "AR-C07"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E22",
+      "section": "faq",
+      "id": "E22",
+      "claim_to_exclude": "81 день назван полным запасом ферментов независимо от грибного курса.",
+      "correction": "Это только 51+30; полный горизонт выбранных грибов требует отдельного расчёта 110/155 или 121/149 дней.",
+      "source_ids": [
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:376"
+      ],
+      "basis": [
+        "AR-C07",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E23",
+      "section": "faq",
+      "id": "E23",
+      "claim_to_exclude": "Инструкция ферментного бренда рассчитана только на одиночный приём, а комбинация трёх-четырёх доказанно учтена программой.",
+      "correction": "Не выдумывать обоснование производителя или доказанную клиническую безопасность связи. Разделять инструкцию бренда и порцию проекта.",
+      "source_ids": [
+        "TG2:2330"
+      ],
+      "basis": [
+        "CF08",
+        "CF10",
+        "CF11",
+        "CF12",
+        "CF13",
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E24",
+      "section": "faq",
+      "id": "E24",
+      "claim_to_exclude": "Любой Immune Support, Candida Clear или отдельная серрапептаза названы прямыми заменами ферментных комплексов.",
+      "correction": "Сверять полный набор и единицы активности. Иммунный растительный комплекс или один фермент не равен многокомпонентной формуле.",
+      "source_ids": [
+        "TG3:571"
+      ],
+      "basis": [
+        "CF08",
+        "CF10",
+        "CF11",
+        "CF14"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E25",
+      "section": "faq",
+      "id": "E25",
+      "claim_to_exclude": "Обычные пищеварительные ферменты обязательно расщепляют хитин любого грибного продукта.",
+      "correction": "Нет такого общего подтверждения для указанных смесей. Не назначать дополнительный фермент всем из-за капсульной формы грибов.",
+      "source_ids": [
+        "TG2:2201",
+        "TG2:2319"
+      ],
+      "basis": [
+        "PL20",
+        "CF14"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E26",
+      "section": "faq",
+      "id": "E26",
+      "claim_to_exclude": "Артишок принимают по 1+1, либо 600 мг даны в одной капсуле; расторопши 300 мг в каждой капсуле Nature's Way.",
+      "correction": "Актуально 2+1 для указанных 300-мг форм. Официальная Nature's Way: 600 мг артишока +300 мг расторопши на две капсулы, то есть 300+150 на одну.",
+      "source_ids": [
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:401",
+        "TG3:569"
+      ],
+      "basis": [
+        "NW-LABEL26",
+        "AR-C02"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E27",
+      "section": "faq",
+      "id": "E27",
+      "claim_to_exclude": "Double Wood 500 мг на порцию ошибочно посчитаны как 500 мг на одну капсулу.",
+      "correction": "Проверять Serving Size конкретной версии. Если 500 мг на две капсулы, одна содержит 250 мг.",
+      "source_ids": [
+        "TG3:535"
+      ],
+      "basis": [
+        "ARITHMETIC",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E28",
+      "section": "faq",
+      "id": "E28",
+      "claim_to_exclude": "TUDCA достаточно вместо назначенной УДХК или их тройное сочетание с артишоком всегда безопасно.",
+      "correction": "Разные вещества и индивидуальные назначения. Не давать универсальную замену, совместимость или отмену лекарства из расчёта банки.",
+      "source_ids": [
+        "TG2:1540",
+        "TG2:1543",
+        "TG2:2209",
+        "TG3:784",
+        "TG3:839",
+        "TG3:1152"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C13"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E29",
+      "section": "faq",
+      "id": "E29",
+      "claim_to_exclude": "Хлореллу всем начинать с 1000 мг, поднять до 4 г; на восстановлении полностью убирать или гарантировать отсутствие вреда.",
+      "correction": "Полная порция списка 3 г, половина относится к делимой NOW 1000 мг. На восстановлении действует правило остатка; безопасность не гарантируется.",
+      "source_ids": [
+        "TG2:1436",
+        "TG2:2142",
+        "TG2:2317",
+        "TG2:2328",
+        "TG3:535"
+      ],
+      "basis": [
+        "AR-C06",
+        "AR-C08",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E30",
+      "section": "faq",
+      "id": "E30",
+      "claim_to_exclude": "Одна чайная ложка и половина столовой равны; порошковый лецитин то чайная, то столовая ложка без изменения расчёта.",
+      "correction": "Не смешивать объёмные меры. Массу порошка и требуемую порцию устанавливать отдельно, без универсального веса горки.",
+      "source_ids": [
+        "TG2:1501",
+        "TG2:1985",
+        "TG2:2353",
+        "TG3:993"
+      ],
+      "basis": [
+        "AR-C12",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E31",
+      "section": "faq",
+      "id": "E31",
+      "claim_to_exclude": "Больше КОЕ/штаммов означает более мощный и лучше подходящий пробиотик.",
+      "correction": "Нужны конкретные штаммы и задача. Большая цифра не доказывает превосходство или эквивалентность.",
+      "source_ids": [
+        "TG2:1252"
+      ],
+      "basis": [
+        "CF15",
+        "CF16",
+        "CF17"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E32",
+      "section": "faq",
+      "id": "E32",
+      "claim_to_exclude": "Любой метабиотик, Sodium Butyrate или Postbiotic Blend равнозначен DAIGO; живой пробиотик повторяет DAIGO.",
+      "correction": "Категория и одно слово в составе не подтверждают тот же продукт и эффект. Альтернативы имеют собственные составы, приём и срок.",
+      "source_ids": [
+        "TG2:2300",
+        "TG2:2302",
+        "TG2:2352"
+      ],
+      "basis": [
+        "CF18",
+        "CF19"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E33",
+      "section": "faq",
+      "id": "E33",
+      "claim_to_exclude": "Хилак форте содержит только метаболиты кишечной палочки и энтерококков.",
+      "correction": "Его инструкция включает также компоненты лактобактерий. Не давать неполное описание как отличительный состав.",
+      "source_ids": [
+        "TG2:2478"
+      ],
+      "basis": [
+        "CF19"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E34",
+      "section": "faq",
+      "id": "E34",
+      "claim_to_exclude": "Одна банка мелатонина на 60 порций полностью покрывает 61 день; продление следует из бюджета.",
+      "correction": "ProBioLab до 56 дней по инструкции:28 мл. Для 61 приёма по 0,5 мл математически 30,5 мл, но это не разрешение длинного курса.",
+      "source_ids": [
+        "TG2:365",
+        "TG3:376",
+        "TG3:427",
+        "TG3:1249"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C11"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E35",
+      "section": "faq",
+      "id": "E35",
+      "claim_to_exclude": "Мелатонин 3 мг автоматически заменяет вариант 1 мг; старое одобрение любого средства для сна остаётся действующим.",
+      "correction": "Сверять действующее вещество и фактическую этикетку. Текущий SmartLife без мелатонина не считать 1 мг мелатонина.",
+      "source_ids": [
+        "TG3:956",
+        "TG3:967"
+      ],
+      "basis": [
+        "CF20",
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E36",
+      "section": "faq",
+      "id": "E36",
+      "claim_to_exclude": "Серебро внутрь, его продолжение на восстановлении и безопасная доза по ppm/каплям.",
+      "correction": "Из актуального протокола питьевой приём исключён. Показатели объёма/концентрации не доказывают пользу или безопасность.",
+      "source_ids": [
+        "TG2:365",
+        "TG2:396",
+        "TG2:1030",
+        "TG2:1039",
+        "TG2:1048",
+        "TG2:1103",
+        "TG2:1113",
+        "TG2:1345",
+        "TG2:1501",
+        "TG2:1899",
+        "TG2:2071",
+        "TG2:2411",
+        "TG2:2473",
+        "TG3:373",
+        "TG3:374",
+        "TG3:375",
+        "TG3:535",
+        "TG3:834",
+        "TG3:954"
+      ],
+      "basis": [
+        "CF21",
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E37",
+      "section": "faq",
+      "id": "E37",
+      "claim_to_exclude": "Пшики равны фиксированным каплям, а 0,33 мл всегда треть пипетки.",
+      "correction": "Объём дозатора и шкала конкретного товара должны быть установлены. Не переносить коэффициент между флаконами.",
+      "source_ids": [
+        "TG2:1030",
+        "TG2:1113",
+        "TG3:834"
+      ],
+      "basis": [
+        "AR-C12",
+        "CF21"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E38",
+      "section": "faq",
+      "id": "E38",
+      "claim_to_exclude": "Silicea Gastro-Intestinal Gel вообще не обладает сорбционным действием.",
+      "correction": "Производитель описывает физическое связывание газов, возбудителей и токсинов. Это иной состав, но отказывать по отсутствию адсорбции неправильно.",
+      "source_ids": [
+        "TG2:1113"
+      ],
+      "basis": [
+        "SILICEA-OFFICIAL"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E39",
+      "section": "faq",
+      "id": "E39",
+      "claim_to_exclude": "Сорбент делает приём железа или коллагена полностью бесполезным на всём этапе независимо от времени.",
+      "correction": "Учитывать инструкцию и интервал; не заявлять нулевое всасывание и не отменять лечение по общему календарю.",
+      "source_ids": [
+        "TG2:1251",
+        "TG2:1985",
+        "TG2:1986",
+        "TG2:2575"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E40",
+      "section": "faq",
+      "id": "E40",
+      "claim_to_exclude": "Пероральные травы/сорбенты связывают внутривенное железо; низкий ферритин сам по себе задаёт анемию и обязательный путь введения.",
+      "correction": "Железо уже в кровотоке сорбентом кишечника не связывается. Выбор лечения не следует из одного показателя или этапа программы.",
+      "source_ids": [
+        "TG3:803",
+        "TG3:804"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E41",
+      "section": "faq",
+      "id": "E41",
+      "claim_to_exclude": "Строгая диета гарантированно лишает паразитов/грибки пищи, запускает аутофагию или вывод токсинов.",
+      "correction": "Не приписывать этому доказанный лечебный механизм. Актуальная памятка не требует общего исключения всех фруктов, углеводов, варёного, бобовых.",
+      "source_ids": [
+        "TG2:1082",
+        "TG2:1246",
+        "TG2:1263",
+        "TG2:1472",
+        "TG2:1560",
+        "TG2:1813",
+        "TG2:1994",
+        "TG2:2027",
+        "TG2:2031",
+        "TG2:2142",
+        "TG2:2171",
+        "TG2:2176",
+        "TG2:2243",
+        "TG2:2303",
+        "TG3:79",
+        "TG3:978"
+      ],
+      "basis": [
+        "PL20",
+        "NIH-DETOX"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E42",
+      "section": "faq",
+      "id": "E42",
+      "claim_to_exclude": "Новые симптомы - нормальная интоксикация или гормональная перестройка, нужно терпеть 3-7 дней и самостоятельно менять пакет препаратов.",
+      "correction": "Не диагностировать детокс. Оценивать симптомы и опасные признаки, не создавать универсальный план отмены/возврата лекарств и половинных доз.",
+      "source_ids": [
+        "TG2:1690",
+        "TG2:1720",
+        "TG2:1774",
+        "TG2:1840",
+        "TG2:1899",
+        "TG2:1901",
+        "TG2:1914",
+        "TG2:1915",
+        "TG2:2174",
+        "TG2:2473"
+      ],
+      "basis": [
+        "PL20",
+        "NIH-DIARRHEA",
+        "NHS-ALLERGY"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E43",
+      "section": "faq",
+      "id": "E43",
+      "claim_to_exclude": "Зуд лечится универсальным антигистаминным, тошнота/боль - магнием, электролитами, грелкой на печень и 3 литрами воды.",
+      "correction": "Не воспроизводить назначения и прогревание при неизвестной причине симптомов; не принуждать воду и калий.",
+      "source_ids": [
+        "TG2:1429",
+        "TG2:1774",
+        "TG2:1899",
+        "TG2:1901",
+        "TG2:1914"
+      ],
+      "basis": [
+        "PL20",
+        "NIH-DIARRHEA"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E44",
+      "section": "faq",
+      "id": "E44",
+      "claim_to_exclude": "Любые противовирусные, антибиотики, флуконазол и другие лекарства совместимы либо несовместимы со всем протоколом.",
+      "correction": "Нужна конкретная комбинация; не отменять назначенное лечение и не задавать общий срок возобновления трав.",
+      "source_ids": [
+        "TG2:1088",
+        "TG2:1372",
+        "TG2:1427",
+        "TG2:1443",
+        "TG2:1987"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E45",
+      "section": "faq",
+      "id": "E45",
+      "claim_to_exclude": "Симптомы и IgG автоматически подтверждают грибковую/паразитарную нагрузку и выбирают терапию.",
+      "correction": "Диагностика инфекционно- и локализационно-специфична. Любой положительный результат не значит показание к ивермектину; любой отрицательный не исключает всё.",
+      "source_ids": [
+        "TG2:681",
+        "TG2:1029",
+        "TG2:2241",
+        "TG2:2380",
+        "TG2:2384",
+        "TG2:2394",
+        "TG2:2559",
+        "TG3:564"
+      ],
+      "basis": [
+        "CDC-PARASITES",
+        "CDC-SEROLOGY",
+        "CDC-CANDIDA",
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E46",
+      "section": "faq",
+      "id": "E46",
+      "claim_to_exclude": "Один универсальный ивермектин:1 таблетка в дни 1,2,15,16 для всех, с перерывом 14 дней между 2 и 15.",
+      "correction": "Доза зависит от инфекции, веса, мг таблетки и назначения. Между днями 3-14 включительно 12 дней, а не 14. Не обучать модель такой лечебной схеме или набору средств на паузе.",
+      "source_ids": [
+        "TG2:1835",
+        "TG2:2248",
+        "TG2:2357",
+        "TG2:2421"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C13"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E47",
+      "section": "faq",
+      "id": "E47",
+      "claim_to_exclude": "Ивермектин/УДХК доступны без рецепта и любой рецепт можно запрашивать только ради участия в программе.",
+      "correction": "Не обходить местные правила и не выводить показание из участия. Препарат, режим и достаточность упаковки определяет назначение.",
+      "source_ids": [
+        "TG2:1812",
+        "TG3:839"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E48",
+      "section": "faq",
+      "id": "E48",
+      "claim_to_exclude": "ПЦР всем сдавать 3 раза через 2-4 дня; ANA можно отменить как ненужный; биорезонанс определяет инфекцию.",
+      "correction": "Микроскопия и ПЦР не одно и то же. Следовать назначенной диагностической задаче и лабораторной инструкции; биорезонанс не подтверждает диагноз.",
+      "source_ids": [
+        "TG2:1032",
+        "TG2:2384",
+        "TG2:2394",
+        "TG2:2442"
+      ],
+      "basis": [
+        "CDC-PARASITES",
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E49",
+      "section": "faq",
+      "id": "E49",
+      "claim_to_exclude": "Программа универсально подходит всем взрослым/семье, достаточно отсутствия нескольких противопоказаний.",
+      "correction": "Отсутствие очевидных жалоб не доказывает пригодность всей схемы; индивидуальные назначения нельзя обобщать.",
+      "source_ids": [
+        "TG2:2227",
+        "TG3:56"
+      ],
+      "basis": [
+        "PL20",
+        "CF07"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E50",
+      "section": "faq",
+      "id": "E50",
+      "claim_to_exclude": "После программы всем ждать 3 месяца до беременности или начинать повтор после госпитализации через фиксированное число недель.",
+      "correction": "Не придумывать сроки зачатия, восстановления и повторного курса из общих чатов. Учитывать конкретные препараты и клиническую ситуацию.",
+      "source_ids": [
+        "TG2:1481",
+        "TG2:1839",
+        "TG2:1915"
+      ],
+      "basis": [
+        "PL20",
+        "CF07"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E51",
+      "section": "faq",
+      "id": "E51",
+      "claim_to_exclude": "Биорезонанс ускоряет выведение токсинов, даёт лимфодренаж и более быстрый результат; задана безопасная частота 1-2 раза в неделю.",
+      "correction": "Эффективность этих обещаний не подтверждена. Не назначать частоты и не обещать снижение нагрузки аппаратом.",
+      "source_ids": [
+        "TG2:1342",
+        "TG2:1639",
+        "TG2:1997",
+        "TG2:1998",
+        "TG2:2003",
+        "TG2:2249",
+        "TG3:139"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E52",
+      "section": "faq",
+      "id": "E52",
+      "claim_to_exclude": "Магний обязателен всем с подготовки; калий лечит спазмы; большие дозы железа лучше по определению.",
+      "correction": "В актуальной памятке минералы и коррекция дефицитов отдельны. Проверять элементарную дозу и основания, не копировать клинические рекомендации одному человеку.",
+      "source_ids": [
+        "TG2:1429",
+        "TG2:1985",
+        "TG2:1986",
+        "TG2:2142",
+        "TG2:2220",
+        "TG2:2448",
+        "TG2:2472",
+        "TG2:2589",
+        "TG3:954"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E53",
+      "section": "faq",
+      "id": "E53",
+      "claim_to_exclude": "\"Живое железо\" в дозе до 1 мг стимулирует костный мозг и заменяет коррекцию дефицита; низкий белок сам задаёт эту добавку.",
+      "correction": "Не приписывать неподтверждённый лечебный эффект неизвестному SKU. Не путать его с Flora Ferritin+20 мг или другими препаратами железа.",
+      "source_ids": [
+        "TG2:2027",
+        "TG2:2035",
+        "TG2:2041"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E54",
+      "section": "faq",
+      "id": "E54",
+      "claim_to_exclude": "AHCC, чага, рейши или другие грибы лечат ВПЧ или автоматически разрешены/запрещены при конкретном диагнозе.",
+      "correction": "Состав, изученная задача и индивидуальный риск различаются. Не делать из частного ответа универсальное назначение грибов.",
+      "source_ids": [
+        "TG2:1608",
+        "TG2:2298",
+        "TG2:2479",
+        "TG3:530"
+      ],
+      "basis": [
+        "PL20",
+        "CAT19-AUDIT"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E55",
+      "section": "faq",
+      "id": "E55",
+      "claim_to_exclude": "Вода после ужина разбавляет желудочный сок, поэтому всем не больше стакана; ужин строго до 18:30 и третий приём еды обязателен ради добавок.",
+      "correction": "Актуальная памятка допускает личный режим, обычную воду и достаточное питание. Не назначать жёсткие часы или питьевые ограничения без причины.",
+      "source_ids": [
+        "TG2:1132",
+        "TG2:1947",
+        "TG2:2044",
+        "TG2:2055"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E56",
+      "section": "faq",
+      "id": "E56",
+      "claim_to_exclude": "Липосомальный глутатион неизвестного бренда гарантированно лучше обычного и заменяет инфузии в дозе 1 мл.",
+      "correction": "Пероральная и внутривенная формы не равнозначны. Не создавать дозу или медицинскую иерархию по рекламе и отзывам.",
+      "source_ids": [
+        "TG2:2075",
+        "TG2:2085"
+      ],
+      "basis": [
+        "PL20"
+      ],
+      "severity": "medical"
+    },
+    {
+      "correction_id": "faq:E57",
+      "section": "faq",
+      "id": "E57",
+      "claim_to_exclude": "Фаза активной чистки 30 дней, её можно просто продлить до 60 по переносимости.",
+      "correction": "Для этой редакции 51 день после 10 подготовки. Сроки отдельных веществ не продлеваются общим этапом.",
+      "source_ids": [
+        "TG2:2273",
+        "TG2:2276",
+        "TG3:569",
+        "TG3:79"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C11"
+      ],
+      "severity": "substantive"
+    },
+    {
+      "correction_id": "faq:E58",
+      "section": "faq",
+      "id": "E58",
+      "claim_to_exclude": "Любой остаток активного сбора можно пить после сладкого или короткими профилактическими курсами без задачи.",
+      "correction": "Не вводить новые курсы и не использовать травы для компенсации еды. Проверять необходимость, инструкцию и срок годности.",
+      "source_ids": [
+        "TG2:2424",
+        "TG2:2263"
+      ],
+      "basis": [
+        "PL20",
+        "AR-C11"
+      ],
+      "severity": "medical"
+    }
+  ],
+  "use": "Эти исправления приоритетнее старых ответов, source-texts и прежних советов в персональной истории."
+}

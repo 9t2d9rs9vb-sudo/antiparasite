@@ -1,0 +1,162 @@
+{
+  "product_id": "urso250",
+  "name": "Урсофальк / Урсосан 250 мг",
+  "strength_and_package_label": "Урсодезоксихолевая кислота • 50 капсул",
+  "programme_portion": [
+    "Пример при назначении 500 мг УДХК в сутки: 2 капсулы по 250 мг.",
+    "Для расчёта принят период 51 день. Режим приёма - по назначению врача."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Individual medical decision and manufacturer instructions; catalogue arithmetic is not a universal programme prescription."
+  ],
+  "source_catalogue_pages": [
+    32
+  ],
+  "product_url": "https://uteka.ru/product/ursosan-33429/",
+  "label_url": "https://uteka.ru/product/ursofalk-99066/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.urso250.optional",
+  "use_status": "individual_prescription_only_not_universal_programme_dose",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.urso250",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "urso250",
+    "urso250_100"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "urso250",
+      "product_id": "urso250",
+      "dose_descriptor": "250 мг УДХК",
+      "strength_amount_per_stock_unit_as_source": 250,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "50",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[26]",
+        "scenario_key": "urso250"
+      },
+      "arithmetic_only": true,
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "urso250",
+            "unit": "capsule",
+            "package_quantity": "50",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "urso250",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 51,
+                "total_quantity": "102"
+              }
+            ],
+            "package_quantity": "50",
+            "total_quantity": "102",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "102",
+            "packages_to_buy": 3,
+            "quantity_after_course": "48",
+            "warnings": [],
+            "full_intake_days_per_package": 25
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "urso250_100",
+      "product_id": "urso250",
+      "dose_descriptor": "250 мг УДХК",
+      "strength_amount_per_stock_unit_as_source": 250,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "100",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[28]",
+        "scenario_key": "urso250_100"
+      },
+      "arithmetic_only": true,
+      "use_status": "individual_prescription_only_not_universal_programme_dose",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "urso250_100",
+            "unit": "capsule",
+            "package_quantity": "100",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "urso250_100",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 51,
+                "total_quantity": "102"
+              }
+            ],
+            "package_quantity": "100",
+            "total_quantity": "102",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "102",
+            "packages_to_buy": 2,
+            "quantity_after_course": "98",
+            "warnings": [],
+            "full_intake_days_per_package": 50
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

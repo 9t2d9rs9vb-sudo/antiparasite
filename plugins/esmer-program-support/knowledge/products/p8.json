@@ -1,0 +1,672 @@
+{
+  "product_id": "p8",
+  "name": "NOW Ashwagandha",
+  "strength_and_package_label": "450 мг экстракта корня и листьев / капсула • 90 капсул",
+  "programme_portion": [
+    "По 1 капсуле с двумя приёмами пищи - всего 2 капсулы в сутки.",
+    "Суточная порция - 900 мг экстракта ашваганды.",
+    "Подготовка, активный этап и первые 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "* Другие фасовки NOW 450 мг при 2 капсулах в сутки: 30 капсул - 5 упаковок на 61 день, всего 7 на 91; 120 капсул - 2 на оба периода; 180 капсул - 1 на 61 день и 2 на 91.",
+    "Base 10 preparation + 51 active days; conditional 91-day inventory is distinct from recovery leftover-only policy.",
+    "Таблицы на 91 день - условная полная закупка. На восстановлении v10 продолжение четырёх базовых групп из остатка не требует обязательной докупки."
+  ],
+  "source_catalogue_pages": [
+    6
+  ],
+  "product_url": "https://myfitlife.ru/now-ashwagandha-450-mg-90-kap/",
+  "label_url": "https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p8.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p8",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "source_id": "user_decisions_20261119",
+      "location": "Подтверждённые порции/разгон; конкретная карточка"
+    }
+  ],
+  "stock_scenario_ids": [
+    "p8",
+    "p8_pack30_61",
+    "p8_pack30_91",
+    "p8_pack90_61",
+    "p8_pack90_91",
+    "p8_pack120_61",
+    "p8_pack120_91",
+    "p8_pack180_61",
+    "p8_pack180_91"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p8",
+      "product_id": "p8",
+      "dose_descriptor": "450 мг экстракта ашваганды",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[2]",
+        "scenario_key": "p8"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p8:start",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p8:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 2,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 45
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p8:full",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "2",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "2",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p8:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 3,
+            "quantity_after_course": "88",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p8:continuation",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "58",
+            "daily_quantity": "2",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p8:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "60",
+            "remaining_quantity": "58",
+            "quantity_to_buy": "2",
+            "packages_to_buy": 1,
+            "quantity_after_course": "88",
+            "warnings": [],
+            "full_intake_days_per_package": 45
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 2,
+        "total": 3,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack30_61",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[66]",
+        "scenario_key": "p8_pack30_61"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack30_61",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p8_pack30_61",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 5,
+            "quantity_after_course": "28",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 61,
+      "expected_catalogue_packages": {
+        "packages": 5
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack30_91",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[67]",
+        "scenario_key": "p8_pack30_91"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack30_91",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 91
+          },
+          "result": {
+            "id": "p8_pack30_91",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 91,
+                "total_quantity": "182"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 7,
+            "quantity_after_course": "28",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 91,
+      "expected_catalogue_packages": {
+        "packages": 7
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack90_61",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[68]",
+        "scenario_key": "p8_pack90_61"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack90_61",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p8_pack90_61",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 2,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 45
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 61,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack90_91",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[69]",
+        "scenario_key": "p8_pack90_91"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack90_91",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 91
+          },
+          "result": {
+            "id": "p8_pack90_91",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 91,
+                "total_quantity": "182"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 3,
+            "quantity_after_course": "88",
+            "warnings": [],
+            "full_intake_days_per_package": 45
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 91,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack120_61",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "120",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[70]",
+        "scenario_key": "p8_pack120_61"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack120_61",
+            "unit": "capsule",
+            "package_quantity": "120",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p8_pack120_61",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "120",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 2,
+            "quantity_after_course": "118",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 61,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack120_91",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "120",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[71]",
+        "scenario_key": "p8_pack120_91"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack120_91",
+            "unit": "capsule",
+            "package_quantity": "120",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 91
+          },
+          "result": {
+            "id": "p8_pack120_91",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 91,
+                "total_quantity": "182"
+              }
+            ],
+            "package_quantity": "120",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 2,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 91,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack180_61",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[72]",
+        "scenario_key": "p8_pack180_61"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack180_61",
+            "unit": "capsule",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p8_pack180_61",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 1,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 61,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p8_pack180_91",
+      "product_id": "p8",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 450,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "180",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[73]",
+        "scenario_key": "p8_pack180_91"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p8_pack180_91",
+            "unit": "capsule",
+            "package_quantity": "180",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 91
+          },
+          "result": {
+            "id": "p8_pack180_91",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 91,
+                "total_quantity": "182"
+              }
+            ],
+            "package_quantity": "180",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 2,
+            "quantity_after_course": "178",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 91,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

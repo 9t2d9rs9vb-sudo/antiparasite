@@ -1,0 +1,1319 @@
+{
+  "version": "0.2.0",
+  "archive": "/Users/gr_jspv/Documents/Антипаразитарная чистка/output/plugins/esmer-program-support-0.2.0.zip",
+  "sha256": "c96e6a406da98df614ba3b3b949f3bafbd5f04959a9c6d7b51e3d1629cc8aee6",
+  "file_count": 262,
+  "compressed_bytes": 724916,
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "8e310ab75d320d5ccb397927d141ae4fad35fc620c9db49ca5fdd62046d71ee5",
+      "size_bytes": 2403
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "89a2ca1ba15b0b86f346e8b56c4a90036621b349cdfc880eb079003e0c52c852",
+      "size_bytes": 2349
+    },
+    {
+      "path": "README.md",
+      "sha256": "fd0a0bb7a4b0af25c9f395b6afd781d094fb3e8dba62f2a081f14551aced2d99",
+      "size_bytes": 11540
+    },
+    {
+      "path": "assets/logo-dark.svg",
+      "sha256": "1c9a67b01a63746604a327aa27b2f069df296fc74ae5d0a73f5caafaa97321c4",
+      "size_bytes": 858
+    },
+    {
+      "path": "assets/logo.svg",
+      "sha256": "c6e7f944622d6c4f95a251e175587a512b4804c860f67cf9cb4fd72635918cd0",
+      "size_bytes": 831
+    },
+    {
+      "path": "examples/stock-input.json",
+      "sha256": "ef72349002a0ebd16bd2ab6cb636a4da485cbf63f38b50a07ed907ec64f8e797",
+      "size_bytes": 558
+    },
+    {
+      "path": "knowledge/README.md",
+      "sha256": "016c42b71d68207f26607229253e6e97ed17f0151fc77355a4b97e5da809ddc4",
+      "size_bytes": 7301
+    },
+    {
+      "path": "knowledge/cohort3/README.md",
+      "sha256": "af713c9c2531d47efe69b37a7ebc3172af3222ce240a430be44272c477599adf",
+      "size_bytes": 5019
+    },
+    {
+      "path": "knowledge/cohort3/history/1053684656.json",
+      "sha256": "3356cdb50804c4f0c1afd0644f40ba295d6511f9755329e527c3f9394fbabe31",
+      "size_bytes": 1928
+    },
+    {
+      "path": "knowledge/cohort3/history/1146718466.json",
+      "sha256": "090b4d6ca50c8ec1c2432d31f4dce701372b87d754b84f0dea699d4bbf796198",
+      "size_bytes": 2097
+    },
+    {
+      "path": "knowledge/cohort3/history/1148110633.json",
+      "sha256": "68eb0bdc76a3e87c30cc3af3bc4eda31bd9cfcb06de4d5ca892f88cdeace05d2",
+      "size_bytes": 2880
+    },
+    {
+      "path": "knowledge/cohort3/history/1184209237.json",
+      "sha256": "8295a9f3535141c666077daad81d903e597c3be6023beb42cfef11f1994b4a36",
+      "size_bytes": 851
+    },
+    {
+      "path": "knowledge/cohort3/history/1201646462.json",
+      "sha256": "e05f84629d25ac58693f08c9b799b213c7a94e90f722661af0af4eecbc6421c0",
+      "size_bytes": 6051
+    },
+    {
+      "path": "knowledge/cohort3/history/1294193429.json",
+      "sha256": "ecd40fc686a7b262c7475bc1d0f751b1be781d6762bbd3684de017a2105c903e",
+      "size_bytes": 5266
+    },
+    {
+      "path": "knowledge/cohort3/history/1311888375.json",
+      "sha256": "2f184619f1b07dfd2fef74d983d1d86faabd361d3890080f78abda71e02947e0",
+      "size_bytes": 6077
+    },
+    {
+      "path": "knowledge/cohort3/history/1338695106.json",
+      "sha256": "262679252f8730a08ae7403c3992af6e49e37c7bfbd739b64476f4ab77e3ced3",
+      "size_bytes": 2544
+    },
+    {
+      "path": "knowledge/cohort3/history/1378811123.json",
+      "sha256": "d25e581c3beb4de03acf24d895a744597f667d8c095e2d260962a89f79dd4a66",
+      "size_bytes": 10102
+    },
+    {
+      "path": "knowledge/cohort3/history/1533215488.json",
+      "sha256": "a25f4d4cfb2ba52788751223d26e911ba8843bd9192d382ee7833d554552e37f",
+      "size_bytes": 5339
+    },
+    {
+      "path": "knowledge/cohort3/history/1594098368.json",
+      "sha256": "b213126fb2847355ed0602d6112e115e99057f8b8b1f40f5f23be2b289c36a59",
+      "size_bytes": 2652
+    },
+    {
+      "path": "knowledge/cohort3/history/1620747395.json",
+      "sha256": "080c120f3e7a12cb647c72d25195a709ca14d23c537da6c360a67aaf5f5fb9ff",
+      "size_bytes": 3961
+    },
+    {
+      "path": "knowledge/cohort3/history/1644309819.json",
+      "sha256": "0725f9cdf3117d86b6c56ef7782bcf36043eee6b33a518b0e1c0196128168560",
+      "size_bytes": 852
+    },
+    {
+      "path": "knowledge/cohort3/history/1755161439.json",
+      "sha256": "6240969dca10360736f824c9713d87cbb1a05f27da4576db66d75fb0e8b3869a",
+      "size_bytes": 404
+    },
+    {
+      "path": "knowledge/cohort3/history/175602903.json",
+      "sha256": "1b1a5b968e2cfbb750cf8f0d6d67b3fbbb013e1f1c297b873af5f5fe099b4f32",
+      "size_bytes": 2271
+    },
+    {
+      "path": "knowledge/cohort3/history/1832730148.json",
+      "sha256": "773385fd0d4f333c07f91139ef8142219ca1d94826ee59b661dbec2a0d8b95fe",
+      "size_bytes": 7486
+    },
+    {
+      "path": "knowledge/cohort3/history/1875509975.json",
+      "sha256": "45ad858fb95e075800ae96c995eaba0c40f924d1b83fdba93fd1aba0ba8b8d2f",
+      "size_bytes": 1292
+    },
+    {
+      "path": "knowledge/cohort3/history/310363888.json",
+      "sha256": "4bb7361f3dd03f463bc5aa6069909f2750f0197d3a63b465d6014cd167dd9f55",
+      "size_bytes": 593
+    },
+    {
+      "path": "knowledge/cohort3/history/416895229.json",
+      "sha256": "0fd758eb7486fbbdd1c892c925616e0766df7fd054e4b8bca60732e08b2ffd9a",
+      "size_bytes": 2050
+    },
+    {
+      "path": "knowledge/cohort3/history/459152689.json",
+      "sha256": "28096cc0248b2cd29e6f608dc2865acf8abe720a88f4128eb07a0a694141cfea",
+      "size_bytes": 1096
+    },
+    {
+      "path": "knowledge/cohort3/history/465110783.json",
+      "sha256": "7da5f974d024cdf44f3b84a23e1c3de6e7aeb4fa669890aedb26f1bf962c8495",
+      "size_bytes": 3961
+    },
+    {
+      "path": "knowledge/cohort3/history/466739278.json",
+      "sha256": "ba7b906ab1d366f2e5499bf2fa9ea568e32f40706333bf1c9b56d466381e2617",
+      "size_bytes": 2470
+    },
+    {
+      "path": "knowledge/cohort3/history/474541779.json",
+      "sha256": "aee360e4e3bd7f3f4a0f1ca2cd9330f4f4d15666e7ee407aa6cb665fe8792aec",
+      "size_bytes": 2680
+    },
+    {
+      "path": "knowledge/cohort3/history/483818250.json",
+      "sha256": "6e490113527b4782360ead4df403f26110da6fc8aa013bf83f541cd73341987b",
+      "size_bytes": 796
+    },
+    {
+      "path": "knowledge/cohort3/history/503267889.json",
+      "sha256": "e0b6cd5ee5acbff65b0890d574626fd97903133c1e186dc998d0e633d7178d24",
+      "size_bytes": 1186
+    },
+    {
+      "path": "knowledge/cohort3/history/5060629205.json",
+      "sha256": "2ffd7da0ea5be27ac1302f2484058d97eb403a3522984a2208048dc3109e2baa",
+      "size_bytes": 4683
+    },
+    {
+      "path": "knowledge/cohort3/history/517700473.json",
+      "sha256": "f22b1d90df966f874ddef8ee77cebc12491a8c5f1a896715cf4f5a6daba31798",
+      "size_bytes": 1450
+    },
+    {
+      "path": "knowledge/cohort3/history/520214417.json",
+      "sha256": "e4a202ac8bbbe421ce2bd477bc9c9055bca6e457e1ee90a694289e0ce97231db",
+      "size_bytes": 1417
+    },
+    {
+      "path": "knowledge/cohort3/history/5249116398.json",
+      "sha256": "ab36a7bfe1d4a68f3e73021627f4a8870c51efd54938d4cb466a1d4b607d0494",
+      "size_bytes": 5868
+    },
+    {
+      "path": "knowledge/cohort3/history/526187056.json",
+      "sha256": "7065ad9a20351df3b5478720abf5425e3a3664eab5f03a1c98134363e8e513b9",
+      "size_bytes": 1537
+    },
+    {
+      "path": "knowledge/cohort3/history/5282272651.json",
+      "sha256": "c93c383b5cc0b89dd05b2dfe1814f4085a595d294075abb0c552ba50524e6456",
+      "size_bytes": 6449
+    },
+    {
+      "path": "knowledge/cohort3/history/588358118.json",
+      "sha256": "cc8719e5ebf859b6bdae4ce9d890e3c018ebdffb8c685b137e7acf4d16be7e74",
+      "size_bytes": 903
+    },
+    {
+      "path": "knowledge/cohort3/history/5942561211.json",
+      "sha256": "5b84e130bd31d3f1d8f1c15df2e403d70ac2eca887dc6da0525ccfe3b548178a",
+      "size_bytes": 5718
+    },
+    {
+      "path": "knowledge/cohort3/history/613380071.json",
+      "sha256": "2228caedc1a0210ed8582e398bef468aae6cc4a926a30d36420dbfe92140a5a0",
+      "size_bytes": 2268
+    },
+    {
+      "path": "knowledge/cohort3/history/615770712.json",
+      "sha256": "3c02d4720bea44e98ecaadc2f9491b5004699ee6c10948ae6840ac6215dbad63",
+      "size_bytes": 4131
+    },
+    {
+      "path": "knowledge/cohort3/history/6596295584.json",
+      "sha256": "6b8a16d8ccf32595a7137b912202f27f425023930ed7142ab023d74b2ad273ae",
+      "size_bytes": 3009
+    },
+    {
+      "path": "knowledge/cohort3/history/6720786523.json",
+      "sha256": "81e9ff354c8d5325f53cffb41d8dc8b2cf3d39f750e434a2aa98b7588bfb7aa2",
+      "size_bytes": 886
+    },
+    {
+      "path": "knowledge/cohort3/history/689574604.json",
+      "sha256": "4c1f3b7747543877b0994b8d8a0e8039a1e4380084578e69ba3d8a105b0d15cd",
+      "size_bytes": 2129
+    },
+    {
+      "path": "knowledge/cohort3/history/7134751642.json",
+      "sha256": "f760d79108f9255980982d84b2235d8f6eec2bd452cbaa4b16887cf14c7cf4f7",
+      "size_bytes": 1367
+    },
+    {
+      "path": "knowledge/cohort3/history/714659111.json",
+      "sha256": "d51837de10b4bc5a3ff806585a038cf3b1f6ad86b45e1ec333769e7954f728eb",
+      "size_bytes": 632
+    },
+    {
+      "path": "knowledge/cohort3/history/7151436459.json",
+      "sha256": "59ac4ad5461c6258a8798a7ce492a72a2be87dddf9700f5a839364a3207c2f41",
+      "size_bytes": 13725
+    },
+    {
+      "path": "knowledge/cohort3/history/737315462.json",
+      "sha256": "b7934159f5b7ddfe7b53fda5fd36f2d830fa11cae0685f79101dad4f64fde369",
+      "size_bytes": 1752
+    },
+    {
+      "path": "knowledge/cohort3/history/7504298514.json",
+      "sha256": "1a04d853a0ef6c932ee2cbb37084161cd4b03872d12f999ec05ad974b8217585",
+      "size_bytes": 2170
+    },
+    {
+      "path": "knowledge/cohort3/history/7545336451.json",
+      "sha256": "78de3928f00d44417a393921858dcbd508c18c9ce8004583de341906d91e7011",
+      "size_bytes": 12879
+    },
+    {
+      "path": "knowledge/cohort3/history/779651463.json",
+      "sha256": "b6f3e2def30f1d4478e87b6c7b180321efdfff1efef9dc9b21faccaedeb4ed6e",
+      "size_bytes": 2152
+    },
+    {
+      "path": "knowledge/cohort3/history/7808039759.json",
+      "sha256": "374774bcf325b136ff83084b8c46adf41508dfb1bacbdd7b572cf1e08dfb12c9",
+      "size_bytes": 6180
+    },
+    {
+      "path": "knowledge/cohort3/history/7899527717.json",
+      "sha256": "5cdad9ce1bdf98fbf9615ee8975b73bd4d2353c293080c19a9532e01a0fe2e9e",
+      "size_bytes": 1012
+    },
+    {
+      "path": "knowledge/cohort3/history/8380450142.json",
+      "sha256": "c110685f2eec97ff260f60ec91bc8b2dc82384102cee4c732d92da54c86e549e",
+      "size_bytes": 2307
+    },
+    {
+      "path": "knowledge/cohort3/history/8594854648.json",
+      "sha256": "f4876e258e40213b7218c9b2720e87f6760eff35c4c03e56417899f67b0a3145",
+      "size_bytes": 609
+    },
+    {
+      "path": "knowledge/cohort3/history/8656179880.json",
+      "sha256": "7ab354c99975a7b0cde0bbac6cce8876164306d7d36dd3883c02392f2d54a7ed",
+      "size_bytes": 1633
+    },
+    {
+      "path": "knowledge/cohort3/history/8744007722.json",
+      "sha256": "e700de62365a546df02c47ce3350d9800c1769ef31d7a94e12d7677876cfd09c",
+      "size_bytes": 874
+    },
+    {
+      "path": "knowledge/cohort3/history/896669453.json",
+      "sha256": "8ff6d3c87c8ddd6b27300e58af42fcd353b4d67dc24e27adf6a3ce5f0ff206eb",
+      "size_bytes": 14890
+    },
+    {
+      "path": "knowledge/cohort3/history/897818140.json",
+      "sha256": "f0344bc6ead168a71cbb49d1e24337ac9838704f723a48d953e52bf191c22c04",
+      "size_bytes": 1596
+    },
+    {
+      "path": "knowledge/cohort3/history/964727912.json",
+      "sha256": "ad38596a1f48e627acf04c56f7dd7dcb87956bd1a2c9881c22a9bcca050498cb",
+      "size_bytes": 10253
+    },
+    {
+      "path": "knowledge/cohort3/history/982424337.json",
+      "sha256": "457f0e12ab480eafcb9d83b122e3b5ebdb0d13f7638f1b61efb50fba4a1fa6e0",
+      "size_bytes": 1088
+    },
+    {
+      "path": "knowledge/cohort3/history/997207861.json",
+      "sha256": "6718b45739c0d76d5171f981ecd2d45e155f110a011c89623c664f7c5fb75b11",
+      "size_bytes": 573
+    },
+    {
+      "path": "knowledge/cohort3/identity-matches.json",
+      "sha256": "ea5da18e25dd6c6331efa4e6590cc8159c71f7521433aecfeaed28be618f72c0",
+      "size_bytes": 19229
+    },
+    {
+      "path": "knowledge/cohort3/index.json",
+      "sha256": "28b075f16b8ce722cade6dc930106ee21a3d1e0ad722aa51d8c30deea5e11e51",
+      "size_bytes": 38620
+    },
+    {
+      "path": "knowledge/cohort3/participants/1010063748.json",
+      "sha256": "bf3e4990cade56ea5857975307e7a4d13fbb7898ddd5151dfa200995b3c7a2ec",
+      "size_bytes": 1362
+    },
+    {
+      "path": "knowledge/cohort3/participants/1053684656.json",
+      "sha256": "b60815952b2a6dbb87b9ee65d2c122360f5e6239e18f937be928d4478f7a8630",
+      "size_bytes": 22858
+    },
+    {
+      "path": "knowledge/cohort3/participants/1060522627.json",
+      "sha256": "23ae5661fc95ddcd93536e229a15baf216cba410da59aab11858d134fa1a3ec2",
+      "size_bytes": 3530
+    },
+    {
+      "path": "knowledge/cohort3/participants/1146718466.json",
+      "sha256": "c9498ed813daa1b5c5b53de9ab02213af87ee2713e6f3ea1f9072a0e5c460f84",
+      "size_bytes": 22495
+    },
+    {
+      "path": "knowledge/cohort3/participants/1148110633.json",
+      "sha256": "c613f4ace31237c4711aaa0021d7299592a94b16dbdeeb99a229af7b78485b12",
+      "size_bytes": 18470
+    },
+    {
+      "path": "knowledge/cohort3/participants/1153035141.json",
+      "sha256": "d1d0f338f6338503a56da92c52ede852b0edcbb3a14578dad34ab164d37ef880",
+      "size_bytes": 1375
+    },
+    {
+      "path": "knowledge/cohort3/participants/1184209237.json",
+      "sha256": "49d1eaa90261ac14d4acb67b1a39091047e3155faebd3bfec5ab0047627b8afc",
+      "size_bytes": 4758
+    },
+    {
+      "path": "knowledge/cohort3/participants/1201646462.json",
+      "sha256": "b392526d6625371fec5cab6caff35fcb46b958978cf16364820dfc8acd799434",
+      "size_bytes": 8676
+    },
+    {
+      "path": "knowledge/cohort3/participants/1294193429.json",
+      "sha256": "4be5cbf01741b6f7a84dc8c3e3cffe1cbe4f0c24b2aee4d384592fb37504e509",
+      "size_bytes": 13286
+    },
+    {
+      "path": "knowledge/cohort3/participants/1311888375.json",
+      "sha256": "5a69d0bd2c445abf9b239823c54f38df5c6aa4edbc435f38599b901cccb1beb6",
+      "size_bytes": 37500
+    },
+    {
+      "path": "knowledge/cohort3/participants/1338695106.json",
+      "sha256": "23b7490673d36256d681b943ce70809f34085e25ab631dea1f6e88e7cf5da32d",
+      "size_bytes": 6688
+    },
+    {
+      "path": "knowledge/cohort3/participants/1378811123.json",
+      "sha256": "9a781ff13c2be29c8ab892e81189977acb21e083498cdb431173fd646444d1b2",
+      "size_bytes": 18230
+    },
+    {
+      "path": "knowledge/cohort3/participants/1442765354.json",
+      "sha256": "d8aecff3a9d4d3c6e6eed55f6bbf2f0c95db4903c7c43f4fd0ac0761779345ee",
+      "size_bytes": 1354
+    },
+    {
+      "path": "knowledge/cohort3/participants/1533215488.json",
+      "sha256": "c932b43c2a28e720e15fa439ff022146a47b67bf853010ae5f4d4bab5d340fa1",
+      "size_bytes": 6288
+    },
+    {
+      "path": "knowledge/cohort3/participants/1549919528.json",
+      "sha256": "178bf92fb775909fceea86d617eba8d499f545a0717f67cdff684c540830f144",
+      "size_bytes": 1354
+    },
+    {
+      "path": "knowledge/cohort3/participants/1594098368.json",
+      "sha256": "2a26903e229d85e8d2813e9b1bed35deb76694cc6aa6de9994bf4dd8849cb112",
+      "size_bytes": 21425
+    },
+    {
+      "path": "knowledge/cohort3/participants/1620747395.json",
+      "sha256": "e1b793439d36eb34b3044808f6655142e94e471a505b752ad600feeede71c50c",
+      "size_bytes": 5913
+    },
+    {
+      "path": "knowledge/cohort3/participants/1644309819.json",
+      "sha256": "6fe6a42421c73f74bb349bfdaf8c111b71f863ad12bb55f08a321e705f402e91",
+      "size_bytes": 4114
+    },
+    {
+      "path": "knowledge/cohort3/participants/1755161439.json",
+      "sha256": "4683a0079d17637d7b500729837f7264cab2df3390bfe8e36d244a8bbde2b249",
+      "size_bytes": 26998
+    },
+    {
+      "path": "knowledge/cohort3/participants/175602903.json",
+      "sha256": "7c129a73be9c7774538f7bf419c69d0a84b9dd138b35692097ef8acbb254f04a",
+      "size_bytes": 22929
+    },
+    {
+      "path": "knowledge/cohort3/participants/1832730148.json",
+      "sha256": "b268e5e7fad0f403fa8bb7cc434688b9728734c70f86a386c287734d7e271653",
+      "size_bytes": 28794
+    },
+    {
+      "path": "knowledge/cohort3/participants/1875509975.json",
+      "sha256": "bb6d4f1e50646e5945292fb686715f76630beaef1e5eb09425fbd1f986b58d06",
+      "size_bytes": 6841
+    },
+    {
+      "path": "knowledge/cohort3/participants/216475419.json",
+      "sha256": "49544fc787722dc845e19a39951974d5ee61467cd463d0c3882e31b162334ca7",
+      "size_bytes": 16846
+    },
+    {
+      "path": "knowledge/cohort3/participants/302803609.json",
+      "sha256": "688cd897f7d38c0894e30371519fde3b1d80fb688ee8ef99218134a0b0a610c8",
+      "size_bytes": 15489
+    },
+    {
+      "path": "knowledge/cohort3/participants/310363888.json",
+      "sha256": "0c1d3b0c768cd0a93a29b121307b360b9db72f7850d77635a6c5d089123d413c",
+      "size_bytes": 2237
+    },
+    {
+      "path": "knowledge/cohort3/participants/344907168.json",
+      "sha256": "5b4d8a7c033a5e133031a97214a5583ced170a33ed8772f378d8556c11137ec6",
+      "size_bytes": 1350
+    },
+    {
+      "path": "knowledge/cohort3/participants/345559050.json",
+      "sha256": "b7298994b4e5f0530248bccfed48159453ea4a5c374e4b54605a3ce7f8762298",
+      "size_bytes": 1355
+    },
+    {
+      "path": "knowledge/cohort3/participants/378625267.json",
+      "sha256": "98c96d9895fe2a2538ac8dc8a9e6b9ee7c044a76ed8c486603a6df18332d637f",
+      "size_bytes": 15948
+    },
+    {
+      "path": "knowledge/cohort3/participants/381359786.json",
+      "sha256": "23983eac217637e3be209b0c109cca0ee78ee1fe740b4e4a976ef6dfbeb5c53f",
+      "size_bytes": 3240
+    },
+    {
+      "path": "knowledge/cohort3/participants/416895229.json",
+      "sha256": "654115e709363d09b98ea55fc1ee3a17cd38c72c47e652b4d249e5e786ceb867",
+      "size_bytes": 43847
+    },
+    {
+      "path": "knowledge/cohort3/participants/437698177.json",
+      "sha256": "e94dfebb6d58b0f24fb9561dbd487c650c86d7c934927578f809ccb2b4617dff",
+      "size_bytes": 1353
+    },
+    {
+      "path": "knowledge/cohort3/participants/443802094.json",
+      "sha256": "1339b0526e35c642c995d2196d1c033b7350299aeee3b8a761c17df2c1a742a6",
+      "size_bytes": 1356
+    },
+    {
+      "path": "knowledge/cohort3/participants/451447758.json",
+      "sha256": "c496b935b3119d8fa782d148d7a64262bb801a0fe98b60df4c4b632dffd9b437",
+      "size_bytes": 5853
+    },
+    {
+      "path": "knowledge/cohort3/participants/459152689.json",
+      "sha256": "36104efa49093873c29a7d0763f9bc36c5762cb5e1b1e90b87868f628614f2bc",
+      "size_bytes": 6860
+    },
+    {
+      "path": "knowledge/cohort3/participants/465110783.json",
+      "sha256": "6ad671e7407925ff28c1060595410f76e86a2171600c2ad4e9b0c29bba014897",
+      "size_bytes": 31598
+    },
+    {
+      "path": "knowledge/cohort3/participants/466739278.json",
+      "sha256": "a93994251ac566237c7b2b8e7bd24cd7d0f0ed4fde816467b758dc0d2df89f73",
+      "size_bytes": 4624
+    },
+    {
+      "path": "knowledge/cohort3/participants/471564963.json",
+      "sha256": "093da4b2fd72c5c7f9f51ed441151daf8b28b3bccb4c50b192298214ee74a73c",
+      "size_bytes": 1360
+    },
+    {
+      "path": "knowledge/cohort3/participants/474541779.json",
+      "sha256": "d3c69634bd0d820337244bfd9c103ff5bbf32644018d5bd72adf2bab7aebdc9c",
+      "size_bytes": 6547
+    },
+    {
+      "path": "knowledge/cohort3/participants/476818476.json",
+      "sha256": "4377654bf01bfaa4906827b13f91b213ca4052f2f973132302adc24c2bfbdb7e",
+      "size_bytes": 1356
+    },
+    {
+      "path": "knowledge/cohort3/participants/483818250.json",
+      "sha256": "5500f3d0189ae97caa1916806ea5fbebd30d03c590e3d654a4abba8aea8d9357",
+      "size_bytes": 6278
+    },
+    {
+      "path": "knowledge/cohort3/participants/497562667.json",
+      "sha256": "c4292a6599ad53f9a48061011bfb1f25a041862808cf3273d992df395b4f21fa",
+      "size_bytes": 1348
+    },
+    {
+      "path": "knowledge/cohort3/participants/503267889.json",
+      "sha256": "2405d38d4d07c6b9b11b653d811ed0e7623a7d620a05f199ea80f7d820026f23",
+      "size_bytes": 3399
+    },
+    {
+      "path": "knowledge/cohort3/participants/5060629205.json",
+      "sha256": "a030a3997d1466059afaf230e74ad4315e96534374c7f453d69e8e7654c72300",
+      "size_bytes": 8331
+    },
+    {
+      "path": "knowledge/cohort3/participants/5166848506.json",
+      "sha256": "5fcfd43e05a97855981ddf1720d6731618f79049ac8d137d0fd7102ef1d66612",
+      "size_bytes": 1368
+    },
+    {
+      "path": "knowledge/cohort3/participants/517700473.json",
+      "sha256": "b7e484ffa5cd60aac916fd1d13235dd74e472573c88215c655fa4128ec262a4c",
+      "size_bytes": 6763
+    },
+    {
+      "path": "knowledge/cohort3/participants/519264308.json",
+      "sha256": "99572d6629932cc2ba5506aca3cfcd6c228ff07ac5874b0535da42f7c0856a5c",
+      "size_bytes": 1350
+    },
+    {
+      "path": "knowledge/cohort3/participants/520214417.json",
+      "sha256": "43b9c4db1a5bc6919129862e1a2812c957a6421ebbb17e92134fc66d9a3effd5",
+      "size_bytes": 25725
+    },
+    {
+      "path": "knowledge/cohort3/participants/5249116398.json",
+      "sha256": "3a35289c71a77f0bc7af31a043683ac39139cf74b97d36106ed938427607020e",
+      "size_bytes": 15833
+    },
+    {
+      "path": "knowledge/cohort3/participants/526187056.json",
+      "sha256": "82c578cc6de1db780570c8a75df0626f91aad2fb4d28ccd69721e3ba03587ebd",
+      "size_bytes": 3319
+    },
+    {
+      "path": "knowledge/cohort3/participants/527595006.json",
+      "sha256": "f8fa690cfa8b331ac6dd794b7b4527066adc1227af4eed025a6418807cd8ad82",
+      "size_bytes": 1351
+    },
+    {
+      "path": "knowledge/cohort3/participants/5282272651.json",
+      "sha256": "177285a2ca7b870a25a6087a0d0893f2be9c895b37211727a0e0d2556ff2d2ba",
+      "size_bytes": 44694
+    },
+    {
+      "path": "knowledge/cohort3/participants/5752336815.json",
+      "sha256": "c5201d836b44fd2b6528aba53a04a59ab5a1154e666683f94410601ca6418afa",
+      "size_bytes": 15856
+    },
+    {
+      "path": "knowledge/cohort3/participants/588358118.json",
+      "sha256": "2ce008f1f99134fa8b68d5947977b0c3d55e4497b922d0d678ee38f15a86702c",
+      "size_bytes": 2352
+    },
+    {
+      "path": "knowledge/cohort3/participants/5942561211.json",
+      "sha256": "962a0ffbf64b6fac34cdb6ba5ac073029b9acd7df1de01e80cb84512d9635f5d",
+      "size_bytes": 15764
+    },
+    {
+      "path": "knowledge/cohort3/participants/597051966.json",
+      "sha256": "a20d7170ea091ac01ede6fa892caa26bf0919dd1ff9c490233f01adf0c4126fc",
+      "size_bytes": 1408
+    },
+    {
+      "path": "knowledge/cohort3/participants/608915926.json",
+      "sha256": "44480af0d8e0b0a3229710a15a7c119137c179c127008b93265203d86b38c7e8",
+      "size_bytes": 1354
+    },
+    {
+      "path": "knowledge/cohort3/participants/613380071.json",
+      "sha256": "cc68f59bde402382f84e6a14e313ef92b6ca22926af335679ee45a75bba2fba4",
+      "size_bytes": 5406
+    },
+    {
+      "path": "knowledge/cohort3/participants/615770712.json",
+      "sha256": "53e9d15974ac4113f85820b95aacbcd32449b43b02e69e3d612d4e4a0efad1a2",
+      "size_bytes": 27181
+    },
+    {
+      "path": "knowledge/cohort3/participants/6279349690.json",
+      "sha256": "97699831e7e7ea8ecb734ae8ab35207ff3c0d53adcdad41562c201f9ada83414",
+      "size_bytes": 17583
+    },
+    {
+      "path": "knowledge/cohort3/participants/6435952319.json",
+      "sha256": "0114abbf61a535279cf47f44ae0a218700f7f3d906748d761056dda0ad996e00",
+      "size_bytes": 15895
+    },
+    {
+      "path": "knowledge/cohort3/participants/6478782781.json",
+      "sha256": "755fba672e9ecdb58fee6b3abb94012cc43028ee677aa71724eda0dfe15740ec",
+      "size_bytes": 1357
+    },
+    {
+      "path": "knowledge/cohort3/participants/6596295584.json",
+      "sha256": "87413dc00644dd948b0a96ff57cfecf5395a1c869f256adaddd95bb46dffb46a",
+      "size_bytes": 21355
+    },
+    {
+      "path": "knowledge/cohort3/participants/6720786523.json",
+      "sha256": "e18a260978848bac1c735d58f7a91c6cd31db30b73ded73c2b21be226b4d1841",
+      "size_bytes": 2375
+    },
+    {
+      "path": "knowledge/cohort3/participants/689574604.json",
+      "sha256": "55862f8ae58ecf581dcbcc3050fbb5ea0f27cac9dfa25818652f95c56beeeee2",
+      "size_bytes": 18096
+    },
+    {
+      "path": "knowledge/cohort3/participants/704700940.json",
+      "sha256": "1a230d66191dd113d76a5c3fac8d515e619fecef69096988aba32b42194ad580",
+      "size_bytes": 1372
+    },
+    {
+      "path": "knowledge/cohort3/participants/7134751642.json",
+      "sha256": "e0d866a553fc047bdaa03a0846c8502491a552b357d35499fea226be4c3b38cd",
+      "size_bytes": 57775
+    },
+    {
+      "path": "knowledge/cohort3/participants/714659111.json",
+      "sha256": "0c8baa5bb50388f362e5ebf1887c39bf5a5a693728e5499501e8a55f81212648",
+      "size_bytes": 1720
+    },
+    {
+      "path": "knowledge/cohort3/participants/7151436459.json",
+      "sha256": "4d3978ceb22516ef09181acb83bde586aa6f18ab031c4ec6b0703e8cd3b71019",
+      "size_bytes": 32341
+    },
+    {
+      "path": "knowledge/cohort3/participants/719681553.json",
+      "sha256": "e991322a90d7a1833adf0c16f392cd4ba270a68b1d5d94a343f860cc137c8f54",
+      "size_bytes": 1351
+    },
+    {
+      "path": "knowledge/cohort3/participants/737315462.json",
+      "sha256": "b9f8039975ea2408c9b3de75dec4a30221052311e783b9699c9bea432b15e6a1",
+      "size_bytes": 5953
+    },
+    {
+      "path": "knowledge/cohort3/participants/738935962.json",
+      "sha256": "8566bdde79aebe80d28478e20ec7a9f2e0967dc218b4176e1738c4398b82f0ef",
+      "size_bytes": 16444
+    },
+    {
+      "path": "knowledge/cohort3/participants/750408414.json",
+      "sha256": "c3452fd3f9269e9b6ce2f5d61cc01a9ae5b0447ef6cc2fa7d4a6e789c9fc2f56",
+      "size_bytes": 1341
+    },
+    {
+      "path": "knowledge/cohort3/participants/7504298514.json",
+      "sha256": "851a331c018648ad7db813cfea126a8129de7854e012f37088840b0752b36744",
+      "size_bytes": 31072
+    },
+    {
+      "path": "knowledge/cohort3/participants/752283948.json",
+      "sha256": "918e4b2d2ba7afe152419d37a2bb3d4d87878a1a045969c6ced24bc70d31fc1d",
+      "size_bytes": 1358
+    },
+    {
+      "path": "knowledge/cohort3/participants/7545336451.json",
+      "sha256": "b0cf563e9353b0d7b2bc4b3fa04f1b6f31d003cf6e42ba9ab8c0ea777d1ef177",
+      "size_bytes": 63419
+    },
+    {
+      "path": "knowledge/cohort3/participants/76600506.json",
+      "sha256": "69ff14cdfb7092f15f09e184dc446aa1098495918df7c6d33c3600b8da281b41",
+      "size_bytes": 14996
+    },
+    {
+      "path": "knowledge/cohort3/participants/779651463.json",
+      "sha256": "bd3874b21d50ca66b666cf46d36ce2b2e043729bc834a40692eb2932cd79225a",
+      "size_bytes": 22835
+    },
+    {
+      "path": "knowledge/cohort3/participants/7808039759.json",
+      "sha256": "ec91d0c3406005f07ff4c6d652d8fe2b75876bcb6b32834b62f4fb57aa9eba03",
+      "size_bytes": 33641
+    },
+    {
+      "path": "knowledge/cohort3/participants/7899527717.json",
+      "sha256": "4d2e97963bc52177d5a10e1628cca51e9ff8f3019e0b4a7d8e63148a2cc6a0b2",
+      "size_bytes": 3845
+    },
+    {
+      "path": "knowledge/cohort3/participants/791272156.json",
+      "sha256": "fc5899074f271986f394ec19c7e4ee72a94df73bc711997005ff1fe3504d97d6",
+      "size_bytes": 1434
+    },
+    {
+      "path": "knowledge/cohort3/participants/8380450142.json",
+      "sha256": "fab47fde059a9233919571133a9d09e4074a22de57ada52cce42268259f02564",
+      "size_bytes": 7569
+    },
+    {
+      "path": "knowledge/cohort3/participants/8516353324.json",
+      "sha256": "a628129fb786785d4bbbf07097862f64d9a36737ed2df2c77c6c51f630cb5d75",
+      "size_bytes": 2521
+    },
+    {
+      "path": "knowledge/cohort3/participants/8594854648.json",
+      "sha256": "080c03318312a6882abade87e1c439f701a86f12547e6f27e119717f8b9f6771",
+      "size_bytes": 18374
+    },
+    {
+      "path": "knowledge/cohort3/participants/8656179880.json",
+      "sha256": "02c10ad88be2719ce18aeac5ad7dbbbe3cf7d005f5f4c0302ca1b7e1cc67c37f",
+      "size_bytes": 20644
+    },
+    {
+      "path": "knowledge/cohort3/participants/8744007722.json",
+      "sha256": "64f6fa2426ac764cbb9484b472a9ed1de3a7bb95214fab98c86a1ecb8ce1f386",
+      "size_bytes": 2219
+    },
+    {
+      "path": "knowledge/cohort3/participants/880937523.json",
+      "sha256": "e2a7d6dad2ea15c30806bcbd08d02e9d3218105a5b0fcef3d6ac6d85706f8082",
+      "size_bytes": 1366
+    },
+    {
+      "path": "knowledge/cohort3/participants/887880615.json",
+      "sha256": "0534cbeb4b8d8a34ff721cc4e15699c646a95c2ad468eb7d701b9f52ce1efeb1",
+      "size_bytes": 2215
+    },
+    {
+      "path": "knowledge/cohort3/participants/889938354.json",
+      "sha256": "3504d4ba6737396facafdaf21b833ec89fd018561c3e98cd6ff9d1955a8427eb",
+      "size_bytes": 1363
+    },
+    {
+      "path": "knowledge/cohort3/participants/896669453.json",
+      "sha256": "e493ab41ceb78ee1387d8d5040ac7426bc9e09416ec36e821c5817f45b879c76",
+      "size_bytes": 43659
+    },
+    {
+      "path": "knowledge/cohort3/participants/897818140.json",
+      "sha256": "9dc894bfb37c28710c92ef2ae6473867497cf32677479a08567f52df284776d2",
+      "size_bytes": 3650
+    },
+    {
+      "path": "knowledge/cohort3/participants/912902804.json",
+      "sha256": "fab215f34fea58ec73d20819dda8bb4637f4a6e946d538057a59ce26d224a9d4",
+      "size_bytes": 1350
+    },
+    {
+      "path": "knowledge/cohort3/participants/949303454.json",
+      "sha256": "9ebd6874eb708c4682d82c0e3a94940bc2f6d5c89f94c509ddf914aee225df10",
+      "size_bytes": 1354
+    },
+    {
+      "path": "knowledge/cohort3/participants/961002553.json",
+      "sha256": "7744fa13c2cf8d6e916127bc0ba1e93a77a66904f93871cd358f59bd42b6315d",
+      "size_bytes": 15454
+    },
+    {
+      "path": "knowledge/cohort3/participants/964727912.json",
+      "sha256": "6c7ef32ac5fc5182a3122935059a22ba8b71ce1f0c963afd8bac419b4ef70730",
+      "size_bytes": 42433
+    },
+    {
+      "path": "knowledge/cohort3/participants/982424337.json",
+      "sha256": "edfdcc5cd7b21a8dcc2b9459529e77082fddf321db70a010e01078483f493101",
+      "size_bytes": 18474
+    },
+    {
+      "path": "knowledge/cohort3/participants/997207861.json",
+      "sha256": "2d43dfde53c403e25f206e8a830fb4ab559e871d151334b130941a284c460153",
+      "size_bytes": 2877
+    },
+    {
+      "path": "knowledge/cohort3/questionnaire-schema.json",
+      "sha256": "dfa03fee37a119601bdd4d71cf0999586424e0cc6931bf38f671d0aba2f7f438",
+      "size_bytes": 6544
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-index.json",
+      "sha256": "563ceac14ad8449516afa54aa1db783ef46f0cb9a1d825f13c59ddb6f9e41b6d",
+      "size_bytes": 2484
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/507433778.json",
+      "sha256": "84f00295069f622291f517eeb24362712f2feb6f02de0e88c7ad9b07606dc097",
+      "size_bytes": 13749
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/509672393.json",
+      "sha256": "b9915b86a7af618c0846eef758fb8c44dc3f55c32d4c415077421b2ca8f4e4c7",
+      "size_bytes": 14185
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/510069551.json",
+      "sha256": "9db0b82e646c7d6c240d5ad6a39e0d04b19544545366e266e3d065ee89205b13",
+      "size_bytes": 14323
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/510496583.json",
+      "sha256": "f0f892422e43d7f07b275e1ba44978057661fb2cd48578d8e0e6d1d7836bd826",
+      "size_bytes": 14365
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/510597431.json",
+      "sha256": "72645bf7c0040b2603072b88e34071d35597d6241dd8ff4655a5b74e134cbcff",
+      "size_bytes": 14016
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/515226913.json",
+      "sha256": "f188650885a7cb2da07f9c791318da4d1f87ed1c28ec9c8d47146378e8399270",
+      "size_bytes": 14713
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/520302330.json",
+      "sha256": "be189ae298976ddea0753bbcf2da65da82f594f6c37dcf7fa236a76229f5ca5f",
+      "size_bytes": 13951
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/522277494.json",
+      "sha256": "22d2ccf7869c0b1393eb2922326a3d3cce5cd988d77909fa4bbff87b6e093349",
+      "size_bytes": 14757
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/522528351.json",
+      "sha256": "77b1c075af011d9528bfb2d28976d50fdf069b503882bc4774f46b7b07a4e0f0",
+      "size_bytes": 14078
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/522734887.json",
+      "sha256": "c15d59846a08643e7d2a77dc7e31837ab23dbd28a62e9eea2ecdf2855a2efd2b",
+      "size_bytes": 14550
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/522754325.json",
+      "sha256": "3a8a95a3016a18c586714478a8431f36a0fd727883d0938568934776591035bf",
+      "size_bytes": 14562
+    },
+    {
+      "path": "knowledge/cohort3/unmatched-questionnaires/523455577.json",
+      "sha256": "241086a16f7bd0250b565d712c74a96754b1d058b5544a4db826878611d6477b",
+      "size_bytes": 13906
+    },
+    {
+      "path": "knowledge/composition.json",
+      "sha256": "3298b52fcf4b626f32ac1f9ea66b251f01083d97658e01b7bd10ac3670bbdf32",
+      "size_bytes": 23863
+    },
+    {
+      "path": "knowledge/corrections.json",
+      "sha256": "528c0f6b6cbc2a62d962602c38254d9c4880bd0ac496d1630454ae5d5a8071e7",
+      "size_bytes": 63046
+    },
+    {
+      "path": "knowledge/coverage.json",
+      "sha256": "fc803618387c8197a89040068ff51a017e78e6fca50dfebe9786598b0de01eec",
+      "size_bytes": 2294
+    },
+    {
+      "path": "knowledge/faq.json",
+      "sha256": "089af08c140dda0815b290b0e04e214e8d46a6abf0e2fd593892779ba70da95d",
+      "size_bytes": 85042
+    },
+    {
+      "path": "knowledge/open-questions.json",
+      "sha256": "4496a46e9f252030024fe5ee5fc3b6bcf5450649d724d6d455cadb16a2b924a8",
+      "size_bytes": 22803
+    },
+    {
+      "path": "knowledge/price-budget-snapshot.json",
+      "sha256": "fd6a7281abaaa82e32657e0c5a532a8535e67499bccd16ab88441d06c7159d74",
+      "size_bytes": 7394
+    },
+    {
+      "path": "knowledge/products/chl500.json",
+      "sha256": "5319871dd26a868cb7e2958cfa59c145bbe2d39737a734e89c709340e46ba7b3",
+      "size_bytes": 7986
+    },
+    {
+      "path": "knowledge/products/daigo_alt.json",
+      "sha256": "302fa8801c119a7877a04c2807bbfc4787b34c9e15c5c4d527eeb2d80c02e881",
+      "size_bytes": 6883
+    },
+    {
+      "path": "knowledge/products/daigo_alt2.json",
+      "sha256": "a0135871a71450dc9b6163026cb55463423e5a58b7df5ec296f161284a43b48b",
+      "size_bytes": 10153
+    },
+    {
+      "path": "knowledge/products/device.json",
+      "sha256": "3d76cf5bd8d426ddf2e024c8c730c1e8634e678b5fd121decac6ff9fa149d91d",
+      "size_bytes": 2586
+    },
+    {
+      "path": "knowledge/products/enterosgel.json",
+      "sha256": "d9e0632a87eb3eb1871ede02180c8f0dbc883baa2bc24eff870c7f92252f9b0d",
+      "size_bytes": 4322
+    },
+    {
+      "path": "knowledge/products/glation.json",
+      "sha256": "4fc74be91651a8a6d10a3803082873a4896a5d9a270cd6674f945998fa19f005",
+      "size_bytes": 6961
+    },
+    {
+      "path": "knowledge/products/heptral.json",
+      "sha256": "e059f9effc868fdbefec250adbd243e32cbbbc6dc1bdeb7631b6e3a8e7578539",
+      "size_bytes": 6839
+    },
+    {
+      "path": "knowledge/products/index.json",
+      "sha256": "9cb8bb184a6e4d359fdd0aadefbc71b37b8d0dc81d4ba8dcce72d0e98120a1a2",
+      "size_bytes": 24297
+    },
+    {
+      "path": "knowledge/products/ivermectin.json",
+      "sha256": "db844b6a2d52c540d2b6a3be8c75ad7eae1afdb1dd0a5a9fbb650ac6f54d8d73",
+      "size_bytes": 2305
+    },
+    {
+      "path": "knowledge/products/laennec.json",
+      "sha256": "a33db3c1aebc8c5c482f1b3f53524ea2d3375efbdd1363bff198795e477073db",
+      "size_bytes": 6880
+    },
+    {
+      "path": "knowledge/products/magnesium.json",
+      "sha256": "64aa406145c98b6c004fcef384821075109574ccc9a7866b6006da0bae97b41c",
+      "size_bytes": 5923
+    },
+    {
+      "path": "knowledge/products/melatonin.json",
+      "sha256": "7e338913f4730716adc6e0dcfd76c649a26bd6fb37a71c7cb9e2c65d8cf8f621",
+      "size_bytes": 6763
+    },
+    {
+      "path": "knowledge/products/mucostop.json",
+      "sha256": "11b13d0f3329b8c0a96f8dd6f415147e8c64c0f0924280b96b19759d7f9a1c21",
+      "size_bytes": 31764
+    },
+    {
+      "path": "knowledge/products/natures_answer_black_walnut_wormwood30ml.json",
+      "sha256": "6dca8020eb4d6f9785d8aa92929df4dda09c706cd375cbc759444ec3c7d7260b",
+      "size_bytes": 5580
+    },
+    {
+      "path": "knowledge/products/p10.json",
+      "sha256": "a2fcd32ded3fad36ab3d6ed5677cd176a6fe6f08e6869f2eaab4c4271a66722d",
+      "size_bytes": 7604
+    },
+    {
+      "path": "knowledge/products/p11.json",
+      "sha256": "772eb46ae30d07187caf9a2f37ba052e5e3c49ebe151f9b251e2b3a8a0077a41",
+      "size_bytes": 7311
+    },
+    {
+      "path": "knowledge/products/p12.json",
+      "sha256": "a783b4424e260eec71f00ed0ce20bc503a18221942f4afa98762b71625933d39",
+      "size_bytes": 22217
+    },
+    {
+      "path": "knowledge/products/p14.json",
+      "sha256": "68db09df67f3a362d09df496f11a8abc6c97883aa0ee556809894506ca426e99",
+      "size_bytes": 2418
+    },
+    {
+      "path": "knowledge/products/p15.json",
+      "sha256": "ba918eaf5590b55fdb97983e7fe583ae8677a2802ffefbc7a8b5f83a1be03462",
+      "size_bytes": 4255
+    },
+    {
+      "path": "knowledge/products/p16.json",
+      "sha256": "278048e6c5bbe9cc7ad18d5b56ebcca2bb917479e4acdf58cae57cd1bb097abc",
+      "size_bytes": 4028
+    },
+    {
+      "path": "knowledge/products/p2.json",
+      "sha256": "f446d29e612404b369bdd698fb20ae6278ada52f977c54771999574bccc33301",
+      "size_bytes": 12421
+    },
+    {
+      "path": "knowledge/products/p20.json",
+      "sha256": "25d735d42c5c8b196840c90ad59aa4c937f9b798991a348aa4004daf0a6ba356",
+      "size_bytes": 4623
+    },
+    {
+      "path": "knowledge/products/p21.json",
+      "sha256": "d910017fbcbd85e9626295df913e4451361faa583ef397479e9ba108c5bb9158",
+      "size_bytes": 4813
+    },
+    {
+      "path": "knowledge/products/p23.json",
+      "sha256": "5522ecf708281937cf6b02f5ba40223e88c60d536b8bd3437a3de8d4064789fe",
+      "size_bytes": 17255
+    },
+    {
+      "path": "knowledge/products/p24.json",
+      "sha256": "318c67a7fe0f433630a4f21e59a30fbb250bba80ed8fa5db6752daf933da2728",
+      "size_bytes": 41495
+    },
+    {
+      "path": "knowledge/products/p25.json",
+      "sha256": "954637e80a76db8023e353faded497b302f85b6b6258b90ca929d312464a8b94",
+      "size_bytes": 41445
+    },
+    {
+      "path": "knowledge/products/p27.json",
+      "sha256": "31709f352abf6656262e6200fb7d2c43035e003e8d9fde6bb60d1881dadebe88",
+      "size_bytes": 3855
+    },
+    {
+      "path": "knowledge/products/p28.json",
+      "sha256": "ec8ab6fe87befae81b60d38d30377e27399bde1e2116da5adf48c11e366fe5cc",
+      "size_bytes": 3847
+    },
+    {
+      "path": "knowledge/products/p29.json",
+      "sha256": "b554f142c0228639fb90c52571d834db3fd1507aac14a1d74fc6f7ae44967085",
+      "size_bytes": 7144
+    },
+    {
+      "path": "knowledge/products/p3.json",
+      "sha256": "cdebb1fad9023558c0a5f0ee0f56757b1ab575cf1255cc946fd9feb7c44f1e6e",
+      "size_bytes": 14465
+    },
+    {
+      "path": "knowledge/products/p30.json",
+      "sha256": "e3f8696162d3ae1d1e7a1ba79d19db04d304c806c5fe13141235d5f9500757cc",
+      "size_bytes": 3942
+    },
+    {
+      "path": "knowledge/products/p31.json",
+      "sha256": "eda02da56fedd23a390248cb24db820f827ca1a8826577d414d7d79a4b786a51",
+      "size_bytes": 3907
+    },
+    {
+      "path": "knowledge/products/p32.json",
+      "sha256": "b04dd636b98cee3419b1a130b943e4edf522e9b2d7d0f89fa2ae8a55a8e7c921",
+      "size_bytes": 5779
+    },
+    {
+      "path": "knowledge/products/p35.json",
+      "sha256": "2386ee48a06abd52c38082045ae5fc456eae262e2c6b35e3df5e7fbdd951bf89",
+      "size_bytes": 3977
+    },
+    {
+      "path": "knowledge/products/p36.json",
+      "sha256": "5d1b2ef80de7b261f9985e7fd4a199733912e8bf1955460ace148f1a1803e10b",
+      "size_bytes": 5838
+    },
+    {
+      "path": "knowledge/products/p37.json",
+      "sha256": "c9685b84651f2f9e3aa39033306e308b9630b46dcbe41a1a90e6617a7dfde811",
+      "size_bytes": 5830
+    },
+    {
+      "path": "knowledge/products/p39.json",
+      "sha256": "1d4ef92e1e23c643e2ebdf31c72fcfaec1371c17c8d007949aeed28bc0c11a69",
+      "size_bytes": 5832
+    },
+    {
+      "path": "knowledge/products/p4.json",
+      "sha256": "d5d89c8c7cd3b7916d4ca9ddc1bd1ed580fe096e5ad75beb94207da3ec787667",
+      "size_bytes": 8342
+    },
+    {
+      "path": "knowledge/products/p5.json",
+      "sha256": "2525470a62aa35aee98b73b253696202a4931b1e035450e824bf5d7247c61917",
+      "size_bytes": 7942
+    },
+    {
+      "path": "knowledge/products/p6.json",
+      "sha256": "3f56b60670507decf8e0ff84d05ca7d0217ba9890cd1470f1ea2fb536ac116cb",
+      "size_bytes": 7623
+    },
+    {
+      "path": "knowledge/products/p7.json",
+      "sha256": "7bb0fe56da502643667a6d53705dc2b3d7c0368dfebf28a86a4720155b31d516",
+      "size_bytes": 7821
+    },
+    {
+      "path": "knowledge/products/p8.json",
+      "sha256": "befb1b28c077476eb5975fe42ff0fd2b7e30e145c1a6be6835a79423ad53efab",
+      "size_bytes": 22114
+    },
+    {
+      "path": "knowledge/products/p9.json",
+      "sha256": "32e04f0acae844fdef50af82ea6c5f2d360befc88cc7bb84de4a25483c4e5ac4",
+      "size_bytes": 7839
+    },
+    {
+      "path": "knowledge/products/polisorb.json",
+      "sha256": "32f0f85432b84cb6466e1e14b3a85e0beef40e02e7ca16a57f8aa2a11ca66715",
+      "size_bytes": 4267
+    },
+    {
+      "path": "knowledge/products/potassium.json",
+      "sha256": "ed31e83b8816dbb63e07370e8db90c2bb2cb45db1d24becf4e4e76a41a59d830",
+      "size_bytes": 6216
+    },
+    {
+      "path": "knowledge/products/probielle_alt.json",
+      "sha256": "4a39a8f0dec5ddccd673ae662ab7ed37abbc18bf09ac3d59de781464976b0e20",
+      "size_bytes": 4413
+    },
+    {
+      "path": "knowledge/products/probielle_alt2.json",
+      "sha256": "df2a6fa8fc59bb69261359679770230e416c49c8d5966165a75868d850486bab",
+      "size_bytes": 4216
+    },
+    {
+      "path": "knowledge/products/reamberin.json",
+      "sha256": "9225e5d41cd4991182263b11ea38656d41c087a09b6210cbd0a6d37395bf36d4",
+      "size_bytes": 6946
+    },
+    {
+      "path": "knowledge/products/reishi.json",
+      "sha256": "c78659dc220b98cf91e70d0e7ed2f53b17a5525e48c3febbc0f55edc827ecee4",
+      "size_bytes": 5916
+    },
+    {
+      "path": "knowledge/products/silver.json",
+      "sha256": "d95836c71e0fbd4ec2b5fa4a6277870117fcb3e1b24194a4fc9007166df7fe30",
+      "size_bytes": 5179
+    },
+    {
+      "path": "knowledge/products/sun200.json",
+      "sha256": "d0407c4e671cee80ab56d569e9e10a6932447b9ae2766e098895b5ae82c7d256",
+      "size_bytes": 8022
+    },
+    {
+      "path": "knowledge/products/urso250.json",
+      "sha256": "b2d4b1a4747af61e30179e6a7084f0e5c5729285832e9d49cff5387c5517f02c",
+      "size_bytes": 5864
+    },
+    {
+      "path": "knowledge/products/urso500.json",
+      "sha256": "4f0a7733269f612a50dd37dbff4df3ecb9cf3576979321433e6ca02c2ee6f423",
+      "size_bytes": 4075
+    },
+    {
+      "path": "knowledge/products/walnut_caps.json",
+      "sha256": "c8706a010bf779f43f2da7cc83a2a61897866178d887014976acb60fda98bcf2",
+      "size_bytes": 4630
+    },
+    {
+      "path": "knowledge/products/walnut_na.json",
+      "sha256": "7f2af4d651c4216349da70a2f9e9f82fe4a71452d211c4ab87eaf833614e4b7b",
+      "size_bytes": 4722
+    },
+    {
+      "path": "knowledge/products/wormwood.json",
+      "sha256": "43c56f09ae05a764d70a1c70facc0bdae9ca30517447ec834e871fc66a8bdaf5",
+      "size_bytes": 5181
+    },
+    {
+      "path": "knowledge/products/wormwood_surskie500mg60.json",
+      "sha256": "5f4b8231259c001e51bcf24cae0b4b881e42be3b30a0c019bbd466b2823fb1a4",
+      "size_bytes": 6730
+    },
+    {
+      "path": "knowledge/programme.json",
+      "sha256": "754600860ae027c56ab080442bb1e72dba0c7a7f2d57fb450f89d8b1b9dca2c8",
+      "size_bytes": 57798
+    },
+    {
+      "path": "knowledge/source-texts/catalogue-2026-11-19.txt",
+      "sha256": "562e5038bffe7ec5a665100ec72d4b34bfd3cf860f9dd92ded7cf61f6ba763ab",
+      "size_bytes": 99627
+    },
+    {
+      "path": "knowledge/source-texts/catalogue-source-audit-2026-11-19.json",
+      "sha256": "1211509e0c544c703a5265bfa047b34ea4fd1390b4eacc1042e0acf1447caa20",
+      "size_bytes": 42937
+    },
+    {
+      "path": "knowledge/source-texts/protocol-2026-11-20.txt",
+      "sha256": "2263abfea79addc58df99c1cae7cecd86f68f56e1474e1c3b52ac91ee2eed050",
+      "size_bytes": 70670
+    },
+    {
+      "path": "knowledge/source-texts/recovery-tracker-v10.txt",
+      "sha256": "4fb986a2a7d81e01ee1759d64d468dc4ea5a4d008fcf82205b87afdc1f4fcd29",
+      "size_bytes": 14002
+    },
+    {
+      "path": "knowledge/source-texts/user-decisions-2026-11-19.json",
+      "sha256": "5ba7cdbe9404c44deb925dfd18b3dbebe7fda21d54ec7841193464f60d9e94b0",
+      "size_bytes": 1121
+    },
+    {
+      "path": "knowledge/sources.json",
+      "sha256": "73f5ce598a5744b49aaccbedf67036e474411d48cfc3e5b522358b4bd227b500",
+      "size_bytes": 33602
+    },
+    {
+      "path": "knowledge/stock-regression-cases.json",
+      "sha256": "ed17d6873643f21365eb5af16bd10ff01f7f19ff3583308f8b05bbdeeebdaf21",
+      "size_bytes": 14581
+    },
+    {
+      "path": "plugin.json",
+      "sha256": "8f87f589caf8ffb90aeb5c7fc6c3b4dbd8242dd4ea57d992b5953b3f330fbeb1",
+      "size_bytes": 2578
+    },
+    {
+      "path": "references/decision-log.md",
+      "sha256": "39f61ab453d9d1b645772201e52fa32840bc80b555f988271cedce64132a0fda",
+      "size_bytes": 3520
+    },
+    {
+      "path": "references/methodology-checklist.md",
+      "sha256": "5f56c2d13a2a936730517420291470a97cadfb2c17b8044fb07caeb8e63f0391",
+      "size_bytes": 3363
+    },
+    {
+      "path": "references/product-review.md",
+      "sha256": "97d96270ade99e0bdfc2753d9374d1c759e0d6ee8bc98fd1b26436959f9d8e8c",
+      "size_bytes": 8404
+    },
+    {
+      "path": "references/project-rules.md",
+      "sha256": "b61a5d077ad57b0fa4a651e0e1d507627f87f408daa164b5053bc9979bf1573b",
+      "size_bytes": 6944
+    },
+    {
+      "path": "references/reply-style.md",
+      "sha256": "a8e69444c7b6dd28bc0b77eb23b8cdd81cd6ed47eaa1ede850fb676e6576db16",
+      "size_bytes": 6332
+    },
+    {
+      "path": "references/user-requirements.md",
+      "sha256": "61e39d910bc4b89505a42b4358b48eb197042c321798f2c866ffaa28e34acf96",
+      "size_bytes": 10936
+    },
+    {
+      "path": "skills/participant-profile/SKILL.md",
+      "sha256": "e6ca9042b411d6eb386b26a726b43d2bec1b58a4a0570069326a0d2274d0d745",
+      "size_bytes": 5995
+    },
+    {
+      "path": "skills/participant-profile/scripts/lookup_participant.py",
+      "sha256": "e7173f7bf9cb2378b756794c9ca4e5580bebadf563286c277b6cae55631a83bb",
+      "size_bytes": 2918
+    },
+    {
+      "path": "skills/participant-support/SKILL.md",
+      "sha256": "5daf69b63488ff6ea542d9299c210998187469bbdea923c2921cbf65f3874d80",
+      "size_bytes": 9996
+    },
+    {
+      "path": "skills/participant-support/scripts/calculate_stock.py",
+      "sha256": "9359fbeeb77fc07737af77fe06bc18d9dea611eee35c02ef4bb089e5a6e57263",
+      "size_bytes": 7915
+    },
+    {
+      "path": "skills/participant-support/scripts/lookup_product.py",
+      "sha256": "4912691c23591355aca02bf800c89693f89ea0a1c919ea816fa3e26dae7ea24a",
+      "size_bytes": 2277
+    },
+    {
+      "path": "skills/project-methodology/SKILL.md",
+      "sha256": "1df452c1309553c2a20fee1edf2f0ce9dad5b1e96131405368ebecadac4ed9ae",
+      "size_bytes": 8033
+    },
+    {
+      "path": "templates/change-log.csv",
+      "sha256": "788771c34497e08add1fa10419fd5f208cbe30f5982b5887b83014a1e28f1148",
+      "size_bytes": 112
+    },
+    {
+      "path": "templates/product-register.csv",
+      "sha256": "917f0ac27387b37d237072819ba1d1f546c0696f35aa1b822f341eaffdf35636",
+      "size_bytes": 215
+    }
+  ]
+}

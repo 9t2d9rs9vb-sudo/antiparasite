@@ -1,0 +1,174 @@
+{
+  "product_id": "p29",
+  "name": "Probielle Bio - Пробиэль Био",
+  "strength_and_package_label": "10 млрд КОЕ / капсула • 325 мг • на фото 10 капсул",
+  "programme_portion": [
+    "1 капсула в день с едой.",
+    "Запас на первый месяц восстановления - 30 дней."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "В инструкции указан курс 10 дней с возможностью повторения; 30 дней - горизонт расчёта запаса.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate.",
+    "По инструкции курс 10 дней; возможность повторения не превращает запас на 30 дней в автоматический непрерывный курс."
+  ],
+  "source_catalogue_pages": [
+    39
+  ],
+  "product_url": "https://uteka.ru/product/probiel-bio-386888/",
+  "label_url": "https://probielle.ru/probielle-bio/instruction-probielle-bio/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p29.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p29",
+      "pages": [
+        39
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p29_10",
+    "p29_20"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF15"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p29_10",
+      "product_id": "p29",
+      "dose_descriptor": "10 млрд КОЕ",
+      "strength_amount_per_stock_unit_as_source": 10,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "10",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[33]",
+        "scenario_key": "p29_10"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p29_10",
+            "unit": "capsule",
+            "package_quantity": "10",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30,
+            "manufacturer_course_days": 10
+          },
+          "result": {
+            "id": "p29_10",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "10",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 3,
+            "quantity_after_course": "0",
+            "warnings": [
+              "Расчётные приёмные дни превышают указанный курс производителя. Расчёт запаса не разрешает продление или повторение курса."
+            ],
+            "full_intake_days_per_package": 10
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "manufacturer_course_field_basis": "Инструкция Пробиэль Био:10 дней с возможностью повторения; не автоматическое повторение.",
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p29_20",
+      "product_id": "p29",
+      "dose_descriptor": "10 млрд КОЕ",
+      "strength_amount_per_stock_unit_as_source": 10,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "20",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[34]",
+        "scenario_key": "p29_20"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p29_20",
+            "unit": "capsule",
+            "package_quantity": "20",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30,
+            "manufacturer_course_days": 10
+          },
+          "result": {
+            "id": "p29_20",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "20",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 2,
+            "quantity_after_course": "10",
+            "warnings": [
+              "Расчётные приёмные дни превышают указанный курс производителя. Расчёт запаса не разрешает продление или повторение курса."
+            ],
+            "full_intake_days_per_package": 20
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "manufacturer_course_field_basis": "Инструкция Пробиэль Био:10 дней с возможностью повторения; не автоматическое повторение.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

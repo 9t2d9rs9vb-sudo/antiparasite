@@ -1,0 +1,459 @@
+{
+  "fixture_version": "2026-11-26",
+  "calculator_resource": "skills/participant-support/scripts/calculate_stock.py",
+  "calculator_sha256": "9359fbeeb77fc07737af77fe06bc18d9dea611eee35c02ef4bb089e5a6e57263",
+  "valid_cases": [
+    {
+      "id": "wormwood200_90",
+      "description": "Программа 400 мг порошка/сутки:102 капсулы, округление к целым упаковкам.",
+      "input": {
+        "id": "wormwood200_90",
+        "unit": "capsule",
+        "package_quantity": "90",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "2",
+        "intake_days": 51
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "total_quantity": "102",
+        "quantity_after_course": "78"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "artichoke_recovery_balance",
+      "description": "Условное продолжение:57 капсул осталось после 61 дня; на следующие 30 дней по 3 нужна только 1 новая упаковка.",
+      "input": {
+        "id": "artichoke_recovery_balance",
+        "unit": "capsule",
+        "package_quantity": "60",
+        "people": 1,
+        "remaining_quantity": "57",
+        "daily_quantity": "3",
+        "intake_days": 30
+      },
+      "expected": {
+        "packages_to_buy": 1,
+        "quantity_to_buy": "33",
+        "quantity_after_course": "27"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "ashwagandha_two_people_shared",
+      "description": "Общий запас суммируется до округления, а не округляется отдельно на человека.",
+      "input": {
+        "id": "ashwagandha_two_people_shared",
+        "unit": "capsule",
+        "package_quantity": "100",
+        "people": 2,
+        "remaining_quantity": "0",
+        "daily_quantity": "2",
+        "intake_days": 61
+      },
+      "expected": {
+        "packages_to_buy": 3,
+        "total_quantity": "244",
+        "quantity_after_course": "56"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "lecithin_one_gram_over",
+      "description": "455 г превышает банку 454 г на 1 г: арифметически 2 банки, сценарий 5 г не измеренная ложка.",
+      "input": {
+        "id": "lecithin_one_gram_over",
+        "unit": "g",
+        "package_quantity": "454",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "5",
+        "intake_days": 91
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "total_quantity": "455",
+        "quantity_after_course": "453"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "enough_remaining",
+      "description": "Имеющегося остатка достаточно; закупка 0, остаток после курса положительный.",
+      "input": {
+        "id": "enough_remaining",
+        "unit": "capsule",
+        "package_quantity": "60",
+        "people": 1,
+        "remaining_quantity": "65",
+        "daily_quantity": "2",
+        "intake_days": 30
+      },
+      "expected": {
+        "packages_to_buy": 0,
+        "quantity_to_buy": "0",
+        "quantity_after_course": "5"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "repair120_one_over",
+      "description": "121 капсула не помещается в упаковку 120.",
+      "input": {
+        "id": "repair120_one_over",
+        "unit": "capsule",
+        "package_quantity": "120",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "1",
+        "intake_days": 121
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "quantity_after_course": "119"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "decimal_exact_boundary",
+      "description": "Десятичная граница:0.1×3=0.3, не покупать лишнюю упаковку из-за float.",
+      "input": {
+        "id": "decimal_exact_boundary",
+        "unit": "portion",
+        "package_quantity": "0.3",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "0.1",
+        "intake_days": 3
+      },
+      "expected": {
+        "packages_to_buy": 1,
+        "total_quantity": "0.3",
+        "quantity_after_course": "0"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "manufacturer_melatonin56",
+      "description": "Курс 56 дней помещается в один 30 мл флакон по 0.5 мл.",
+      "input": {
+        "id": "manufacturer_melatonin56",
+        "unit": "ml",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "0.5",
+        "intake_days": 56,
+        "manufacturer_course_days": 56
+      },
+      "expected": {
+        "packages_to_buy": 1,
+        "total_quantity": "28",
+        "warnings_count": 0
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "manufacturer_melatonin61",
+      "description": "Два флакона для 61 приёмного дня не разрешают превысить 56 дней инструкции.",
+      "input": {
+        "id": "manufacturer_melatonin61",
+        "unit": "ml",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "0.5",
+        "intake_days": 61,
+        "manufacturer_course_days": 56
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "total_quantity": "30.5",
+        "warnings_count": 1
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "probielle30_not10",
+      "description": "Месячный запас сохраняет предупреждение о 10-дневной инструкции.",
+      "input": {
+        "id": "probielle30_not10",
+        "unit": "capsule",
+        "package_quantity": "10",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "1",
+        "intake_days": 30,
+        "manufacturer_course_days": 10
+      },
+      "expected": {
+        "packages_to_buy": 3,
+        "warnings_count": 1
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "now1000_pack120_61",
+      "description": "Фасовка из примечания: полный верхний запас на 61 день, разгон не придумывается.",
+      "input": {
+        "id": "now1000_pack120_61",
+        "unit": "tablet",
+        "package_quantity": "120",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "3",
+        "intake_days": 61
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "total_quantity": "183",
+        "quantity_after_course": "57"
+      },
+      "source": "catalogue_20261119 items.p4.note",
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "now1000_pack120_91",
+      "description": "Та же фасовка на условные 91 приёмный день.",
+      "input": {
+        "id": "now1000_pack120_91",
+        "unit": "tablet",
+        "package_quantity": "120",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "3",
+        "intake_days": 91
+      },
+      "expected": {
+        "packages_to_buy": 3,
+        "total_quantity": "273",
+        "quantity_after_course": "87"
+      },
+      "source": "catalogue_20261119 items.p4.note",
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "synthetic_segments",
+      "description": "Искусственные порции для проверки segments; это не график увеличения хлореллы или другой добавки.",
+      "input": {
+        "id": "synthetic_segments",
+        "unit": "portion",
+        "package_quantity": "10",
+        "segments": [
+          {
+            "label": "A",
+            "daily_quantity": "0.5",
+            "intake_days": 2
+          },
+          {
+            "label": "B",
+            "daily_quantity": "1",
+            "intake_days": 3
+          },
+          {
+            "label": "C",
+            "daily_quantity": "3",
+            "intake_days": 5
+          }
+        ]
+      },
+      "expected": {
+        "packages_to_buy": 2,
+        "intake_days": 10,
+        "total_quantity": "19",
+        "quantity_after_course": "1"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "two_on_blocks_pause_outside_helper",
+      "description": "Два 14-дневных блока: в калькулятор передаются 28 приёмных дней;7 дней паузы хранятся вне intake_days.",
+      "input": {
+        "id": "two_on_blocks_pause_outside_helper",
+        "unit": "portion",
+        "package_quantity": "30",
+        "manufacturer_course_days": 28,
+        "segments": [
+          {
+            "label": "Первый блок",
+            "daily_quantity": "1",
+            "intake_days": 14
+          },
+          {
+            "label": "Второй блок",
+            "daily_quantity": "1",
+            "intake_days": 14
+          }
+        ]
+      },
+      "expected": {
+        "packages_to_buy": 1,
+        "intake_days": 28,
+        "total_quantity": "28",
+        "warnings_count": 0
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    },
+    {
+      "id": "package_price_after_balance",
+      "description": "Стоимость только докупаемых целых упаковок с десятичной ценой.",
+      "input": {
+        "id": "package_price_after_balance",
+        "unit": "capsule",
+        "package_quantity": "60",
+        "people": 1,
+        "remaining_quantity": "57",
+        "daily_quantity": "3",
+        "intake_days": 30,
+        "price_per_package": "1234.50",
+        "currency": "RUB"
+      },
+      "expected": {
+        "packages_to_buy": 1,
+        "purchase_cost": "1234.5",
+        "quantity_after_course": "27"
+      },
+      "source": null,
+      "test_data_is_not_a_dosing_recommendation": true
+    }
+  ],
+  "invalid_cases": [
+    {
+      "id": "legacy_days_field_rejected",
+      "description": "Старое поле arithmetic_intake_days не проходит новый интерфейс.",
+      "input": {
+        "id": "legacy_days_field_rejected",
+        "unit": "capsule",
+        "daily_quantity": 1,
+        "package_quantity": 30,
+        "arithmetic_intake_days": 30
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "drop_unit_rejected",
+      "description": "Не превращать произвольные капли в мл.",
+      "input": {
+        "id": "drop_unit_rejected",
+        "unit": "drop",
+        "daily_quantity": 13,
+        "package_quantity": 59,
+        "intake_days": 51
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "fractional_days_rejected",
+      "description": "Число приёмных дней целое.",
+      "input": {
+        "id": "fractional_days_rejected",
+        "unit": "capsule",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "1",
+        "intake_days": "1.5"
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "boolean_quantity_rejected",
+      "description": "True не означает 1 капсулу.",
+      "input": {
+        "id": "boolean_quantity_rejected",
+        "unit": "capsule",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": true,
+        "intake_days": 30
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "nan_rejected",
+      "description": "NaN не допускается.",
+      "input": {
+        "id": "nan_rejected",
+        "unit": "ml",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "NaN",
+        "intake_days": 30
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "negative_balance_rejected",
+      "description": "Отрицательный остаток не является количеством к закупке.",
+      "input": {
+        "id": "negative_balance_rejected",
+        "unit": "capsule",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "-1",
+        "daily_quantity": "1",
+        "intake_days": 30
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "segments_daily_conflict",
+      "description": "Нельзя одновременно задать segments и daily_quantity.",
+      "input": {
+        "id": "segments_daily_conflict",
+        "unit": "portion",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "1",
+        "intake_days": 30,
+        "segments": [
+          {
+            "daily_quantity": 1,
+            "intake_days": 30
+          }
+        ]
+      },
+      "expect_error_type": "ValueError"
+    },
+    {
+      "id": "price_needs_currency",
+      "description": "Цена и валюта передаются вместе.",
+      "input": {
+        "id": "price_needs_currency",
+        "unit": "capsule",
+        "package_quantity": "30",
+        "people": 1,
+        "remaining_quantity": "0",
+        "daily_quantity": "1",
+        "intake_days": 30,
+        "price_per_package": "1000"
+      },
+      "expect_error_type": "ValueError"
+    }
+  ],
+  "semantic_limitations": [
+    "A zero-quantity pause segment still contributes its intake_days to the helper total; do not encode calendar pauses as intake_days. Store labelled pauses outside the purchasing helper.",
+    "The calculator cannot confirm dose equivalence, exact product identity, extraction ratios, diagnosis or clinical safety."
+  ],
+  "validation": {
+    "passed": true,
+    "failures": []
+  }
+}

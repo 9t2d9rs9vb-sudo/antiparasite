@@ -1,0 +1,212 @@
+from pathlib import Path
+from html import escape
+import json
+from reportlab.pdfgen import canvas
+from reportlab.lib.pagesizes import A4, landscape
+from reportlab.lib.colors import HexColor, white
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import Paragraph, Table, TableStyle
+from reportlab.lib.styles import ParagraphStyle
+
+ROOT=Path('/Users/gr_jspv/Documents/Антипаразитарная чистка')
+OUT=ROOT/'output/pdf/recovery-tracker-30-days-v5.pdf'
+HTML=ROOT/'recovery-tracker/recovery-tracker-30-days-v5.html'
+for font,file in [('Body','Arial.ttf'),('Bold','Arial Bold.ttf')]:
+ pdfmetrics.registerFont(TTFont(font,'/System/Library/Fonts/Supplemental/'+file))
+W,H=landscape(A4);M=24;CW=W-2*M
+forest='#244d3e';ink='#293e35';line='#cbd8d0';paper='#faf7f2'
+styles={
+ 'body':ParagraphStyle('body',fontName='Body',fontSize=10,leading=13,textColor=HexColor(ink)),
+ 'small':ParagraphStyle('small',fontName='Body',fontSize=8.3,leading=10.3,textColor=HexColor(ink)),
+ 'bold':ParagraphStyle('bold',fontName='Bold',fontSize=9,leading=11,textColor=HexColor(ink)),
+ 'head':ParagraphStyle('head',fontName='Bold',fontSize=9,leading=11,textColor=white),
+ 'day':ParagraphStyle('day',fontName='Bold',fontSize=8,leading=10,textColor=white,alignment=1),
+}
+def p(t,sty='body'):return Paragraph(escape(t).replace('\n','<br/>'),styles[sty])
+def rich(t,sty='body'):return Paragraph(t,styles[sty])
+
+intro='День 1 - после активной фазы; если предусмотрен блок ивермектина - после его завершения. Коллаген и выбранные 2-3 позиции грибного блока подключаем с дня 15.'
+base_rule='По желанию продолжаем выбранные средства из имеющегося запаса. Когда запас закончится, следующие клетки этой позиции зачёркиваем.'
+enzyme_note='Immune Defense, Candidase и Repair Gold - по 1 капсуле каждого вечером натощак, через 3-4 часа после еды. MucoStop - 1 капсула, необязательно. Ферменты продолжаем весь курс фунготерапии, в том числе после 30-го дня восстановления.'
+core=[
+('Probielle Bio','1 капсула с завтраком. Курс - 30 дней от первого приёма. Если начали раньше восстановления, учитывайте уже пройденные дни.'),
+('DAIGO','С завтраком: 1 саше 10 мл ИЛИ 2 саше по 5 мл. Всего 10 мл в сутки. Курс - 3 месяца.'),
+('Лецитин · из базы','С завтраком: 1 чайная ложка порошка с горкой ИЛИ 2 капсулы NOW по 1200 мг.'),
+('Коллаген\nс дня 15','Утром натощак, с водой. Meiji Premium - 7 г ИЛИ Shiseido - 6 г ИЛИ DHC - 6 таблеток. Курс - 3 месяца от начала приёма.'),
+]
+optional=[
+('TUDCA','ALLMAX 250 мг: 1 капсула с завтраком + 1 с ужином. ИЛИ Nutricost 500 мг: 1 капсула только с завтраком.'),
+('Ашваганда','По 1 капсуле до завтрака и до ужина, натощак.'),
+('Артишок','Solgar 300 мг: 2 капсулы с завтраком + 1 с обедом. ИЛИ Nature’s Way: 2 капсулы с завтраком + 2 с обедом.'),
+('Хлорелла','С завтраком, с водой. NOW 1000 мг - 3 таблетки; NOW / Sun 500 мг - 6; Sun Chlorella A 200 мг - 15. Один вариант. Порция 3 г после постепенного введения.'),
+]
+# A daily check records all agreed intakes, not an extra dose.
+rows=[
+('section','ОСНОВНОЙ БЛОК ПРОГРАММЫ',None,None),
+('prob','Probielle Bio','С завтраком: 1 капсула. Всего 30 дней от первого приёма.',None),
+('daigo','DAIGO','С завтраком: 1 саше 10 мл ИЛИ 2 саше по 5 мл.',None),
+('lec','Лецитин · из базы','С завтраком: 1 ч. л. порошка с горкой ИЛИ 2 капсулы NOW 1200 мг.',None),
+('collagen','Коллаген · с дня 15','Утром натощак: Meiji 7 г ИЛИ Shiseido 6 г ИЛИ DHC 6 таблеток.',15),
+('section','НЕОБЯЗАТЕЛЬНОЕ ПРОДОЛЖЕНИЕ БАЗЫ · ТОЛЬКО ОСТАВЛЕННЫЕ ПОЗИЦИИ',None,None),
+('art','Артишок','Solgar 300 мг: 2 капсулы с завтраком + 1 с обедом. ИЛИ Nature’s Way: 2 с завтраком + 2 с обедом.',None),
+('tudca','TUDCA','С едой: 250 мг - 1 с завтраком + 1 с ужином; 500 мг - 1 с завтраком.',None),
+('ash','Ашваганда','1 капсула до завтрака + 1 до ужина, натощак.',None),
+('chl','Хлорелла','С завтраком: NOW 1000 мг - 3 табл.; NOW / Sun 500 мг - 6; Sun A 200 мг - 15. Один вариант.',None),
+('section','ФЕРМЕНТЫ ВЕЧЕРОМ · ПРОДОЛЖАЕМ ВЕСЬ КУРС ФУНГОТЕРАПИИ',None,None),
+('immune','Immune Defense','1 капсула вечером натощак, через 3-4 часа после еды.',None),
+('cand','Candidase','1 капсула вечером, вместе с остальными ферментами.',None),
+('repair','Repair Gold','1 капсула вечером, вместе с остальными ферментами.',None),
+('muco','MucoStop · необязательно','Если включён: 1 капсула вечером, вместе с остальными ферментами.',None),
+('section','ФУНГОТЕРАПИЯ · БЛОК ПРОГРАММЫ С ДНЯ 15',None,None),
+('fungi','Выбранные 2-3 позиции','Выполнено расписание грибного блока. Подробные отметки - на последнем листе.',15),
+]
+
+
+fungi=[
+('Chaga · Host Defense','Утром, с завтраком.','2 капсулы по 500 мг 1 раз в день.'),
+('Turkey Tail · Host Defense','Днём, с обедом.','2 капсулы по 500 мг 1 раз в день.'),
+('AHCC · Kinoko Gold 500 мг','Утром натощак, до завтрака.','2 капсулы по 500 мг 1 раз в день. Курс 8-12 недель.'),
+('Reishi · Nature’s Answer 30 мл','Утром, днём и вечером, отдельно от еды.','По 1 мл 3 раза в день. В 1 мл - 1000 мг экстракта. Всего 3 мл в сутки.'),
+]
+fungi_checks=[('chaga','Chaga · 2 капсулы'),('turkey','Turkey Tail · 2 капсулы'),('ahcc','AHCC · 2 капсулы'),('reishi-am','Рейши · утром 1 мл'),('reishi-day','Рейши · днём 1 мл'),('reishi-pm','Рейши · вечером 1 мл')]
+reishi_note='Рейши: встряхните флакон, отмерьте 1 мл и разведите в небольшом количестве воды. Три отдельных приёма в день.'
+
+
+c=canvas.Canvas(str(OUT),pagesize=(W,H));c.setTitle('Восстановление - первые 30 дней');c.setAuthor('Трекер программы')
+TOTAL=7
+
+def header(title,sub,num):
+ c.setFillColor(HexColor(paper));c.rect(0,0,W,H,fill=1,stroke=0)
+ c.setFillColor(HexColor(forest));c.roundRect(M,H-90,CW,66,12,fill=1,stroke=0)
+ c.setFillColor(white);c.setFont('Bold',21);c.drawString(M+18,H-53,title)
+ c.setFont('Body',10);c.drawString(M+18,H-74,sub)
+
+def para(t,x,y,width,sty='body'):
+ q=p(t,sty);_,h=q.wrap(width,1000);q.drawOn(c,x,y-h);return y-h
+
+def drawtable(data,widths,y,heights=None,extra=None):
+ st=[('GRID',(0,0),(-1,-1),.4,HexColor(line)),('VALIGN',(0,0),(-1,-1),'MIDDLE'),('BACKGROUND',(0,0),(-1,-1),white),('LEFTPADDING',(0,0),(-1,-1),8),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6)]
+ t=Table(data,colWidths=widths,rowHeights=heights);t.setStyle(TableStyle(st+(extra or [])));_,h=t.wrap(CW,1000);t.drawOn(c,M,y-h);return y-h
+
+header('ВОССТАНОВЛЕНИЕ · ПАМЯТКА','Первые 30 дней. Выберите одну форму каждого средства.',1)
+y=para(intro,M,H-104,CW,'small')-12
+c.setFillColor(HexColor(ink));c.setFont('Body',9)
+c.drawString(M,y-8,'Дата начала восстановления: __________________      Дата окончания 30-го дня: __________________')
+y-=30
+half=(CW-16)/2
+left=M;right=M+half+16
+para('ОСНОВНОЙ БЛОК',left,y,half,'bold')
+para('НЕОБЯЗАТЕЛЬНОЕ ПРОДОЛЖЕНИЕ БАЗЫ',right,y,half,'bold')
+ly=para('Одна форма каждого средства; альтернативы не складываем.',left,y-17,half,'small')-8
+ry=para(base_rule,right,y-17,half,'small')-8
+# Align the reference tables and preserve full, useful dose descriptions.
+top=min(ly,ry)
+def ref_table(entries,x,top,width):
+ data=[[p(a,'bold'),p(b,'small')]for a,b in entries]
+ t=Table(data,colWidths=[98,width-98])
+ t.setStyle(TableStyle([('GRID',(0,0),(-1,-1),.4,HexColor(line)),('BACKGROUND',(0,0),(-1,-1),white),('BACKGROUND',(0,0),(0,-1),HexColor('#e5efe7')),('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),8),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),8),('BOTTOMPADDING',(0,0),(-1,-1),8)]))
+ _,h=t.wrap(width,1000);t.drawOn(c,x,top-h);return top-h
+y=min(ref_table(core,left,top,half),ref_table(optional,right,top,half))-18
+y=para('ФЕРМЕНТЫ ВЕЧЕРОМ',M,y,CW,'bold')-5
+y=para(enzyme_note,M,y,CW,'small')
+assert y>30,y
+c.showPage()
+
+weeks=[list(range(1,8)),list(range(8,15)),list(range(15,22)),list(range(22,29)),[29,30]]
+for idx,days in enumerate(weeks):
+ number=idx+2; first,last=days[0],days[-1]
+ header(f'ВОССТАНОВЛЕНИЕ · ДНИ {first}-{last}', 'Отметка = выполнена вся суточная схема. Неприменимые строки зачеркните.',number)
+ c.setFont('Body',9);c.setFillColor(HexColor(ink));c.drawString(M,H-106,'Даты: _________________________      Неделя '+str(idx+1))
+ widths=[154,CW-154-210]+[30]*7
+ hd=[p('ПРЕПАРАТ / БЛОК','head'),p('КАК ОТМЕЧАТЬ','head')]+[p((f'{d}\n__.__' if d else '-'),'day')for d in days+[None]*(7-len(days))]
+ data=[hd];heights=[28];sections=[]
+ for ri,(key,title,desc,start) in enumerate(rows,1):
+  if key=='section':
+   data.append([p(title,'bold')]+['']*8);heights.append(17);sections.append(ri)
+  else:
+   data.append([p(title,'bold'),p(desc,'small')]+['']*7)
+   heights.append(max(22,max(data[-1][j].wrap(widths[j]-16,1000)[1] for j in [0,1])+6))
+ extra=[('BACKGROUND',(0,0),(-1,0),HexColor(forest)),('LEFTPADDING',(2,0),(-1,0),2),('RIGHTPADDING',(2,0),(-1,0),2),('TOPPADDING',(0,0),(-1,-1),3),('BOTTOMPADDING',(0,0),(-1,-1),3)]
+ for ri in sections:extra.extend([('SPAN',(0,ri),(-1,ri)),('BACKGROUND',(0,ri),(-1,ri),HexColor('#e3eee7' if ri<10 else '#eee9de'))])
+ for ri,(key,title,desc,start) in enumerate(rows,1):
+  if key=='section':continue
+  for j,d in enumerate(days+[None]*(7-len(days))):
+   if d is None or (start and d<start):extra.append(('BACKGROUND',(2+j,ri),(2+j,ri),HexColor('#eeefec')))
+ top=H-118;bottom=drawtable(data,widths,top,heights,extra)
+ assert bottom>48,(number,bottom)
+ y=top-heights[0]
+ for ri,(key,title,desc,start) in enumerate(rows,1):
+  h=heights[ri]
+  if key!='section':
+   for j,d in enumerate(days+[None]*(7-len(days))):
+    x=M+sum(widths[:2])+30*j+15;cy=y-h/2
+    if d is not None and (not start or d>=start):
+     c.setStrokeColor(HexColor('#47705b'));c.roundRect(x-4.5,cy-4.5,9,9,1.2,stroke=1,fill=0)
+    else:
+     c.setStrokeColor(HexColor('#aeb8b0'));c.line(x-3,cy,x+3,cy)
+  y-=h
+ c.showPage()
+
+header('ФУНГОТЕРАПИЯ · С ТРЕТЬЕЙ НЕДЕЛИ','Блок программы с дня 15. Отмечайте только выбранные 2-3 позиции.',7)
+y=H-104
+y=para('Выберите 2-3 позиции. Дозы относятся к указанным формам препаратов.',M,y,CW,'small')-10
+y=drawtable([[p('ПОЗИЦИЯ','head'),p('КОГДА ПРИНИМАТЬ','head'),p('СУТОЧНАЯ СХЕМА','head')]]+[[p(a,'bold'),p(b,'small'),p(d,'small')]for a,b,d in fungi],[200,230,CW-430],y,extra=[('BACKGROUND',(0,0),(-1,0),HexColor(forest))])
+y=para(reishi_note,M,y-9,CW,'small')-10
+y=para('ОТМЕТКИ ГРИБНОГО БЛОКА · ДНИ 15-30',M,y,CW,'bold')-5
+widths=[190]+[(CW-190)/16]*16
+matrix=[[p('ДЕНЬ ВОССТАНОВЛЕНИЯ','head')]+[p(str(d),'day')for d in range(15,31)]]
+for key,name in fungi_checks:matrix.append([p(name,'small')]+['']*16)
+top=y;hsx=[28]+[25]*len(fungi_checks)
+y=drawtable(matrix,widths,top,hsx,[('BACKGROUND',(0,0),(-1,0),HexColor(forest)),('LEFTPADDING',(1,0),(-1,0),2),('RIGHTPADDING',(1,0),(-1,0),2)])
+for ri in range(len(fungi_checks)):
+ for j in range(16):
+  x=M+190+(j+.5)*widths[1];cy=top-28-ri*25-12.5
+  c.setStrokeColor(HexColor('#47705b'));c.roundRect(x-4.5,cy-4.5,9,9,1.2,stroke=1,fill=0)
+y=para('Чага, Turkey Tail и AHCC: отметка за суточную порцию. Рейши: каждый приём отмечайте отдельно.',M,y-9,CW,'small')
+y=para('ПРОДОЛЖИТЕЛЬНОСТЬ КУРСА',M,y-10,CW,'bold')-5
+y=para('Базовый курс фунготерапии - 1,5 месяца; расширенный - 3 месяца. AHCC - 8-12 недель.',M,y,CW,'small')
+assert y>30,y;c.showPage()
+
+c.save()
+
+# HTML uses the same rows; dates and marks stay locally in this browser.
+css='''.memo-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:800px){.memo-grid{grid-template-columns:1fr}}@media print{.memo-grid{grid-template-columns:1fr 1fr}.memo-grid table td:first-child{width:26%}}*{box-sizing:border-box}body{font:15px/1.45 Arial,sans-serif;margin:0;background:#faf7f2;color:#293e35}.toolbar{position:sticky;top:0;background:#fff;padding:12px 24px;box-shadow:0 2px 8px #0001;z-index:4;display:flex;gap:14px;align-items:center;flex-wrap:wrap}button{background:#244d3e;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}section{max-width:1250px;margin:28px auto;padding:24px;background:#fff;border:1px solid #d4ddd5;border-radius:14px}header{background:#244d3e;color:#fff;padding:22px;border-radius:12px;margin-bottom:18px}h1{font-size:28px;margin:0 0 8px}h2{font-size:18px;color:#244d3e}p{margin:8px 0 14px}table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #cbd8d0;padding:9px;vertical-align:middle}th{background:#244d3e;color:white;text-align:left}.ref td:first-child{width:25%;font-weight:bold;background:#e5efe7}.schedule td:first-child{width:20%;font-weight:bold}.schedule td:nth-child(2){width:42%}.schedule th:nth-child(n+3),.schedule td:nth-child(n+3){text-align:center;width:5.4%}.section td{background:#e3eee7;font-size:13px;font-weight:bold}.off{background:#eeefec;color:#9aa69d}.muted{color:#5f7065;font-size:13px}input[type=checkbox]{width:19px;height:19px;accent-color:#244d3e}input[type=date],input[type=text],textarea{font:inherit;padding:6px;border:1px solid #b8c8bd;border-radius:5px}textarea{width:100%;min-height:60px;resize:vertical}.tablewrap{overflow-x:auto}.schedule{min-width:800px}.meta{display:flex;gap:16px;flex-wrap:wrap}.daydate{font-weight:normal;font-size:12px;display:block}.notice{background:#f5eddc;border-left:4px solid #bb9c59;padding:12px 16px}@media print{@page{size:A4 landscape;margin:8mm}body{font-size:8.5pt;background:#fff}.toolbar{display:none}section{padding:0;border:0;margin:0;border-radius:0;break-after:page;max-width:none}section:last-child{break-after:auto}header{padding:10px 14px;margin-bottom:8px}h1{font-size:19pt}h2{font-size:10pt}p{margin:4px 0 8px}td,th{padding:4px 6px}.schedule{min-width:0}table{margin:8px 0}input[type=checkbox]{width:11px;height:11px}textarea{min-height:25px}.muted,.section td,.daydate{font-size:8pt}.tablewrap{overflow:visible}.notice{padding:6px 10px}input[type=date],input[type=text]{padding:2px}.toolbar+section{break-before:auto}tr{break-inside:avoid}}'''
+def ht(heads,data,cl='ref'):
+ return '<div class="tablewrap"><table class="'+cl+'">'+('<thead><tr>'+''.join('<th>'+escape(x)+'</th>'for x in heads)+'</tr></thead>' if heads else '')+'<tbody>'+''.join('<tr>'+''.join('<td>'+escape(x)+'</td>'for x in r)+'</tr>'for r in data)+'</tbody></table></div>'
+def hs(title,sub):return '<section><header><h1>'+escape(title)+'</h1>'+escape(sub)+'</header>'
+s='<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Восстановление - первые 30 дней</title><style>'+css+'</style><div class="toolbar"><button onclick="window.print()">Печать</button><a href="../output/pdf/recovery-tracker-30-days-v5.pdf">PDF для печати</a></div>'
+s+=hs('Восстановление · памятка','Первые 30 дней. Выберите одну форму каждого средства.')
+s+='<div class="meta"><label>Дата начала <input type="date" id="start" data-save="start" aria-label="Дата начала восстановления"></label></div><p>'+escape(intro)+'</p>'
+s+='<div class="memo-grid"><div><h2>Основной блок</h2><p>Одна форма каждого средства; альтернативы не складываем.</p>'+ht([],core)+'</div><div><h2>Необязательное продолжение базы</h2><p>'+escape(base_rule)+'</p>'+ht([],optional)+'</div></div>'
+s+='<h2>Ферменты вечером</h2><p>'+escape(enzyme_note)+'</p></section>'
+
+checks=0
+for idx,days in enumerate(weeks):
+ s+=hs(f'Восстановление · дни {days[0]}-{days[-1]}','Отметка означает выполнение всей суточной схемы; неприменимые позиции не отмечайте.')
+ s+='<div class="tablewrap"><table class="schedule"><thead><tr><th>Препарат / блок</th><th>Как отмечать</th>'
+ for d in days+[None]*(7-len(days)):s+=('<th>'+str(d)+'<span class="daydate" data-day="'+str(d)+'">__.__</span></th>')if d else '<th>-</th>'
+ s+='</tr></thead><tbody>'
+ for key,title,desc,start in rows:
+  if key=='section':s+='<tr class="section"><td colspan="9">'+escape(title)+'</td></tr>';continue
+  s+='<tr><td>'+escape(title)+'</td><td>'+escape(desc)+'</td>'
+  for d in days+[None]*(7-len(days)):
+   if d is not None and (not start or d>=start):s+=f'<td><input type="checkbox" data-save="{key}-{d}" aria-label="{escape(title)}: день {d}"></td>';checks+=1
+   else:s+='<td class="off">-</td>'
+  s+='</tr>'
+ s+='</tbody></table></div>'
+ s+='</section>'
+
+s+=hs('Фунготерапия · с третьей недели','Блок программы с дня 15. Отмечайте выбранные 2-3 позиции.')+ht(['Препарат','Когда принимать','Суточная схема'],fungi)
+s+='<p>Дозы относятся к указанным формам препаратов.</p><p class="notice">'+escape(reishi_note)+'</p><div class="tablewrap"><table><tr><th>Препарат</th>'+''.join('<th>'+str(d)+'</th>'for d in range(15,31))+'</tr>'
+for key,name in fungi_checks:
+ s+='<tr><td>'+escape(name)+'</td>'+''.join(f'<td><input type="checkbox" data-save="{key}-{d}" aria-label="{escape(name)}: день {d}"></td>'for d in range(15,31))+'</tr>'
+s+='</table></div><p>Для чаги, Turkey Tail и AHCC одна отметка = суточная порция. Для рейши отмечайте каждый из трёх приёмов отдельно.</p><p>Базовый грибной курс - 1,5 месяца; расширенный - 3 месяца. AHCC - 8-12 недель.</p></section>'
+
+s+='''<script>
+const prefix='recovery30-20261104-v5-';
+function dates(){const v=document.getElementById('start').value;document.querySelectorAll('[data-day]').forEach(el=>{if(!v){el.textContent='__.__';return}const a=v.split('-').map(Number);const d=new Date(a[0],a[1]-1,a[2]+Number(el.dataset.day)-1);el.textContent=String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')})}
+document.querySelectorAll('[data-save]').forEach(el=>{try{const v=localStorage.getItem(prefix+el.dataset.save);if(v!==null){if(el.type==='checkbox')el.checked=v==='1';else el.value=v}}catch(e){}el.addEventListener(el.type==='checkbox'?'change':'input',()=>{try{localStorage.setItem(prefix+el.dataset.save,el.type==='checkbox'?(el.checked?'1':'0'):el.value)}catch(e){}if(el.id==='start')dates()})});dates();
+</script></html>'''
+HTML.write_text(s)
+print(OUT);print(HTML);print('Pages',TOTAL,'weekly_checkboxes',checks,'fungi_checkboxes',len(fungi_checks)*16)

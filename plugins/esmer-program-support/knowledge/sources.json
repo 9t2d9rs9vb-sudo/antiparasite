@@ -1,0 +1,555 @@
+{
+  "checked_date": "2026-11-26",
+  "bundled_source_texts": [
+    {
+      "source_id": "P20",
+      "path": "knowledge/source-texts/protocol-2026-11-20.txt",
+      "source_date": "2026-11-20",
+      "sha256": "2263abfea79addc58df99c1cae7cecd86f68f56e1474e1c3b52ac91ee2eed050",
+      "role": "Dated programme source, not a medical endorsement. Corrections take priority."
+    },
+    {
+      "source_id": "C19",
+      "path": "knowledge/source-texts/catalogue-2026-11-19.txt",
+      "source_date": "2026-11-19",
+      "sha256": "562e5038bffe7ec5a665100ec72d4b34bfd3cf860f9dd92ded7cf61f6ba763ab",
+      "role": "Dated programme source, not a medical endorsement. Corrections take priority."
+    },
+    {
+      "source_id": "RV10",
+      "path": "knowledge/source-texts/recovery-tracker-v10.txt",
+      "version": "v10",
+      "source_date": null,
+      "limit": "Строка Nature’s Way артишока 2+2 устарела; актуальная правка 2+1. База на восстановлении из остатка без обязательной докупки."
+    }
+  ],
+  "programme_source_versions": [
+    {
+      "source_id": "P20",
+      "title": "Anti-Age - протокол по этапам",
+      "path": "knowledge/source-texts/protocol-2026-11-20.txt",
+      "version": "20.11.2026; 45 страниц",
+      "source_date": "2026-11-20",
+      "status_for_this_review": "Основной доступный общий текст программы; не индивидуальное врачебное назначение.",
+      "sha256": "2263abfea79addc58df99c1cae7cecd86f68f56e1474e1c3b52ac91ee2eed050",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "C19",
+      "title": "Anti-Age - расширенный список препаратов",
+      "path": "knowledge/source-texts/catalogue-source-audit-2026-11-19.json",
+      "version": "19.11.2026; 74 страницы",
+      "source_date": "2026-11-19",
+      "status_for_this_review": "Актуальный указатель каталога подтверждён audit/full-catalog-latest.json; источник конкретных карточек и закупочных сценариев.",
+      "sha256": "0289aaf3ab7e8cf63e2b7e3141e36400369d4b0cc1dba66060417c9096016160",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "D19",
+      "title": "Подтверждённые редакционные решения пользователя",
+      "path": "knowledge/source-texts/user-decisions-2026-11-19.json",
+      "version": "19.11.2026",
+      "source_date": "2026-11-19",
+      "status_for_this_review": "Явные правки артишока, ашваганды, лецитина, хлореллы и расчётных сроков; не медицинское одобрение.",
+      "sha256": "c0a0c8447221f1a23b6e73d825b4fae8b5146b77a2b12b9b1028a32a2d2084a1",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "RV10",
+      "title": "Восстановление - первые 30 дней",
+      "path": "knowledge/source-texts/recovery-tracker-v10.txt",
+      "version": "v10; точная дата утверждения отдельно не установлена",
+      "source_date": null,
+      "status_for_this_review": "Источник структуры трекера и правила продолжения базы из остатка; поздние правки артишока имеют приоритет.",
+      "sha256": "3437339b5a9a73aaf375e02d32f695b7049c60c72e6d2ac4105705525a7fe672",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "DIARY26",
+      "title": "Как сохранить дневник себе",
+      "path": "output/diary-post-2026-11-26/kak-sozdat-kopiyu-dnevnika.png",
+      "version": "Изображение в папке 26.11.2026",
+      "source_date": "2026-11-26",
+      "status_for_this_review": "Изображение открыто и прочитано; подтверждает только сохранение копии дневника и ежедневное заполнение.",
+      "sha256": "382ce9730bcc41d53668ed709a2761537aa93a655af84a152f795ab4ae370bbe",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "AR26",
+      "title": "Независимая проверка арифметики",
+      "path": "knowledge/products/index.json",
+      "version": "26.11.2026",
+      "source_date": "2026-11-26",
+      "status_for_this_review": "56 продуктовых записей и 140 исходных сценариев; расчёты не подтверждают лечение.",
+      "sha256": "8ff85bebdfc9705290b87cdc5463abf6ffe53af2ac1ecc3a000c1c26e51dfe78",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "CO26",
+      "title": "Независимая проверка составов и ограничений",
+      "path": "knowledge/composition.json",
+      "version": "26.11.2026",
+      "source_date": "2026-11-26",
+      "status_for_this_review": "Служебная продуктовая проверка; исходные официальные ссылки находятся в этом файле.",
+      "sha256": "1eeaced0276d3ee56624fbef928e19c37c438cf5d6e8f12cd6fc70cf6049d661",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "H04",
+      "title": "Историческая база помощника",
+      "path": "assistant-base/knowledge.json",
+      "version": "2026-11-04.1; трекер v7",
+      "source_date": "2026-11-04",
+      "status_for_this_review": "Исторический источник конфликтов; не использовать целиком как актуальный эталон.",
+      "sha256": "1d75f7e0fcba9e29a51d8595be9b2520a7c72fa6ae95937f22c89034faf041f4",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "HI",
+      "title": "Промежуточные уточнения",
+      "path": "audit/new-materials/user-clarifications.json",
+      "version": "Промежуточная редакция без общей подтверждённой даты",
+      "source_date": null,
+      "status_for_this_review": "Содержит прежние и противоречивые схемы; не переопределяет поздние решения и протокол20.11.",
+      "sha256": "23d3b68fde2d76d91388ed7270faa8848712d2e38a1f27745364990aa1272e3b",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "HR25",
+      "title": "Проверка скрытых долей растительных смесей",
+      "path": "tmp/herbal-ratios-deep-20261125/natures-answer.json",
+      "version": "25.11.2026",
+      "source_date": "2026-11-25",
+      "status_for_this_review": "Первичные маркировки и спецификации; индивидуальные доли трав не установлены.",
+      "sha256": "c60ca9a11821feb67a01b2bc0433759fdde8a3da5f2ee5e5515cec3d6d37ba1b",
+      "medical_approval_of_whole_programme_documented": false
+    },
+    {
+      "source_id": "TG3_997",
+      "title": "Общее сообщение третьего потока о наблюдении за питанием",
+      "source_date": "2026-11-18",
+      "version": "Сообщение 997; обезличенный смысл передан основным проверяющим по снимку до26.11",
+      "source_location": "Третий поток, сообщение997",
+      "url": "https://t.me/c/4447293044/997",
+      "status_for_this_review": "Источник подтверждён основным проверяющим; сырая переписка в этом разборе не читалась и не сохранялась.",
+      "medical_approval_of_whole_programme_documented": false
+    }
+  ],
+  "faq_source_map": {
+    "INPUT": {
+      "type": "curator_history_reviewed_locally",
+      "not_bundled": true,
+      "use": "Только темы и происхождение вопросов; не основание медицинской схемы."
+    },
+    "PL20": {
+      "path": "knowledge/source-texts/protocol-2026-11-20.txt",
+      "type": "project_protocol_2026-11-20",
+      "use": "Current programme structure, explicit limits, correction of older chat statements."
+    },
+    "CAT19": {
+      "path": "knowledge/source-texts/catalogue-2026-11-19.txt",
+      "type": "project_catalogue_2026-11-19"
+    },
+    "CAT19-AUDIT": {
+      "path": "knowledge/source-texts/catalogue-source-audit-2026-11-19.json",
+      "type": "catalogue_stock_and_source_audit"
+    },
+    "DEC19": {
+      "path": "knowledge/source-texts/user-decisions-2026-11-19.json",
+      "type": "explicit_user_decisions"
+    },
+    "REC10": {
+      "path": "knowledge/source-texts/recovery-tracker-v10.txt",
+      "type": "recovery_tracker",
+      "limit": "Artichoke 2+2 in this file is superseded by explicit 19.11 correction to 2+1."
+    },
+    "WORM-PROVENANCE": {
+      "type": "programme_portion_provenance",
+      "original_project_locator_not_bundled": "audit/wormwood-programme-2026-11-19/evidence.json"
+    },
+    "STOCK-TOOL": {
+      "path": "skills/participant-support/scripts/calculate_stock.py",
+      "type": "stock_calculator",
+      "use": "Inventory only; does not authorize a course."
+    },
+    "NW-LABEL26": {
+      "url": "https://naturesway.com/products/artichoke",
+      "checked": "2026-11-26",
+      "type": "official_current_label",
+      "fact": "Serving 2 capsules: artichoke 600 mg plus milk thistle 300 mg. Per capsule 300 mg plus 150 mg. Manufacturer directions 2 capsules twice daily; programme portion is different."
+    },
+    "SILICEA-OFFICIAL": {
+      "url": "https://huebner-vital.com/en/product/huebner-original-silicea-gastro-intestinal-gel_hu00522/",
+      "checked": "2026-11-26",
+      "type": "official_manufacturer",
+      "fact": "Manufacturer describes physical binding of gases, pathogens and toxins. Different composition from Enterosgel; absence of adsorption must not be claimed."
+    },
+    "CDC-PARASITES": {
+      "url": "https://www.cdc.gov/parasites/testing-diagnosis/index.html",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Testing depends on suspected infection and history; no blood test detects all parasites. Ova/parasite microscopy may require samples on separate days; this is not a universal repeated-PCR schedule."
+    },
+    "CDC-SEROLOGY": {
+      "url": "https://www.cdc.gov/dpdx/diagnosticProcedures/serum/antibodydetection.html",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Serology interpretation is infection-specific. An antibody result alone is not a universal treatment decision."
+    },
+    "CDC-CANDIDA": {
+      "url": "https://www.cdc.gov/candidiasis/testing/",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Diagnosis and sampling depend on the affected site. Nonspecific symptoms do not establish candidiasis."
+    },
+    "NIH-DIARRHEA": {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Diarrhea may cause dehydration and have many causes. Severe pain, blood, repeated vomiting or dehydration require prompt care; prolonged diarrhea is not to be normalized as detox."
+    },
+    "NHS-ALLERGY": {
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "Breathing or swallowing difficulty, throat/tongue swelling or collapse may be a medical emergency."
+    },
+    "NIH-DETOX": {
+      "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+      "checked": "2026-11-26",
+      "type": "public_health_primary",
+      "fact": "No established general detoxification benefit from cleansing programmes; restrictive diets and laxatives can cause harms."
+    },
+    "COMPOSITION": {
+      "path": "knowledge/composition.json",
+      "type": "independent_ai_primary_source_review"
+    },
+    "ARITHMETIC": {
+      "path": "knowledge/products/index.json",
+      "type": "independent_ai_inventory_review"
+    },
+    "CF01": {
+      "path": "knowledge/composition.json#/confirmed_facts/0",
+      "type": "verified_product_fact",
+      "product": "BIORAY Artemisia & Clove 59 ml",
+      "urls": [
+        "https://www.bioray.com/products/artemisia-clove-organic",
+        "https://cdn.shopify.com/s/files/1/0542/6082/6283/files/COA040725_Artemisia-Clove-Bioray.pdf?v=1750447182",
+        "https://dsld.od.nih.gov/label/333995"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не добавлять по умолчанию отдельные орех/полынь/гвоздику. Нельзя вычислить мг каждой травы из массы всей proprietary blend. Условный объём протокола не равен подтверждению безопасности сочетания."
+    },
+    "CF02": {
+      "path": "knowledge/composition.json#/confirmed_facts/1",
+      "type": "verified_product_fact",
+      "product": "BIORAY Artemisia & Clove: календарь",
+      "urls": [
+        "https://www.bioray.com/products/artemisia-clove-organic"
+      ],
+      "checked": "2026-11-25",
+      "limit": "В каталоге проекта13 капель трижды/сутки являются отдельным редакционным расходом. Запас на51 приёмный день не устанавливает непрерывный курс51 день."
+    },
+    "CF03": {
+      "path": "knowledge/composition.json#/confirmed_facts/2",
+      "type": "verified_product_fact",
+      "product": "Nature's Answer Black Walnut & Wormwood alcohol-free liquid",
+      "urls": [
+        "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+        "https://naturesanswer.com/cdn/shop/files/natures-answer-black-walnut-wormwood-extract-alcohol-free-liquid-1oz-supplement-facts-CB5.png?v=1782763607&width=2000"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Не путать с отдельным Black Walnut Hulls.2000 мг не являются массой одной полыни. Старые этикетки460 мг экстракта/2000 мг эквивалента и срок до10 дней не переносить без сверки купленной версии."
+    },
+    "CF04": {
+      "path": "knowledge/composition.json#/confirmed_facts/3",
+      "type": "verified_product_fact",
+      "product": "Nature's Answer Black Walnut Hull Extract alcohol-free",
+      "urls": [
+        "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Редакционные2 мл/сутки из каталога не называть производительской дозой6 мл/сутки. Название/бренд сами по себе не определяют наличие полыни или гвоздики."
+    },
+    "CF05": {
+      "path": "knowledge/composition.json#/confirmed_facts/4",
+      "type": "verified_product_fact",
+      "product": "NOW Green Black Walnut Wormwood Complex liquid SKU4982",
+      "urls": [
+        "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не называть эту версию alcohol-free, не переносить её объём пипетки на другой бренд. Другая марка с надписью alcohol-free не изменяет состав NOW. Есть ограничения при заболеваниях печени/почек и беременности/ГВ."
+    },
+    "CF06": {
+      "path": "knowledge/composition.json#/confirmed_facts/5",
+      "type": "verified_product_fact",
+      "product": "«Отварчик пей», полынь90 капсул по200 мг",
+      "urls": [
+        "https://otvarchik-pei.ru/products/polyn-gorkaya-altaiyskaya-v-kapsulah-100046"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Неразрешённое расхождение срока. Редакционная схема1 капсула дважды/сутки=400 мг и51 приёмный день отличается от инструкции800 мг/сутки.90x200 нельзя подменять60x500; число упаковок должно ссылаться на выбранную фактическую схему."
+    },
+    "CF07": {
+      "path": "knowledge/composition.json#/confirmed_facts/6",
+      "type": "verified_product_fact",
+      "product": "Artemisia absinthium / EMA",
+      "urls": [
+        "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf"
+      ],
+      "checked": "2026-11-25",
+      "limit": "Текущая формулировка: при симптомах дольше двух недель обратиться к специалисту; абсолютное «максимум две недели» относится к старой монографии. Соблюдение доз отдельных средств не доказывает безопасность суммарной тройной комбинации."
+    },
+    "CF08": {
+      "path": "knowledge/composition.json#/confirmed_facts/7",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Candidase regular",
+      "urls": [
+        "https://enzymedica.com/products/candidase-candida-enzymes",
+        "https://enzymedica.com/cdn/shop/files/wQWAEhzg.jpg?v=1730897453&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Активности каталога19.11 на одну капсулу подтверждены; не брать данные порции2 капсулы как силу одной. Целлюлозные препараты с механизмом замедленного высвобождения требуют учёта отдельного предупреждения производителя."
+    },
+    "CF09": {
+      "path": "knowledge/composition.json#/confirmed_facts/8",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Candidase Extra Strength",
+      "urls": [
+        "https://enzymedica.com/products/candidase-extra-strength-enzymes"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не подтверждать замену стандартного Candidase только словомExtra и не переносить капсулы1:1 без состава/активностей."
+    },
+    "CF10": {
+      "path": "knowledge/composition.json#/confirmed_facts/9",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Repair Gold",
+      "urls": [
+        "https://enzymedica.com/products/repair-gold-muscle-joint-repair",
+        "https://enzymedica.com/cdn/shop/files/G6GZ_Qgc_587bcef1-a6a9-4931-9632-fe714bbeee1c.jpg?v=1730823844&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "На актуальной этикетке указано наличие сульфитов. Отдельный папаин не добавляется автоматически; протокольная1 капсула отличается от инструкции2 капсулы2-3 раза в день."
+    },
+    "CF11": {
+      "path": "knowledge/composition.json#/confirmed_facts/10",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Immune Defense Extra Strength",
+      "urls": [
+        "https://enzymedica.com/products/enzyme-defense-extra-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-extra-strength-2.png?v=1714151565&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Официальный приём1 капсула дважды/сутки, протокольный расчёт1/сутки является отдельной редакционной схемой."
+    },
+    "CF12": {
+      "path": "knowledge/composition.json#/confirmed_facts/11",
+      "type": "verified_product_fact",
+      "product": "Enzymedica Immune Defense Regular Strength",
+      "urls": [
+        "https://enzymedica.com/products/immune-defense-regular-strength",
+        "https://enzymedica.com/cdn/shop/files/enzyme-defense-immune-support-2.png?v=1714151724&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Это арифметическое сравнение четырёх активных компонентов, не полная клиническая взаимозаменяемость и не автоматическое назначение."
+    },
+    "CF13": {
+      "path": "knowledge/composition.json#/confirmed_facts/12",
+      "type": "verified_product_fact",
+      "product": "Enzymedica MucoStop",
+      "urls": [
+        "https://enzymedica.com/products/mucostop-seasonal-allergies",
+        "https://enzymedica.com/cdn/shop/files/mucostop-seasonal-allergies-2.png?v=1714202747&width=1600"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не говорить, что MucoStop вообще не содержит целлюлазу:она есть,но активность намного ниже Candidase. Состав и активности различаются; MucoStop не считать равноценной заменой. Его опциональность является правилом проекта."
+    },
+    "CF14": {
+      "path": "knowledge/composition.json#/confirmed_facts/13",
+      "type": "verified_product_fact",
+      "product": "Сравнение ферментов",
+      "urls": [
+        "https://enzymedica.com/pages/faq"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не считать550 мг экстракта/комплекса автоматически эквивалентом500 мг и не выдавать порцию производителя за утверждённую дозу программы."
+    },
+    "CF15": {
+      "path": "knowledge/composition.json#/confirmed_facts/14",
+      "type": "verified_product_fact",
+      "product": "Пробиэль Био / Probielle Bio",
+      "urls": [
+        "https://probielle.ru/upload/iblock/9ff/Probielle_Bio.pdf"
+      ],
+      "checked": "2026-11-26",
+      "limit": "30 дней из программы-отдельный горизонт/схема,не исходная длительность инструкции. Пробиэль Comfort/Immune/ветеринарные средства не считать тем же продуктом."
+    },
+    "CF16": {
+      "path": "knowledge/composition.json#/confirmed_facts/15",
+      "type": "verified_product_fact",
+      "product": "Metagenics UltraFlora Restore",
+      "urls": [
+        "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Количество КОЕ и пропорции не означают идентичную эффективность. Старый каталог2016 указывал10 млрд-проверять фактическую версию; не менять на другойUltraFlora по названию."
+    },
+    "CF17": {
+      "path": "knowledge/composition.json#/confirmed_facts/16",
+      "type": "verified_product_fact",
+      "product": "Максилак стандартный для взрослых",
+      "urls": [
+        "https://maxilac.ru/for-adult/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Другой штаммовый состав относительно Пробиэль Био. Продуктовая альтернатива по задаче,не подтверждённый точный эквивалент;другие формыМаксилак требуют отдельной проверки."
+    },
+    "CF18": {
+      "path": "knowledge/composition.json#/confirmed_facts/17",
+      "type": "verified_product_fact",
+      "product": "DAIGO10 мл",
+      "urls": [
+        "https://daigo.ru/catalog/metabiotik-daigo-10ml"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не заменять по одному совпадению словаpostbiotic. ДозыDAIGO не переносят наАктофлор/Хилак. Новая карточка добавляетK2 без установленного здесь количества-при необходимости сверять точную этикетку."
+    },
+    "CF19": {
+      "path": "knowledge/composition.json#/confirmed_facts/18",
+      "type": "verified_product_fact",
+      "product": "Актофлор-С и Хилак форте",
+      "urls": [
+        "https://actoflor.ru/instructions-actS-ru.pdf",
+        "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf"
+      ],
+      "checked": "2026-11-19",
+      "limit": "Число упаковок на90 дней не устанавливает непрерывный90-дневный курс. Не называть лекарства иБАДы идентичными;Хилак нельзя автоматически заменить пробиотиком с живыми бактериями."
+    },
+    "CF20": {
+      "path": "knowledge/composition.json#/confirmed_facts/19",
+      "type": "verified_product_fact",
+      "product": "SmartLife «Липосомальная система сна» текущая веб-версия",
+      "urls": [
+        "https://smartlife.bio/catalog/vitaminy-i-mineraly/liposomalnaya-sistema-sna/"
+      ],
+      "checked": "2026-11-26",
+      "limit": "Не переносить прежнее одобрение или прежнюю формулу:актуальная веб-версия не является мелатонином1 мг. Требуется этикетка купленного флакона. Количество5-HTP из массыэкстракта гриффонии не установлено."
+    },
+    "CF21": {
+      "path": "knowledge/composition.json#/confirmed_facts/20",
+      "type": "verified_product_fact",
+      "product": "Коллоидное серебро для приёма внутрь",
+      "urls": [
+        "https://www.nccih.nih.gov/health/colloidal-silver-what-you-need-to-know"
+      ],
+      "checked": "2026-11-26",
+      "limit": "PPM/миллилитры/число распылений позволяют условно посчитать массу/объём,но не безопасную лечебную дозу и не эквивалентность. В протоколе20.11 приём внутрь исключён;не возвращать из старого каталога."
+    },
+    "AR-C01": {
+      "path": "knowledge/products/index.json#/corrections/0",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Source priority"
+    },
+    "AR-C02": {
+      "path": "knowledge/products/index.json#/corrections/1",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Artichoke"
+    },
+    "AR-C03": {
+      "path": "knowledge/products/index.json#/corrections/2",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Ashwagandha"
+    },
+    "AR-C04": {
+      "path": "knowledge/products/index.json#/corrections/3",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Wormwood"
+    },
+    "AR-C05": {
+      "path": "knowledge/products/index.json#/corrections/4",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Wormwood provenance"
+    },
+    "AR-C06": {
+      "path": "knowledge/products/index.json#/corrections/5",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Chlorella titration"
+    },
+    "AR-C07": {
+      "path": "knowledge/products/index.json#/corrections/6",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Enzyme horizon"
+    },
+    "AR-C08": {
+      "path": "knowledge/products/index.json#/corrections/7",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Base leftovers"
+    },
+    "AR-C09": {
+      "path": "knowledge/products/index.json#/corrections/8",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "DAIGO versus alternatives"
+    },
+    "AR-C10": {
+      "path": "knowledge/products/index.json#/corrections/9",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Probielle exact packs"
+    },
+    "AR-C11": {
+      "path": "knowledge/products/index.json#/corrections/10",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Finite courses"
+    },
+    "AR-C12": {
+      "path": "knowledge/products/index.json#/corrections/11",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Spoons and drops"
+    },
+    "AR-C13": {
+      "path": "knowledge/products/index.json#/corrections/12",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Silver and prescription drugs"
+    },
+    "AR-C14": {
+      "path": "knowledge/products/index.json#/corrections/13",
+      "type": "arithmetic_or_source_priority_correction",
+      "topic": "Proprietary herbal mixtures"
+    }
+  },
+  "official_product_urls": {
+    "bioray": "https://www.bioray.com/products/artemisia-clove-organic",
+    "bioray_coa_2025": "https://cdn.shopify.com/s/files/1/0542/6082/6283/files/COA040725_Artemisia-Clove-Bioray.pdf?v=1750447182",
+    "bioray_nih_label": "https://dsld.od.nih.gov/label/333995",
+    "natures_answer_blend": "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+    "natures_answer_blend_label": "https://naturesanswer.com/cdn/shop/files/natures-answer-black-walnut-wormwood-extract-alcohol-free-liquid-1oz-supplement-facts-CB5.png?v=1782763607&width=2000",
+    "natures_answer_single": "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz",
+    "now_blend": "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid",
+    "otvarchik": "https://otvarchik-pei.ru/products/polyn-gorkaya-altaiyskaya-v-kapsulah-100046",
+    "ema_wormwood": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-artemisia-absinthium-l-herba-revision-1_en.pdf",
+    "candidase": "https://enzymedica.com/products/candidase-candida-enzymes",
+    "candidase_extra": "https://enzymedica.com/products/candidase-extra-strength-enzymes",
+    "repair_gold": "https://enzymedica.com/products/repair-gold-muscle-joint-repair",
+    "immune_extra": "https://enzymedica.com/products/enzyme-defense-extra-strength",
+    "immune_regular": "https://enzymedica.com/products/immune-defense-regular-strength",
+    "mucostop": "https://enzymedica.com/products/mucostop-seasonal-allergies",
+    "enzyme_activity_units": "https://enzymedica.com/pages/faq",
+    "probielle": "https://probielle.ru/upload/iblock/9ff/Probielle_Bio.pdf",
+    "ultraflora": "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic",
+    "maxilac": "https://maxilac.ru/for-adult/",
+    "daigo": "https://daigo.ru/catalog/metabiotik-daigo-10ml",
+    "actoflor": "https://actoflor.ru/instructions-actS-ru.pdf",
+    "hylak": "https://hylakforte.teva.ru/assets/static/ce4eaf20-5aef-11ef-92dc-be327aa6ae15.pdf",
+    "silver_nccih": "https://www.nccih.nih.gov/health/colloidal-silver-what-you-need-to-know",
+    "smartlife_sleep": "https://smartlife.bio/catalog/vitaminy-i-mineraly/liposomalnaya-sistema-sna/",
+    "label_candidase": "https://enzymedica.com/cdn/shop/files/wQWAEhzg.jpg?v=1730897453&width=1600",
+    "label_repair-gold": "https://enzymedica.com/cdn/shop/files/G6GZ_Qgc_587bcef1-a6a9-4931-9632-fe714bbeee1c.jpg?v=1730823844&width=1600",
+    "label_immune-extra": "https://enzymedica.com/cdn/shop/files/enzyme-defense-extra-strength-2.png?v=1714151565&width=1600",
+    "label_immune-regular": "https://enzymedica.com/cdn/shop/files/enzyme-defense-immune-support-2.png?v=1714151724&width=1600",
+    "label_mucostop": "https://enzymedica.com/cdn/shop/files/mucostop-seasonal-allergies-2.png?v=1714202747&width=1600"
+  },
+  "private_source_rule": "Сырые HTML GetCourse, полные личные переписки, контакты, cookies, токены и сессии не включаются.",
+  "original_project_locator_rule": "Локаторы непакетированных исторических источников сохранены только как происхождение; их содержимое в облачном клиенте не предполагается доступным.",
+  "source_text_priority": "Исправленные знания и явные поздние решения приоритетнее датированных исходных текстов; источник программы не является подтверждением медицинских эффектов."
+}

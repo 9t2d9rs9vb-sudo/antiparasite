@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Справочник препаратов - протокол 20.11</title>
+<style>
+:root{--bg:#faf8f5;--card:#fff;--ink:#2b2a28;--muted:#77726b;--line:#e7e2da;--accent:#7a5c3e;
+--ok:#2f7a4b;--okbg:#e8f3ec;--warn:#9a6a00;--warnbg:#fbf1dc;--bad:#a63b32;--badbg:#f8e6e4;--info:#3d5f8a;--infobg:#e7eef7}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 20px 0}
+h1{font-size:20px;margin:0 0 2px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:10px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+input[type=search],select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+input[type=search]{flex:1;min-width:220px}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav button{font:inherit;border:0;background:none;padding:8px 12px;border-bottom:2px solid transparent;color:var(--muted);cursor:pointer}
+nav button.on{color:var(--ink);border-color:var(--accent);font-weight:600}
+nav .n{font-size:12px;color:var(--muted);margin-left:4px}
+main{padding:16px 20px 60px;max-width:1200px}
+h2{font-size:17px;margin:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.card h3{font-size:15px;margin:0 0 2px}
+.meta{color:var(--muted);font-size:13px}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;margin:2px 4px 2px 0;background:#f1ece5;color:var(--accent)}
+.st{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;font-weight:600;white-space:nowrap}
+.s-ok,.s-equivalent,.s-equivalent_recalc{background:var(--okbg);color:var(--ok)}
+.s-ok_note,.s-choice{background:var(--infobg);color:var(--info)}
+.s-conflict,.s-needs_decision{background:var(--warnbg);color:var(--warn)}
+.s-outdated,.s-rejected,.s-not_substitute,.s-not_equivalent{background:var(--badbg);color:var(--bad)}
+ul{margin:6px 0 0;padding-left:18px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+th,td{border-top:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500}
+details summary{cursor:pointer;color:var(--accent);font-size:13px;margin-top:6px}
+a{color:var(--info)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.note{background:var(--warnbg);border-radius:8px;padding:8px 12px;font-size:13px;margin-bottom:12px}
+.hide{display:none!important}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.row>h3,.row>div:first-child{flex:1;min-width:0}
+.row>.st,.row>.meta{flex-shrink:0;max-width:40%}
+.row>.st{white-space:normal;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Справочник препаратов - протокол 20.11</h1>
+  <div class="sub" id="sub"></div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Поиск: название, вещество, магазин, номер сообщения...">
+    <select id="country"><option value="">Все страны</option></select>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+<main id="main"></main>
+<script>
+const D=/*DATA*/null;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const byId=Object.fromEntries(D.products.map(p=>[p.id,p]));
+const pname=id=>byId[id]?byId[id].name:id;
+const link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t||'ссылка')}</a>`:'';
+const price=p=>p?(p[0]===p[1]?`${p[0].toLocaleString('ru')} ₽`:`${p[0].toLocaleString('ru')}-${p[1].toLocaleString('ru')} ₽`):'';
+const conflicts=D.approvals.filter(a=>a.status==='conflict').length+D.subs.filter(s=>s.verdict==='needs_decision').length;
+document.getElementById('sub').textContent=`База знаний проверена ${D.kb_checked}, справочник собран ${D.built}. ${D.products.length} препаратов, ${D.subs.length} замен, ${D.approvals.length} ответов кураторов из чатов. Цены - снимок 19.11.`;
+const TABS=[['prod','Препараты',D.products.length],['subs','Замены',D.groups.length+D.subs.length],['chat','Из чатов',D.approvals.length],['buy','Где купить',D.sourcing.length],['decide','Нужно решить',conflicts],['corr','Исправления и вопросы',D.corrections.length+D.open.length]];
+let tab='prod';
+const nav=document.getElementById('tabs');
+nav.innerHTML=TABS.map(([k,t,n])=>`<button data-k="${k}">${t}<span class="n">${n}</span></button>`).join('');
+nav.onclick=e=>{const b=e.target.closest('button');if(b){tab=b.dataset.k;render()}};
+const sel=document.getElementById('country');
+sel.innerHTML+=D.countries.map(c=>`<option>${esc(c)}</option>`).join('');
+document.getElementById('q').oninput=render;sel.onchange=()=>{if(sel.value)tab='buy';render()};
+
+function prodCard(p){
+  const sc=p.scenarios.length?`<table><tr><th>Дней приёма</th><th>В сутки</th><th>Фасовка</th><th>Упаковок</th><th>Останется</th></tr>${p.scenarios.map(s=>`<tr><td>${s.days??''}</td><td>${esc(s.daily??'')} ${esc(s.unit||'')}</td><td>${esc(s.pack)}</td><td><b>${s.packs??''}</b></td><td>${esc(s.left??'')}</td></tr>`).join('')}</table>`:'';
+  const buy=D.sourcing.filter(s=>s.product_id===p.id&&s.kind==='protocol');
+  const alts=D.sourcing.filter(s=>s.product_id===p.id&&s.kind==='substitute');
+  const subs=D.subs.filter(s=>s.original===p.id||s.candidate_product_id===p.id);
+  const chat=D.approvals.filter(a=>a.replaces.includes(p.id));
+  return `<div class="card" data-s="${esc([p.name,p.label,p.aliases.join(' '),p.group,p.stage,p.portion.join(' ')].join(' ').toLowerCase())}">
+  <div class="row"><div><h3>${esc(p.name)}</h3><div class="meta">${esc(p.label)}</div></div><div class="meta">${price(p.price)}</div></div>
+  <div>${p.group?`<span class="tag">${esc(p.group)}</span>`:''}${p.stage?`<span class="tag">${esc(p.stage)}</span>`:''}${p.optional?'<span class="tag">по желанию</span>':''}</div>
+  <ul>${p.portion.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  ${p.important?`<div class="note">${esc(Array.isArray(p.important)?p.important.join(' '):p.important)}</div>`:''}
+  ${sc}
+  <div class="meta" style="margin-top:6px">${link(p.url,'Магазин из каталога')} ${p.label_url?' · '+link(p.label_url,'Этикетка'):''}${buy.length?' · Россия: '+buy.map(b=>link(b.url,b.shop)).join(', '):''}</div>
+  ${(subs.length||chat.length||alts.length)?`<details><summary>Замены и согласования: ${subs.length+chat.length+alts.length}</summary><ul>
+   ${subs.map(s=>`<li><span class="st s-${s.verdict}">${esc(D.verdicts[s.verdict])}</span> ${esc(s.candidate)}${s.portion?' - '+esc(s.portion):''}</li>`).join('')}
+   ${alts.map(s=>`<li><span class="st s-choice">${esc(s.country)}</span> ${esc(s.name)} - ${link(s.url,s.shop)}</li>`).join('')}
+   ${chat.map(a=>`<li><span class="st s-${a.status}">${esc(D.approval_labels[a.status])}</span> ${esc(a.product)}</li>`).join('')}
+  </ul></details>`:''}
+  <details><summary>Ограничения и отличия производителя</summary><ul>${p.limits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>
+  </div>`;
+}
+function renderProd(){
+  let h='';
+  for(const sec of [...D.sections,'Другое']){
+    const ps=D.products.filter(p=>p.section===sec);
+    if(!ps.length)continue;
+    h+=`<h2>${esc(sec)}</h2><div class="grid">${ps.map(prodCard).join('')}</div>`;
+  }
+  return h;
+}
+function renderSubs(){
+  let h=`<div class="card"><b>Правила замены</b><ul>${D.rules.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div><h2>Группы выбора</h2><div class="grid">`;
+  h+=D.groups.map(g=>`<div class="card" data-s="${esc((g.title+' '+g.notes+' '+g.members.map(pname).join(' ')).toLowerCase())}">
+   <h3>${esc(g.title)}</h3><div class="meta">${esc(g.stage.join(', '))} · ${esc(g.selection)}</div>
+   <div style="margin-top:6px"><b>Ориентир:</b> ${esc(g.daily_target)}</div>
+   ${g.options?`<ul>${g.options.map(o=>`<li>${esc(o.label)}</li>`).join('')}</ul>`:`<ul>${g.members.map(m=>`<li>${esc(pname(m))} <span class="meta">${esc(byId[m]?byId[m].label:'')}</span></li>`).join('')}</ul>`}
+   <div class="meta" style="margin-top:6px">${esc(g.notes)}</div></div>`).join('');
+  h+=`</div><h2>Проверенные замены</h2><div class="grid">`;
+  h+=D.subs.map(s=>`<div class="card" data-s="${esc((s.candidate+' '+pname(s.original)+' '+s.reason).toLowerCase())}">
+   <div class="row"><h3>${esc(s.candidate)}</h3><span class="st s-${s.verdict}">${esc(D.verdicts[s.verdict])}</span></div>
+   <div class="meta">вместо: ${esc(pname(s.original))} · проверено ${esc(s.checked)}</div>
+   ${s.portion?`<div style="margin-top:6px"><b>Порция:</b> ${esc(s.portion)}</div>`:''}
+   <div style="margin-top:6px">${esc(s.reason)}</div>
+   ${s.pack_impact?`<div class="meta" style="margin-top:4px">${esc(s.pack_impact)}</div>`:''}
+   ${s.url?`<div class="meta">${link(s.url,'страница товара')}</div>`:''}</div>`).join('');
+  return h+'</div>';
+}
+function apprCard(a){
+  return `<div class="card" data-s="${esc((a.product+' '+a.curator_answer+' '+a.check+' '+a.source.join(' ')+' '+a.replaces.map(pname).join(' ')).toLowerCase())}">
+   <div class="row"><h3>${esc(a.product)}</h3><span class="st s-${a.status}">${esc(D.approval_labels[a.status])}</span></div>
+   <div class="meta">вместо: ${esc(a.replaces.map(pname).join(' / '))} · ${esc(a.date)} · ${esc(a.source.join(', '))}</div>
+   <div style="margin-top:6px"><b>Ответ в чате:</b> ${esc(a.curator_answer)}</div>
+   <div style="margin-top:4px"><b>Сверка с базой:</b> ${esc(a.check)}</div></div>`;
+}
+function renderChat(){
+  const order=['ok','ok_note','conflict','outdated','rejected'];
+  let h=`<div class="note">Ответы кураторов из групп 2 и 3 потока (сентябрь - 5 декабря), сверенные с базой. Старый ответ сам по себе не доказывает правильность: статус показывает, совпадает ли он с протоколом 20.11.</div>`;
+  for(const st of order){
+    const xs=D.approvals.filter(a=>a.status===st); if(!xs.length)continue;
+    h+=`<h2>${esc(D.approval_labels[st])} (${xs.length})</h2><div class="grid">${xs.map(apprCard).join('')}</div>`;
+  }
+  return h;
+}
+function renderBuy(){
+  const c=sel.value;
+  let h=`<div class="card"><ul>${D.sourcing_notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`;
+  for(const country of D.countries){
+    if(c&&c!==country)continue;
+    const xs=D.sourcing.filter(s=>s.country===country); if(!xs.length)continue;
+    h+=`<h2>${esc(country)}</h2><div class="card"><table><tr><th>Вместо / препарат</th><th>Товар</th><th>Магазин</th><th>На странице</th><th>Заметка</th></tr>`;
+    h+=xs.map(s=>`<tr data-s="${esc((s.name+' '+s.shop+' '+pname(s.product_id)+' '+(s.note||'')).toLowerCase())}"><td>${esc(pname(s.product_id))}${s.kind==='substitute'?' <span class="st s-choice">замена</span>':''}</td><td>${esc(s.name)}</td><td>${link(s.url,s.shop)}</td><td>${esc(s.pack_on_page||'')}</td><td class="meta">${esc(s.note||'')} <br>${esc(s.source)}, ${esc(s.checked)}</td></tr>`).join('');
+    h+='</table></div>';
+  }
+  return h;
+}
+function renderDecide(){
+  const a=D.approvals.filter(x=>x.status==='conflict'), s=D.subs.filter(x=>x.verdict==='needs_decision');
+  return `<div class="note">Здесь собраны места, где ответ в чате расходится с базой или данных не хватает. По каждому нужно решение Геры, после него запись можно перевести в «Совпадает с базой» или «Устарело».</div>
+  <h2>Ответы в чатах, расходящиеся с базой (${a.length})</h2><div class="grid">${a.map(apprCard).join('')}</div>
+  <h2>Замены без решения (${s.length})</h2><div class="grid">${s.map(x=>`<div class="card" data-s="${esc((x.candidate+' '+x.reason).toLowerCase())}"><h3>${esc(x.candidate)}</h3><div class="meta">вместо: ${esc(pname(x.original))}</div><div style="margin-top:6px">${esc(x.reason)}</div><div class="meta">${esc(x.pack_impact||'')}</div></div>`).join('')}</div>`;
+}
+function renderCorr(){
+  return `<h2>Исправления: что нельзя повторять (${D.corrections.length})</h2>${D.corrections.map(c=>`<div class="card" data-s="${esc((c.topic+' '+c.text).toLowerCase())}"><div class="meta">${esc(c.id)}</div><b>${esc(c.topic)}</b><div>${esc(c.text)}</div></div>`).join('')}
+  <h2>Открытые вопросы (${D.open.length})</h2>${D.open.map(o=>`<div class="card" data-s="${esc((o.topic+' '+o.text+' '+o.handling).toLowerCase())}"><div class="meta">${esc(o.id)}</div><b>${esc(o.topic)}</b><div>${esc(o.text)}</div>${o.handling?`<div class="meta">${esc(o.handling)}</div>`:''}</div>`).join('')}`;
+}
+function render(){
+  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===tab));
+  const m=document.getElementById('main');
+  m.innerHTML={prod:renderProd,subs:renderSubs,chat:renderChat,buy:renderBuy,decide:renderDecide,corr:renderCorr}[tab]();
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  if(q){m.querySelectorAll('[data-s]').forEach(el=>el.classList.toggle('hide',!el.dataset.s.includes(q)));
+    m.querySelectorAll('h2').forEach(h=>{const n=h.nextElementSibling;if(n&&!n.matches('[data-s]')){const any=[...n.querySelectorAll('[data-s]')].some(x=>!x.classList.contains('hide'));h.classList.toggle('hide',!any);n.classList.toggle('hide',!any);}});}
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "snapshot_date": "2026-11-26",
+  "version": "0.2.0",
+  "source_snapshot_msk": "2026-11-26T04:33:49.403067+03:00",
+  "programme": {
+    "product_cards": 56,
+    "stock_scenarios": 143,
+    "normalized_calculations": 177,
+    "programme_facts": 40,
+    "composition_facts": 21,
+    "corrected_faq": 60,
+    "reviewed_curator_replies": 454,
+    "curator_reply_review_by_flow": {
+      "TG2": 317,
+      "TG3": 137
+    },
+    "all_reviewed_replies_promoted_to_gold": false
+  },
+  "cohort3": {
+    "telegram_profiles": 96,
+    "questionnaires_read": 45,
+    "linked_questionnaires": 33,
+    "unmatched_questionnaires": 12,
+    "participant_evidence_clauses": 696,
+    "historical_reply_events_not_gold_examples": 356,
+    "uninterpreted_media_references": 227,
+    "phones_or_emails_intentionally_included": false,
+    "getcourse_commercial_status_included": false,
+    "getcourse_writes": 0,
+    "messages_sent": 0
+  },
+  "not_processed_as_current_verified_facts": [
+    "Новые сообщения и изменения анкет после дат снимка.",
+    "Содержимое 227 упомянутых в карточках медиавложений не интерпретировано заново как анализы, маркировка или назначение.",
+    "Отдельные аудиоразборы проекта не транскрибировались заново при этой сборке; это не база всех когда-либо произнесённых рекомендаций.",
+    "Для 12 анкет связь с текущим Telegram-аккаунтом не установлена; они не объединены по похожему имени.",
+    "Свежие цены и международная доступность требуют отдельной проверки.",
+    "Документальное медицинское одобрение всей программы не найдено."
+  ],
+  "account_actions": {
+    "getcourse_writes": 0,
+    "participant_messages_sent": 0,
+    "commercial_status_audited": false,
+    "telegram_message_read_markers_changed": false
+  },
+  "sync": "Dated private reference snapshot; no automatic Telegram/GetCourse connection or model-weight training."
+}

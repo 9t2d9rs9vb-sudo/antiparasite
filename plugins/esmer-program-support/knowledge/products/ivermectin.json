@@ -1,0 +1,42 @@
+{
+  "product_id": "ivermectin",
+  "name": "Ивермектин",
+  "strength_and_package_label": "Таблетки • пример фасовки: 12 мг, 10 таблеток",
+  "programme_portion": [
+    "Применение - по индивидуальному назначению врача.",
+    "Доза и число приёмов зависят от диагноза, массы тела и дозировки таблетки."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Individual medical decision and manufacturer instructions; catalogue arithmetic is not a universal programme prescription."
+  ],
+  "source_catalogue_pages": [
+    34
+  ],
+  "product_url": "https://medlineplus.gov/druginfo/meds/a607069.html",
+  "label_url": "https://medlineplus.gov/druginfo/meds/a607069.html",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.ivermectin.optional",
+  "use_status": "individual_prescription_only_not_universal_programme_dose",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.ivermectin",
+      "pages": [
+        34
+      ]
+    }
+  ],
+  "stock_scenario_ids": [],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

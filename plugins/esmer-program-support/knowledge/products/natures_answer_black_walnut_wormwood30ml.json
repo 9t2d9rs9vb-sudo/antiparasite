@@ -1,0 +1,98 @@
+{
+  "product_id": "natures_answer_black_walnut_wormwood30ml",
+  "name": "Nature's Answer Black Walnut & Wormwood alcohol-free liquid CB5",
+  "strength_and_package_label": "30 мл; 2000 мг общей смеси сухого эквивалента / 2 мл, не отдельной полыни",
+  "programme_portion": [
+    "Вне базового каталога: ранее индивидуально согласованный расход 3 мл/сутки; сохраняется только как исторический контекст, не текущая схема всем участницам."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Инструкция текущего жидкого CB5:1-2 мл трижды/сутки;2000 мг - общая смесь сухого эквивалента 4 трав на 2 мл.",
+    "Версия маркировки 2017 ограничивала приём 10 днями. Отсутствие срока на другой этикетке не разрешает 51 день автоматически.",
+    "Не путать с отдельным орехом, NOW Wormwood Complex и капсульными смесями. Отдельные доли трав не раскрыты; тройная комбинация с BIORAY и полынью не рассчитана и не одобрена."
+  ],
+  "source_catalogue_pages": [],
+  "product_url": "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+  "label_url": "https://naturesanswer.com/products/cb-black-walnut-wormwood-1oz",
+  "optional": null,
+  "optional_source": "Отсутствует в54 карточках каталога; флаг не назначается задним числом.",
+  "use_status": "historical_individual_replacement_not_baseline_or_current_combined_regimen",
+  "sources": [
+    {
+      "source_id": "product_check_20261121_and_25",
+      "location": "Историческое индивидуальное согласование2026-11-21; первичные этикетки и спецификации проверены2026-11-25"
+    }
+  ],
+  "stock_scenario_ids": [
+    "natures_answer_complex_30ml_3ml_51intake"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF03",
+    "CF07"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "natures_answer_complex_30ml_3ml_51intake",
+      "product_id": "natures_answer_black_walnut_wormwood30ml",
+      "dose_descriptor": "Labelled product/previous individual stock example; not baseline universal dosing.",
+      "unit": "ml",
+      "daily_quantity": "3",
+      "package_quantity": "30",
+      "intake_days": 51,
+      "count_source": {
+        "source_id": "product_check_20261121_and_25",
+        "location": "natures_answer_black_walnut_wormwood30ml"
+      },
+      "arithmetic_only": true,
+      "use_status": "historical_individual_replacement_not_baseline_or_current_combined_regimen",
+      "calculations": [
+        {
+          "role": "conditional_stock_not_course_approval",
+          "input": {
+            "id": "natures_answer_complex_30ml_3ml_51intake",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "3",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "natures_answer_complex_30ml_3ml_51intake",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "3",
+                "intake_days": 51,
+                "total_quantity": "153"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "153",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "153",
+            "packages_to_buy": 6,
+            "quantity_after_course": "27",
+            "warnings": [],
+            "full_intake_days_per_package": 10
+          }
+        }
+      ],
+      "expected_previous_packages": 6,
+      "previous_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Взаимоисключающие ветки не складываются. 51 приёмный день в расчёте запаса не подтверждает длительность производителя. Не строить тройную схему из неизвестных долей proprietary blends."
+}

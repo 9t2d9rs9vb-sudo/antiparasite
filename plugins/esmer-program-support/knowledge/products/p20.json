@@ -1,0 +1,108 @@
+{
+  "product_id": "p20",
+  "name": "NOW Green Black Walnut Wormwood Complex",
+  "strength_and_package_label": "Жидкий комплекс • 59 мл; 2 пипетки NOW = 1,6 мл",
+  "programme_portion": [
+    "Порция для расчёта - 2 пипетки NOW, 1,6 мл в сутки.",
+    "Запас на 51 день активной фазы."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Для календаря приёма учитывают ограничения и перерывы из инструкции NOW. Отдельную полынь, орех и гвоздику к комплексу не добавляют.",
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days."
+  ],
+  "source_catalogue_pages": [
+    23
+  ],
+  "product_url": "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid",
+  "label_url": "https://www.nowfoods.com/products/supplements/green-black-walnut-wormwood-complex-liquid",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p20.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p20",
+      "pages": [
+        23
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p20"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF05",
+    "CF07"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p20",
+      "product_id": "p20",
+      "dose_descriptor": "порция в мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "59",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[21]",
+        "scenario_key": "p20"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p20",
+            "unit": "ml",
+            "package_quantity": "59",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.6",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "p20",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1.6",
+                "intake_days": 51,
+                "total_quantity": "81.6"
+              }
+            ],
+            "package_quantity": "59",
+            "total_quantity": "81.6",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "81.6",
+            "packages_to_buy": 2,
+            "quantity_after_course": "36.4",
+            "warnings": [],
+            "full_intake_days_per_package": 36
+          }
+        }
+      ],
+      "daily_quantity": "1.6",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Взаимоисключающие ветки не складываются. 51 приёмный день в расчёте запаса не подтверждает длительность производителя. Не строить тройную схему из неизвестных долей proprietary blends."
+}

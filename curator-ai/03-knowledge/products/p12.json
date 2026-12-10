@@ -1,0 +1,642 @@
+{
+  "product_id": "p12",
+  "name": "Nutricost TUDCA",
+  "strength_and_package_label": "На фото: 500 мг TUDCA / капсула • 30 капсул",
+  "programme_portion": [
+    "Порция программы - 500 мг TUDCA в сутки: 1 капсула 500 мг или 2 капсулы 250 мг.",
+    "Подготовка и активный этап - 61 день; затем первые 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "У Nutricost есть варианты 250 и 500 мг именно в одной капсуле. При покупке сверяйте дозировку и число капсул. TUDCA и УДХК - разные вещества; их сочетание определяет назначение.",
+    "Base 10 preparation + 51 active days; conditional 91-day inventory is distinct from recovery leftover-only policy.",
+    "Таблицы на 91 день - условная полная закупка. На восстановлении v10 продолжение четырёх базовых групп из остатка не требует обязательной докупки."
+  ],
+  "source_catalogue_pages": [
+    14
+  ],
+  "product_url": "https://www.deliherb.ru/products/nutricost-tudca-500-mg-30-capsules",
+  "label_url": "https://nutricost.com/collections/sports-nutrition/products/nutricost-tudca-250mg-capsules",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p12.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p12",
+      "pages": [
+        14
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p12_500_30",
+    "p12_500_60",
+    "p12_250_30",
+    "p12_250_60"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p12_500_30",
+      "product_id": "p12",
+      "dose_descriptor": "500 мг TUDCA",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[13]",
+        "scenario_key": "p12_500_30"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p12_500_30:start",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.0",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p12_500_30:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 61,
+                "total_quantity": "61"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "61",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "61",
+            "packages_to_buy": 3,
+            "quantity_after_course": "29",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p12_500_30:full",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "1.0",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "1.0",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p12_500_30:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "1",
+                "intake_days": 61,
+                "total_quantity": "61"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "91",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "91",
+            "packages_to_buy": 4,
+            "quantity_after_course": "29",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p12_500_30:continuation",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "29",
+            "daily_quantity": "1.0",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p12_500_30:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "30",
+            "remaining_quantity": "29",
+            "quantity_to_buy": "1",
+            "packages_to_buy": 1,
+            "quantity_after_course": "29",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "1.0",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 3,
+        "total": 4,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p12_500_60",
+      "product_id": "p12",
+      "dose_descriptor": "500 мг TUDCA",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[14]",
+        "scenario_key": "p12_500_60"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p12_500_60:start",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.0",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p12_500_60:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 61,
+                "total_quantity": "61"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "61",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "61",
+            "packages_to_buy": 2,
+            "quantity_after_course": "59",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p12_500_60:full",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "1.0",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "1.0",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p12_500_60:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "1",
+                "intake_days": 61,
+                "total_quantity": "61"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "91",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "91",
+            "packages_to_buy": 2,
+            "quantity_after_course": "29",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p12_500_60:continuation",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "59",
+            "daily_quantity": "1.0",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p12_500_60:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "30",
+            "remaining_quantity": "59",
+            "quantity_to_buy": "0",
+            "packages_to_buy": 0,
+            "quantity_after_course": "29",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "1.0",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 2,
+        "total": 2,
+        "additional": 0
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p12_250_30",
+      "product_id": "p12",
+      "dose_descriptor": "250 мг TUDCA",
+      "strength_amount_per_stock_unit_as_source": 250,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[15]",
+        "scenario_key": "p12_250_30"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p12_250_30:start",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2.0",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p12_250_30:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 5,
+            "quantity_after_course": "28",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p12_250_30:full",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "2.0",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "2.0",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p12_250_30:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 7,
+            "quantity_after_course": "28",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p12_250_30:continuation",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "28",
+            "daily_quantity": "2.0",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p12_250_30:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "60",
+            "remaining_quantity": "28",
+            "quantity_to_buy": "32",
+            "packages_to_buy": 2,
+            "quantity_after_course": "28",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2.0",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 5,
+        "total": 7,
+        "additional": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p12_250_60",
+      "product_id": "p12",
+      "dose_descriptor": "250 мг TUDCA",
+      "strength_amount_per_stock_unit_as_source": 250,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[16]",
+        "scenario_key": "p12_250_60"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "p12_250_60:start",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2.0",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "p12_250_60:start",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "122",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "122",
+            "packages_to_buy": 3,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "p12_250_60:full",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "2.0",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "2.0",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "p12_250_60:full",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "2",
+                "intake_days": 61,
+                "total_quantity": "122"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "182",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "182",
+            "packages_to_buy": 4,
+            "quantity_after_course": "58",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "p12_250_60:continuation",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "58",
+            "daily_quantity": "2.0",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "p12_250_60:continuation",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 30,
+                "total_quantity": "60"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "60",
+            "remaining_quantity": "58",
+            "quantity_to_buy": "2",
+            "packages_to_buy": 1,
+            "quantity_after_course": "58",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "2.0",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 3,
+        "total": 4,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

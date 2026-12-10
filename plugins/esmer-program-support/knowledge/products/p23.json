@@ -1,0 +1,471 @@
+{
+  "product_id": "p23",
+  "name": "Enzymedica Immune Defense Extra Strength",
+  "strength_and_package_label": "90 капсул • ферментный комплекс с Mucolase",
+  "programme_portion": [
+    "По 1 капсуле вечером натощак - всего 1 капсула в сутки.",
+    "Через 3-4 часа после последней еды; запить водой.",
+    "Активный этап и восстановление до конца выбранного грибного курса."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "110 дней - активный этап + грибной курс 45 дней с дня 15 восстановления; 155 - вариант грибов 90 дней. Для AHCC и других фасовок смотрите отдельные таблицы. Срок без грибного блока определяют отдельно. Версии с другой активностью ферментов требуют своего расчёта.",
+    "One capsule of this exact formula daily during active phase and selected recovery/fungal horizon; 81 days covers only first 30 recovery days.",
+    "1 капсула в сутки - порция программы, не приписывать её автоматически инструкции производителя. Фасовки сравниваются только при той же активности на капсулу."
+  ],
+  "source_catalogue_pages": [
+    25
+  ],
+  "product_url": "https://deliherb.ru/products/enzymedica-extra-strength-enzyme-defense-90-capsules",
+  "label_url": "https://enzymedica.com/products/enzyme-defense-extra-strength",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p23.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p23",
+      "pages": [
+        25
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p23",
+    "p23_90_51",
+    "p23_90_81",
+    "p23_90_110",
+    "p23_90_121",
+    "p23_90_149",
+    "p23_90_155"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF11",
+    "CF12",
+    "CF14"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p23",
+      "product_id": "p23",
+      "dose_descriptor": "активность выбранного комплекса на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[74]",
+        "scenario_key": "p23"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 110
+          },
+          "result": {
+            "id": "p23",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 110,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 110,
+                "total_quantity": "110"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "110",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "110",
+            "packages_to_buy": 2,
+            "quantity_after_course": "70",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 110,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_51",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[75]",
+        "scenario_key": "p23_90_51"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_51",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "p23_90_51",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 51,
+                "total_quantity": "51"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "51",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "51",
+            "packages_to_buy": 1,
+            "quantity_after_course": "39",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 51,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_81",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[76]",
+        "scenario_key": "p23_90_81"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_81",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 81
+          },
+          "result": {
+            "id": "p23_90_81",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 81,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 81,
+                "total_quantity": "81"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "81",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "81",
+            "packages_to_buy": 1,
+            "quantity_after_course": "9",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 81,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_110",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[77]",
+        "scenario_key": "p23_90_110"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_110",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 110
+          },
+          "result": {
+            "id": "p23_90_110",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 110,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 110,
+                "total_quantity": "110"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "110",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "110",
+            "packages_to_buy": 2,
+            "quantity_after_course": "70",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 110,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_121",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[78]",
+        "scenario_key": "p23_90_121"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_121",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 121
+          },
+          "result": {
+            "id": "p23_90_121",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 121,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 121,
+                "total_quantity": "121"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "121",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "121",
+            "packages_to_buy": 2,
+            "quantity_after_course": "59",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 121,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_149",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[79]",
+        "scenario_key": "p23_90_149"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_149",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 149
+          },
+          "result": {
+            "id": "p23_90_149",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 149,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 149,
+                "total_quantity": "149"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "149",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "149",
+            "packages_to_buy": 2,
+            "quantity_after_course": "31",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 149,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p23_90_155",
+      "product_id": "p23",
+      "dose_descriptor": "та же версия и активность на капсулу",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "90",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[80]",
+        "scenario_key": "p23_90_155"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p23_90_155",
+            "unit": "capsule",
+            "package_quantity": "90",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 155
+          },
+          "result": {
+            "id": "p23_90_155",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 155,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 155,
+                "total_quantity": "155"
+              }
+            ],
+            "package_quantity": "90",
+            "total_quantity": "155",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "155",
+            "packages_to_buy": 2,
+            "quantity_after_course": "25",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 155,
+      "horizon_note": "51+selected recovery/fungal horizon;81 covers only first30 recovery days. Pauses/additional prescribed stages require separate actual intake days.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

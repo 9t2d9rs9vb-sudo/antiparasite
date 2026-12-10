@@ -1,0 +1,162 @@
+{
+  "product_id": "p32",
+  "name": "DHC Collagen",
+  "strength_and_package_label": "540 таблеток • в 6 таблетках 2 050 мг коллагена",
+  "programme_portion": [
+    "6 таблеток в день.",
+    "С 15-го дня восстановления, в течение 90 дней."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    45
+  ],
+  "product_url": "https://japtop.ru/products/kollagen-kurs-na-20-dney-120-kapsul-na-20-dney-DHC--JAP0000015296",
+  "label_url": "https://www.dhc.co.jp/goods/32168.html",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p32.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p32",
+      "pages": [
+        45
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p32",
+    "dhc120"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p32",
+      "product_id": "p32",
+      "dose_descriptor": "доза коллагена из карточки",
+      "strength_amount_per_stock_unit_as_source": null,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "540",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[45]",
+        "scenario_key": "p32"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p32",
+            "unit": "tablet",
+            "package_quantity": "540",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "6",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "p32",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "6",
+                "intake_days": 90,
+                "total_quantity": "540"
+              }
+            ],
+            "package_quantity": "540",
+            "total_quantity": "540",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "540",
+            "packages_to_buy": 1,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 90
+          }
+        }
+      ],
+      "daily_quantity": "6",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "dhc120",
+      "product_id": "p32",
+      "dose_descriptor": "2050 мг коллагена в 6 таблетках",
+      "strength_amount_per_stock_unit_as_source": 341.6666666666667,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "120",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[46]",
+        "scenario_key": "dhc120"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "dhc120",
+            "unit": "tablet",
+            "package_quantity": "120",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "6",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "dhc120",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "6",
+                "intake_days": 90,
+                "total_quantity": "540"
+              }
+            ],
+            "package_quantity": "120",
+            "total_quantity": "540",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "540",
+            "packages_to_buy": 5,
+            "quantity_after_course": "60",
+            "warnings": [],
+            "full_intake_days_per_package": 20
+          }
+        }
+      ],
+      "daily_quantity": "6",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 5
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

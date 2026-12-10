@@ -1,0 +1,44 @@
+{
+  "product_id": "p14",
+  "name": "Сбор №68-а «Травы Кавказа»",
+  "strength_and_package_label": "Многокомпонентный травяной сбор • 200 г",
+  "programme_portion": [
+    "1 чайная ложка измельчённого сбора утром натощак.",
+    "1 чайная ложка вечером, через 2 часа после ужина.",
+    "Запить тёплой водой. Активный этап."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days.",
+    "200 g one-pack decision preserved, but daily spoon mass is unknown."
+  ],
+  "source_catalogue_pages": [
+    17
+  ],
+  "product_url": "https://travy-kavkaza.ru/catalog/product/sbor-68-a-glistogonnyy-200-gr/",
+  "label_url": "https://travy-kavkaza.ru/catalog/product/sbor-68-a-glistogonnyy-200-gr/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p14.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p14",
+      "pages": [
+        17
+      ]
+    }
+  ],
+  "stock_scenario_ids": [],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

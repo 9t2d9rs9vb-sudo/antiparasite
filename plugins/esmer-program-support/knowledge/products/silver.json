@@ -1,0 +1,111 @@
+{
+  "product_id": "silver",
+  "name": "Sovereign Silver Fine Mist Spray",
+  "strength_and_package_label": "10 ppm • мелкодисперсный спрей • 59 мл",
+  "programme_portion": [
+    "Не включено в ежедневный приём внутрь протокола 20.11. Историческая арифметика объёма не является дозой или рекомендацией пить серебро."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Приём коллоидного серебра внутрь не рекомендован; польза не доказана, известны риски накопления и взаимодействий.",
+    "Для приёма внутрь коллоидное серебро не рекомендуется: польза не доказана, возможны необратимое окрашивание кожи и взаимодействия с лекарствами. NIH.",
+    "Historical volume arithmetic only; do not generate oral-silver regimens."
+  ],
+  "source_catalogue_pages": [
+    16
+  ],
+  "product_url": "https://deliherb.ru/products/sovereign-silver-bio-active-silver-hydrosol-fine-mist-spray-10-ppm-2-fl-oz-59-ml",
+  "label_url": "https://sovereignsilver.com/products/immune-support-fine-mist-spray",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.silver.optional",
+  "use_status": "excluded_from_daily_oral_protocol20.11",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.silver",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "source_id": "protocol_20261120",
+      "location": "Стр.11,19,22; исключение из ежедневного приёма внутрь и восстановления"
+    }
+  ],
+  "stock_scenario_ids": [
+    "silver"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF21"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "silver",
+      "product_id": "silver",
+      "dose_descriptor": "10 ppm, Fine Mist",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "59",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[23]",
+        "scenario_key": "silver"
+      },
+      "arithmetic_only": true,
+      "use_status": "excluded_from_daily_oral_protocol20.11",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "silver",
+            "unit": "ml",
+            "package_quantity": "59",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "0.3333333333333333",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "silver",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "0.3333333333333333",
+                "intake_days": 61,
+                "total_quantity": "20.3333333333333313"
+              }
+            ],
+            "package_quantity": "59",
+            "total_quantity": "20.3333333333333313",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "20.3333333333333313",
+            "packages_to_buy": 1,
+            "quantity_after_course": "38.6666666666666687",
+            "warnings": [],
+            "full_intake_days_per_package": 177
+          }
+        }
+      ],
+      "daily_quantity": "0.3333333333333333",
+      "intake_days": 61,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Историческая карточка и условная закупочная арифметика. В протоколе 20.11 ежедневной схемы приёма серебра внутрь нет; эти числа не являются рекомендацией приёма."
+}

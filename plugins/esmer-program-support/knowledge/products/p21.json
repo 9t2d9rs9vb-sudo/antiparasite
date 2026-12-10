@@ -1,0 +1,106 @@
+{
+  "product_id": "p21",
+  "name": "BIORAY Artemisia & Clove",
+  "strength_and_package_label": "Жидкий комплекс • 59 мл; 26 капель = 1 мл",
+  "programme_portion": [
+    "Порция для расчёта - 13 капель трижды в день, 1,5 мл в сутки.",
+    "Запас на 51 день активной фазы."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "BIORAY задаёт собственный режим по массе тела и чередует приём с перерывом. Указанное количество флаконов - запас; непрерывный приём на весь активный этап не установлен.",
+    "Current official BIORAY: weight-based twice daily, 2 weeks on, 1 week off, 2 further weeks; protocol 13 drops three times is a different programme portion, not current manufacturer dosing.",
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days."
+  ],
+  "source_catalogue_pages": [],
+  "product_url": "https://eco-herb.ru/katalog/bioray-inc-artemisia-clove-2-fl-oz-59-ml/",
+  "label_url": "https://www.bioray.com/products/artemisia-clove-organic",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p21.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p21",
+      "pages": []
+    }
+  ],
+  "stock_scenario_ids": [
+    "p21"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF01",
+    "CF02",
+    "CF07"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p21",
+      "product_id": "p21",
+      "dose_descriptor": "порция в мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "59",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[22]",
+        "scenario_key": "p21"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p21",
+            "unit": "ml",
+            "package_quantity": "59",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.5",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "p21",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1.5",
+                "intake_days": 51,
+                "total_quantity": "76.5"
+              }
+            ],
+            "package_quantity": "59",
+            "total_quantity": "76.5",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "76.5",
+            "packages_to_buy": 2,
+            "quantity_after_course": "41.5",
+            "warnings": [],
+            "full_intake_days_per_package": 39
+          }
+        }
+      ],
+      "daily_quantity": "1.5",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Взаимоисключающие ветки не складываются. 51 приёмный день в расчёте запаса не подтверждает длительность производителя. Не строить тройную схему из неизвестных долей proprietary blends."
+}

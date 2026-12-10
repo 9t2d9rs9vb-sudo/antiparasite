@@ -1,0 +1,105 @@
+{
+  "product_id": "p27",
+  "name": "DAIGO • 10 мл",
+  "strength_and_package_label": "30 саше по 10 мл",
+  "programme_portion": [
+    "1 саше 10 мл в день, развести в воде.",
+    "Расчёт закупки на 3 месяца - 90 дней."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    35
+  ],
+  "product_url": "https://daigo.ru/catalog/metabiotik-daigo-10ml/",
+  "label_url": "https://daigo.ru/catalog/metabiotik-daigo-10ml/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p27.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p27",
+      "pages": [
+        35
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p27"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF18"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p27",
+      "product_id": "p27",
+      "dose_descriptor": "10 мл DAIGO",
+      "strength_amount_per_stock_unit_as_source": 10,
+      "source_unit_label": "саше",
+      "unit": "sachet",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[31]",
+        "scenario_key": "p27"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p27",
+            "unit": "sachet",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "p27",
+            "unit": "sachet",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 90,
+                "total_quantity": "90"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "90",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "90",
+            "packages_to_buy": 3,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 3
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

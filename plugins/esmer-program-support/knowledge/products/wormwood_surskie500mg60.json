@@ -1,0 +1,149 @@
+{
+  "product_id": "wormwood_surskie500mg60",
+  "name": "Сурские БАДы - Полынь",
+  "strength_and_package_label": "500 мг / капсула, 60 капсул",
+  "programme_portion": [],
+  "manufacturer_distinction_or_limits": [
+    "Отдельный продукт 500 мг/60 капсул; не подтверждён как иная фасовка «Отварчик пей»200 мг/90.",
+    "На проверенной маркировке 1-2 капсулы в сутки; длительность курса не установлена.",
+    "Одна капсула 500 мг не равна программе 400 мг порошка/сутки. Нельзя автоматически назначить 0,8 капсулы или считать 1 капсулу точным эквивалентом."
+  ],
+  "source_catalogue_pages": [],
+  "product_url": "https://www.wildberries.ru/catalog/343444377/detail.aspx",
+  "label_url": "https://www.wildberries.ru/catalog/343444377/detail.aspx",
+  "optional": null,
+  "optional_source": "Отсутствует в54 карточках каталога; флаг не назначается задним числом.",
+  "use_status": "separate_labelled_product_not_automatic_200mg_programme_substitute",
+  "sources": [
+    {
+      "source_id": "product_check_20261121_and_25",
+      "location": "Проверка точной маркировки500мг/60 капсул; условная закупка, не назначение"
+    }
+  ],
+  "stock_scenario_ids": [
+    "surskie500mg60_label_1caps_51intake",
+    "surskie500mg60_label_2caps_51intake"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF07"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "surskie500mg60_label_1caps_51intake",
+      "product_id": "wormwood_surskie500mg60",
+      "dose_descriptor": "Labelled product/previous individual stock example; not baseline universal dosing.",
+      "unit": "capsule",
+      "daily_quantity": "1",
+      "package_quantity": "60",
+      "intake_days": 51,
+      "count_source": {
+        "source_id": "product_check_20261121_and_25",
+        "location": "wormwood_surskie500mg60"
+      },
+      "arithmetic_only": true,
+      "use_status": "separate_labelled_product_not_automatic_200mg_programme_substitute",
+      "calculations": [
+        {
+          "role": "conditional_stock_not_course_approval",
+          "input": {
+            "id": "surskie500mg60_label_1caps_51intake",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "surskie500mg60_label_1caps_51intake",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 51,
+                "total_quantity": "51"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "51",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "51",
+            "packages_to_buy": 1,
+            "quantity_after_course": "9",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "expected_previous_packages": 1,
+      "previous_package_count_matches": true
+    },
+    {
+      "scenario_id": "surskie500mg60_label_2caps_51intake",
+      "product_id": "wormwood_surskie500mg60",
+      "dose_descriptor": "Labelled product/previous individual stock example; not baseline universal dosing.",
+      "unit": "capsule",
+      "daily_quantity": "2",
+      "package_quantity": "60",
+      "intake_days": 51,
+      "count_source": {
+        "source_id": "product_check_20261121_and_25",
+        "location": "wormwood_surskie500mg60"
+      },
+      "arithmetic_only": true,
+      "use_status": "separate_labelled_product_not_automatic_200mg_programme_substitute",
+      "calculations": [
+        {
+          "role": "conditional_stock_not_course_approval",
+          "input": {
+            "id": "surskie500mg60_label_2caps_51intake",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "surskie500mg60_label_2caps_51intake",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 51,
+                "total_quantity": "102"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "102",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "102",
+            "packages_to_buy": 2,
+            "quantity_after_course": "18",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "expected_previous_packages": 2,
+      "previous_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Взаимоисключающие ветки не складываются. 51 приёмный день в расчёте запаса не подтверждает длительность производителя. Не строить тройную схему из неизвестных долей proprietary blends."
+}

@@ -1,0 +1,1909 @@
+{
+  "source_version": "2026-11-19",
+  "source_date": "2026-11-19",
+  "use": "Dated purchasing data, not a current price list or course approval.",
+  "stock_arithmetic": [
+    {
+      "key": "p6",
+      "dose": "300 мг экстракта артишока",
+      "amount_per_unit": 300,
+      "unit": "капсула",
+      "daily_units": 3,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 4,
+      "total_packs": 5,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p7",
+      "dose": "300 мг артишока",
+      "amount_per_unit": 300,
+      "unit": "капсула",
+      "daily_units": 3,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 4,
+      "total_packs": 5,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p8",
+      "dose": "450 мг экстракта ашваганды",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 90,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 2,
+      "total_packs": 3,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p9",
+      "dose": "125 мг экстракта Sensoril",
+      "amount_per_unit": 125,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 3,
+      "total_packs": 4,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p10",
+      "dose": "450 мг корня ашваганды",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 2,
+      "total_packs": 2,
+      "recovery_packs": 0
+    },
+    {
+      "key": "chl500",
+      "dose": "500 мг хлореллы",
+      "amount_per_unit": 500,
+      "unit": "таблетка",
+      "daily_units": 6,
+      "pack_units": 200,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 2,
+      "total_packs": 3,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p4",
+      "dose": "1000 мг хлореллы",
+      "amount_per_unit": 1000,
+      "unit": "таблетка",
+      "daily_units": 3,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 4,
+      "total_packs": 5,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p5",
+      "dose": "500 мг хлореллы",
+      "amount_per_unit": 500,
+      "unit": "таблетка",
+      "daily_units": 6,
+      "pack_units": 600,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 1,
+      "total_packs": 1,
+      "recovery_packs": 0
+    },
+    {
+      "key": "sun200",
+      "dose": "200 мг хлореллы",
+      "amount_per_unit": 200,
+      "unit": "таблетка",
+      "daily_units": 15,
+      "pack_units": 300,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 4,
+      "total_packs": 5,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p3",
+      "dose": "1200 мг лецитина",
+      "amount_per_unit": 1200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 2,
+      "total_packs": 2,
+      "recovery_packs": 0
+    },
+    {
+      "key": "p11",
+      "dose": "250 мг TUDCA",
+      "amount_per_unit": 250,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 3,
+      "total_packs": 4,
+      "recovery_packs": 1
+    },
+    {
+      "key": "lecithin_powder_4",
+      "dose": "расчётный вес, не измеренная ложка",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 4,
+      "pack_units": 454,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 1,
+      "total_packs": 1,
+      "recovery_packs": 0
+    },
+    {
+      "key": "lecithin_powder_5",
+      "dose": "расчётный вес, не измеренная ложка",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 5,
+      "pack_units": 454,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 1,
+      "total_packs": 2,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p12_500_30",
+      "dose": "500 мг TUDCA",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 1.0,
+      "pack_units": 30,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 3,
+      "total_packs": 4,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p12_500_60",
+      "dose": "500 мг TUDCA",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 1.0,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 2,
+      "total_packs": 2,
+      "recovery_packs": 0
+    },
+    {
+      "key": "p12_250_30",
+      "dose": "250 мг TUDCA",
+      "amount_per_unit": 250,
+      "unit": "капсула",
+      "daily_units": 2.0,
+      "pack_units": 30,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 5,
+      "total_packs": 7,
+      "recovery_packs": 2
+    },
+    {
+      "key": "p12_250_60",
+      "dose": "250 мг TUDCA",
+      "amount_per_unit": 250,
+      "unit": "капсула",
+      "daily_units": 2.0,
+      "pack_units": 60,
+      "start_days": 61,
+      "total_days": 91,
+      "start_packs": 3,
+      "total_packs": 4,
+      "recovery_packs": 1
+    },
+    {
+      "key": "p15",
+      "dose": "концентрат осины",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 5,
+      "pack_units": 200,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p16",
+      "dose": "500 мг масла",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 60,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "walnut_caps",
+      "dose": "500 мг кожуры ореха",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "walnut_na",
+      "dose": "порция в мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 51,
+      "packs": 4
+    },
+    {
+      "key": "p20",
+      "dose": "порция в мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 1.6,
+      "pack_units": 59,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p21",
+      "dose": "порция в мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 1.5,
+      "pack_units": 59,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "silver",
+      "dose": "10 ppm, Fine Mist",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 0.3333333333333333,
+      "pack_units": 59,
+      "days": 61,
+      "packs": 1
+    },
+    {
+      "key": "melatonin_61",
+      "dose": "1 мг в 0,5 мл",
+      "amount_per_unit": 2,
+      "unit": "мл",
+      "daily_units": 0.5,
+      "pack_units": 30,
+      "days": 61,
+      "packs": 2
+    },
+    {
+      "key": "melatonin_56",
+      "dose": "1 мг в 0,5 мл",
+      "amount_per_unit": 2,
+      "unit": "мл",
+      "daily_units": 0.5,
+      "pack_units": 30,
+      "days": 56,
+      "packs": 1
+    },
+    {
+      "key": "urso250",
+      "dose": "250 мг УДХК",
+      "amount_per_unit": 250,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 50,
+      "days": 51,
+      "packs": 3
+    },
+    {
+      "key": "urso500",
+      "dose": "500 мг УДХК",
+      "amount_per_unit": 500,
+      "unit": "таблетка",
+      "daily_units": 1,
+      "pack_units": 50,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "urso250_100",
+      "dose": "250 мг УДХК",
+      "amount_per_unit": 250,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "enterosgel",
+      "dose": "суточная масса из закупочного примера",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 7.5,
+      "pack_units": 225,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "polisorb",
+      "dose": "суточная масса из закупочного примера",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 1.5,
+      "pack_units": 50,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p27",
+      "dose": "10 мл DAIGO",
+      "amount_per_unit": 10,
+      "unit": "саше",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 90,
+      "packs": 3
+    },
+    {
+      "key": "p28",
+      "dose": "5 мл DAIGO",
+      "amount_per_unit": 5,
+      "unit": "саше",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 90,
+      "packs": 6
+    },
+    {
+      "key": "p29_10",
+      "dose": "10 млрд КОЕ",
+      "amount_per_unit": 10,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 10,
+      "days": 30,
+      "packs": 3
+    },
+    {
+      "key": "p29_20",
+      "dose": "10 млрд КОЕ",
+      "amount_per_unit": 10,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 20,
+      "days": 30,
+      "packs": 2
+    },
+    {
+      "key": "probielle_alt",
+      "dose": "20 млрд КОЕ",
+      "amount_per_unit": 20,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "actoflor_30",
+      "dose": "2 мл",
+      "amount_per_unit": 2,
+      "unit": "тюбик",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 30,
+      "packs": 2
+    },
+    {
+      "key": "actoflor_90",
+      "dose": "2 мл",
+      "amount_per_unit": 2,
+      "unit": "тюбик",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 90,
+      "packs": 6
+    },
+    {
+      "key": "hylak_6_30",
+      "dose": "флакон 100 мл, капля 0,05 мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 6,
+      "pack_units": 100,
+      "days": 30,
+      "packs": 2
+    },
+    {
+      "key": "hylak_6_90",
+      "dose": "флакон 100 мл, капля 0,05 мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 6,
+      "pack_units": 100,
+      "days": 90,
+      "packs": 6
+    },
+    {
+      "key": "hylak_9_30",
+      "dose": "флакон 100 мл, капля 0,05 мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 9,
+      "pack_units": 100,
+      "days": 30,
+      "packs": 3
+    },
+    {
+      "key": "hylak_9_90",
+      "dose": "флакон 100 мл, капля 0,05 мл",
+      "amount_per_unit": 1,
+      "unit": "мл",
+      "daily_units": 9,
+      "pack_units": 100,
+      "days": 90,
+      "packs": 9
+    },
+    {
+      "key": "maxilac",
+      "dose": "4,5 млрд КОЕ",
+      "amount_per_unit": 4.5,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 10,
+      "days": 30,
+      "packs": 3
+    },
+    {
+      "key": "p30",
+      "dose": "доза коллагена из карточки",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 7,
+      "pack_units": 196,
+      "days": 90,
+      "packs": 4
+    },
+    {
+      "key": "p31",
+      "dose": "доза коллагена из карточки",
+      "amount_per_unit": 1,
+      "unit": "г",
+      "daily_units": 6,
+      "pack_units": 126,
+      "days": 90,
+      "packs": 5
+    },
+    {
+      "key": "p32",
+      "dose": "доза коллагена из карточки",
+      "amount_per_unit": null,
+      "unit": "таблетка",
+      "daily_units": 6,
+      "pack_units": 540,
+      "days": 90,
+      "packs": 1
+    },
+    {
+      "key": "dhc120",
+      "dose": "2050 мг коллагена в 6 таблетках",
+      "amount_per_unit": 341.6666666666667,
+      "unit": "таблетка",
+      "daily_units": 6,
+      "pack_units": 120,
+      "days": 90,
+      "packs": 5
+    },
+    {
+      "key": "p35",
+      "dose": "20 мг элементарного железа / капсула • 30 капсул",
+      "amount_per_unit": 20,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "reishi",
+      "dose": "Экстракт рейши без спирта • 1 000 мг в 1 мл • 30 мл",
+      "amount_per_unit": 1000,
+      "unit": "мл",
+      "daily_units": 3,
+      "pack_units": 30,
+      "days": 45,
+      "packs": 5
+    },
+    {
+      "key": "magnesium_2",
+      "dose": "100 мг элементарного магния",
+      "amount_per_unit": 100,
+      "unit": "таблетка",
+      "daily_units": 2,
+      "pack_units": 180,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "magnesium_4",
+      "dose": "100 мг элементарного магния",
+      "amount_per_unit": 100,
+      "unit": "таблетка",
+      "daily_units": 4,
+      "pack_units": 180,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "potassium_1",
+      "dose": "99 мг элементарного калия",
+      "amount_per_unit": 99,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 180,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "potassium_5",
+      "dose": "99 мг элементарного калия",
+      "amount_per_unit": 99,
+      "unit": "капсула",
+      "daily_units": 5,
+      "pack_units": 180,
+      "days": 30,
+      "packs": 1
+    },
+    {
+      "key": "reamberin_10",
+      "dose": "Меглюмина натрия сукцинат • 1,5% • 500 мл × 5 контейнеров",
+      "unit": "контейнер 500 мл",
+      "units_required": 5,
+      "pack_units": 5,
+      "packs": 1,
+      "visits": 10
+    },
+    {
+      "key": "reamberin_20",
+      "dose": "Меглюмина натрия сукцинат • 1,5% • 500 мл × 5 контейнеров",
+      "unit": "контейнер 500 мл",
+      "units_required": 10,
+      "pack_units": 5,
+      "packs": 2,
+      "visits": 20
+    },
+    {
+      "key": "heptral_10",
+      "dose": "Адеметионин • 400 мг × 5 флаконов с растворителем",
+      "unit": "флакон 400 мг",
+      "units_required": 5,
+      "pack_units": 5,
+      "packs": 1,
+      "visits": 10
+    },
+    {
+      "key": "heptral_20",
+      "dose": "Адеметионин • 400 мг × 5 флаконов с растворителем",
+      "unit": "флакон 400 мг",
+      "units_required": 10,
+      "pack_units": 5,
+      "packs": 2,
+      "visits": 20
+    },
+    {
+      "key": "glation_10",
+      "dose": "Глутатион • 600 мг × 5 флаконов",
+      "unit": "флакон 600 мг",
+      "units_required": 5,
+      "pack_units": 5,
+      "packs": 1,
+      "visits": 10
+    },
+    {
+      "key": "glation_20",
+      "dose": "Глутатион • 600 мг × 5 флаконов",
+      "unit": "флакон 600 мг",
+      "units_required": 10,
+      "pack_units": 5,
+      "packs": 2,
+      "visits": 20
+    },
+    {
+      "key": "laennec_10",
+      "dose": "Гидролизат плаценты человека • 112 мг / 2 мл • 10 ампул",
+      "unit": "ампула 2 мл",
+      "units_required": 15,
+      "pack_units": 10,
+      "packs": 2,
+      "visits": 10
+    },
+    {
+      "key": "laennec_20",
+      "dose": "Гидролизат плаценты человека • 112 мг / 2 мл • 10 ампул",
+      "unit": "ампула 2 мл",
+      "units_required": 30,
+      "pack_units": 10,
+      "packs": 3,
+      "visits": 20
+    },
+    {
+      "key": "wormwood",
+      "dose": "200 мг порошка полыни",
+      "amount_per_unit": 200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 90,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p3_pack100_61",
+      "dose": "",
+      "amount_per_unit": 1200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "days": 61,
+      "packs": 2
+    },
+    {
+      "key": "p3_pack100_91",
+      "dose": "",
+      "amount_per_unit": 1200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 100,
+      "days": 91,
+      "packs": 2
+    },
+    {
+      "key": "p3_pack200_61",
+      "dose": "",
+      "amount_per_unit": 1200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 200,
+      "days": 61,
+      "packs": 1
+    },
+    {
+      "key": "p3_pack200_91",
+      "dose": "",
+      "amount_per_unit": 1200,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 200,
+      "days": 91,
+      "packs": 1
+    },
+    {
+      "key": "p8_pack30_61",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 61,
+      "packs": 5
+    },
+    {
+      "key": "p8_pack30_91",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 30,
+      "days": 91,
+      "packs": 7
+    },
+    {
+      "key": "p8_pack90_61",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 90,
+      "days": 61,
+      "packs": 2
+    },
+    {
+      "key": "p8_pack90_91",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 90,
+      "days": 91,
+      "packs": 3
+    },
+    {
+      "key": "p8_pack120_61",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 61,
+      "packs": 2
+    },
+    {
+      "key": "p8_pack120_91",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 91,
+      "packs": 2
+    },
+    {
+      "key": "p8_pack180_61",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 180,
+      "days": 61,
+      "packs": 1
+    },
+    {
+      "key": "p8_pack180_91",
+      "dose": "",
+      "amount_per_unit": 450,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 180,
+      "days": 91,
+      "packs": 2
+    },
+    {
+      "key": "p23",
+      "dose": "активность выбранного комплекса на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "p23_90_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "p23_90_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 81,
+      "packs": 1
+    },
+    {
+      "key": "p23_90_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "p23_90_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 121,
+      "packs": 2
+    },
+    {
+      "key": "p23_90_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 149,
+      "packs": 2
+    },
+    {
+      "key": "p23_90_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 90,
+      "days": 155,
+      "packs": 2
+    },
+    {
+      "key": "p24",
+      "dose": "активность выбранного комплекса на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 110,
+      "packs": 3
+    },
+    {
+      "key": "p24_42_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p24_42_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 81,
+      "packs": 2
+    },
+    {
+      "key": "p24_42_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 110,
+      "packs": 3
+    },
+    {
+      "key": "p24_42_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 121,
+      "packs": 3
+    },
+    {
+      "key": "p24_42_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 149,
+      "packs": 4
+    },
+    {
+      "key": "p24_42_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 42,
+      "days": 155,
+      "packs": 4
+    },
+    {
+      "key": "p24_84_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "p24_84_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 81,
+      "packs": 1
+    },
+    {
+      "key": "p24_84_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "p24_84_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 121,
+      "packs": 2
+    },
+    {
+      "key": "p24_84_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 149,
+      "packs": 2
+    },
+    {
+      "key": "p24_84_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 84,
+      "days": 155,
+      "packs": 2
+    },
+    {
+      "key": "p24_120_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "p24_120_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 81,
+      "packs": 1
+    },
+    {
+      "key": "p24_120_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 110,
+      "packs": 1
+    },
+    {
+      "key": "p24_120_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 121,
+      "packs": 2
+    },
+    {
+      "key": "p24_120_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 149,
+      "packs": 2
+    },
+    {
+      "key": "p24_120_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 155,
+      "packs": 2
+    },
+    {
+      "key": "p25",
+      "dose": "активность выбранного комплекса на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 110,
+      "packs": 1
+    },
+    {
+      "key": "p25_30_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "p25_30_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 81,
+      "packs": 3
+    },
+    {
+      "key": "p25_30_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 110,
+      "packs": 4
+    },
+    {
+      "key": "p25_30_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 121,
+      "packs": 5
+    },
+    {
+      "key": "p25_30_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 149,
+      "packs": 5
+    },
+    {
+      "key": "p25_30_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 30,
+      "days": 155,
+      "packs": 6
+    },
+    {
+      "key": "p25_60_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "p25_60_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 81,
+      "packs": 2
+    },
+    {
+      "key": "p25_60_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "p25_60_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 121,
+      "packs": 3
+    },
+    {
+      "key": "p25_60_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 149,
+      "packs": 3
+    },
+    {
+      "key": "p25_60_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 60,
+      "days": 155,
+      "packs": 3
+    },
+    {
+      "key": "p25_120_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "p25_120_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 81,
+      "packs": 1
+    },
+    {
+      "key": "p25_120_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 110,
+      "packs": 1
+    },
+    {
+      "key": "p25_120_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 121,
+      "packs": 2
+    },
+    {
+      "key": "p25_120_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 149,
+      "packs": 2
+    },
+    {
+      "key": "p25_120_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 120,
+      "days": 155,
+      "packs": 2
+    },
+    {
+      "key": "mucostop",
+      "dose": "активность выбранного комплекса на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_96_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 51,
+      "packs": 1
+    },
+    {
+      "key": "mucostop_96_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 81,
+      "packs": 1
+    },
+    {
+      "key": "mucostop_96_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 110,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_96_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 121,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_96_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 149,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_96_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 96,
+      "days": 155,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_48_51",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 51,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_48_81",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 81,
+      "packs": 2
+    },
+    {
+      "key": "mucostop_48_110",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 110,
+      "packs": 3
+    },
+    {
+      "key": "mucostop_48_121",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 121,
+      "packs": 3
+    },
+    {
+      "key": "mucostop_48_149",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 149,
+      "packs": 4
+    },
+    {
+      "key": "mucostop_48_155",
+      "dose": "та же версия и активность на капсулу",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 155,
+      "packs": 4
+    },
+    {
+      "key": "mucostop_48",
+      "dose": "та же версия MucoStop",
+      "amount_per_unit": 1,
+      "unit": "капсула",
+      "daily_units": 1,
+      "pack_units": 48,
+      "days": 110,
+      "packs": 3
+    },
+    {
+      "key": "p37",
+      "dose": "",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 45,
+      "packs": 1
+    },
+    {
+      "key": "p37_90",
+      "dose": "",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 90,
+      "packs": 2
+    },
+    {
+      "key": "p36",
+      "dose": "",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 45,
+      "packs": 1
+    },
+    {
+      "key": "p36_90",
+      "dose": "",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 120,
+      "days": 90,
+      "packs": 2
+    },
+    {
+      "key": "reishi_90",
+      "dose": "",
+      "amount_per_unit": 1000,
+      "unit": "мл",
+      "daily_units": 3,
+      "pack_units": 30,
+      "days": 90,
+      "packs": 9
+    },
+    {
+      "key": "p39",
+      "dose": "AHCC 500 мг",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 60,
+      "days": 56,
+      "packs": 2
+    },
+    {
+      "key": "p39_84",
+      "dose": "AHCC 500 мг",
+      "amount_per_unit": 500,
+      "unit": "капсула",
+      "daily_units": 2,
+      "pack_units": 60,
+      "days": 84,
+      "packs": 3
+    }
+  ],
+  "budget": {
+    "base": [
+      33325.0,
+      40289
+    ],
+    "active": [
+      33573,
+      48485
+    ],
+    "active_fixed": [
+      30247,
+      32767
+    ],
+    "active_options": [
+      [
+        "Полынь + NOW Black Walnut Hulls",
+        [
+          33573,
+          37381
+        ]
+      ],
+      [
+        "Полынь + Nature’s Answer Black Walnut",
+        [
+          37655,
+          42923
+        ]
+      ],
+      [
+        "BIORAY Artemisia & Clove",
+        [
+          45965,
+          48485
+        ]
+      ],
+      [
+        "NOW Wormwood Complex",
+        [
+          34027,
+          36547
+        ]
+      ]
+    ],
+    "optional_mucostop": [
+      6552,
+      6552
+    ],
+    "active_rx": [
+      3351,
+      4254
+    ],
+    "recovery": [
+      7617.5,
+      10630
+    ],
+    "collagen": [
+      [
+        "DHC",
+        [
+          4300,
+          4300
+        ]
+      ],
+      [
+        "Meiji Premium",
+        [
+          15200,
+          15200
+        ]
+      ],
+      [
+        "Shiseido",
+        [
+          24950,
+          24950
+        ]
+      ]
+    ],
+    "daigo": [
+      83700,
+      83700
+    ],
+    "fungi45": [
+      [
+        "Chaga 45 дней + Turkey Tail 45 дней",
+        [
+          12160,
+          16200
+        ]
+      ],
+      [
+        "Chaga 45 дней + Reishi 45 дней",
+        [
+          18630,
+          24800
+        ]
+      ],
+      [
+        "Chaga 45 дней + AHCC 8 недель",
+        [
+          28040,
+          30060
+        ]
+      ],
+      [
+        "Chaga + Turkey Tail + Reishi, по 45 дней",
+        [
+          24710,
+          32900
+        ]
+      ]
+    ],
+    "alternatives": {
+      "actoflor30": [
+        1200,
+        1800
+      ],
+      "actoflor90": [
+        3600,
+        5400
+      ],
+      "hylak30": [
+        1200,
+        3150
+      ],
+      "hylak90": [
+        3600,
+        9450
+      ],
+      "metagenics": [
+        8380,
+        8380
+      ],
+      "maxilac": [
+        2010,
+        2562
+      ]
+    },
+    "iv10_drugs": [
+      30794,
+      39757
+    ],
+    "iv20_drugs": [
+      49396,
+      63130
+    ],
+    "iv10": [
+      50794,
+      79757
+    ],
+    "iv20": [
+      89396,
+      143130
+    ],
+    "bulk_inventory": "Blend: 1 pack of 200g for the 51-day stage, as confirmed by the user; no gram-per-spoon assumption. Lecithin powder: 4g/day -> 1 jar, 5g/day -> 2 jars of 454g/91 days. Lecithin spoon masses are assumptions, not measurements.",
+    "fungi90": [
+      [
+        "Chaga 90 дней + Turkey Tail 90 дней",
+        [
+          24320,
+          32400
+        ]
+      ],
+      [
+        "Chaga 90 дней + Reishi 90 дней",
+        [
+          34750,
+          46260
+        ]
+      ],
+      [
+        "Chaga 90 дней + AHCC 12 недель",
+        [
+          45100,
+          49140
+        ]
+      ],
+      [
+        "Chaga + Turkey Tail + Reishi, по 90 дней",
+        [
+          46910,
+          62460
+        ]
+      ]
+    ],
+    "enzyme_recovery": [
+      {
+        "label": "Грибы 45 дней",
+        "recovery_days": 59,
+        "days": 110,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 1,
+          "p25": 0,
+          "mucostop": 1
+        },
+        "cost": [
+          10290,
+          12810
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "Грибы 90 дней",
+        "recovery_days": 104,
+        "days": 155,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 2,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          20399,
+          22919
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "AHCC 8 недель",
+        "recovery_days": 70,
+        "days": 121,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 1,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          17362,
+          19882
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "AHCC 12 недель",
+        "recovery_days": 98,
+        "days": 149,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 2,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          20399,
+          22919
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      }
+    ],
+    "confirmed_portions": "Artichoke 2+1; ashwagandha 1+1; powder lecithin unchanged; NOW1000mg chlorella starts at half a tablet."
+  },
+  "prices": {
+    "artichoke": [
+      1353,
+      2389
+    ],
+    "ashwagandha": [
+      2350,
+      2350
+    ],
+    "chlorella": [
+      1551.5,
+      1890
+    ],
+    "lecithin": [
+      1690,
+      2300
+    ],
+    "silver": [
+      1547,
+      2470
+    ],
+    "melatonin": [
+      2160,
+      2160
+    ],
+    "tudca": [
+      3621,
+      3621
+    ],
+    "tudca_allmax": [
+      4110,
+      4110
+    ],
+    "blend": [
+      850,
+      850
+    ],
+    "espenel": [
+      3000,
+      3000
+    ],
+    "blackseed": [
+      1499,
+      1499
+    ],
+    "bioray": [
+      7859,
+      7859
+    ],
+    "immune": [
+      7253,
+      9773
+    ],
+    "candidase": [
+      3037,
+      3037
+    ],
+    "repair": [
+      7072,
+      7072
+    ],
+    "repair60": [
+      4148,
+      4148
+    ],
+    "mucostop": [
+      6552,
+      6552
+    ],
+    "mucostop48": [
+      3469,
+      3469
+    ],
+    "ferritin": [
+      3122,
+      3122
+    ],
+    "urso250_50": [
+      769,
+      880
+    ],
+    "urso500_50": [
+      2114,
+      2114
+    ],
+    "enterosgel": [
+      522,
+      807
+    ],
+    "polisorb": [
+      570,
+      728
+    ],
+    "probielle": [
+      364,
+      910
+    ],
+    "collagen_dhc": [
+      4300,
+      4300
+    ],
+    "collagen_meiji": [
+      3800,
+      3800
+    ],
+    "collagen_shiseido": [
+      4990,
+      4990
+    ],
+    "daigo10": [
+      27900,
+      27900
+    ],
+    "daigo5": [
+      14900,
+      14900
+    ],
+    "chaga": [
+      6080,
+      8100
+    ],
+    "turkey": [
+      6080,
+      8100
+    ],
+    "reishi": [
+      2510,
+      3340
+    ],
+    "ahcc": [
+      10980,
+      10980
+    ],
+    "walnut_na": [
+      1700,
+      2260
+    ],
+    "walnut_caps": [
+      1359,
+      1749
+    ],
+    "wormwood": [
+      304,
+      558
+    ],
+    "device": [
+      67150,
+      67150
+    ],
+    "magnesium": [
+      2369,
+      2369
+    ],
+    "potassium": [
+      1052,
+      1052
+    ],
+    "reamberin": [
+      972,
+      1140
+    ],
+    "heptral": [
+      1698,
+      2069
+    ],
+    "glation": [
+      3740,
+      3780
+    ],
+    "laennec": [
+      12192,
+      16384
+    ],
+    "now_complex": [
+      1890,
+      1890
+    ],
+    "actoflor": [
+      600,
+      900
+    ],
+    "hylak": [
+      600,
+      1050
+    ],
+    "maxilac": [
+      670,
+      854
+    ],
+    "metagenics": [
+      8380,
+      8380
+    ]
+  }
+}

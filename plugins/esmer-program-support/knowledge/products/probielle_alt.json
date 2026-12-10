@@ -1,0 +1,108 @@
+{
+  "product_id": "probielle_alt",
+  "name": "Metagenics UltraFlora Restore",
+  "strength_and_package_label": "20 млрд КОЕ / капсула • 30 капсул",
+  "programme_portion": [
+    "По инструкции производителя - 1 капсула в день.",
+    "Закупка на 30 дней восстановления."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Количество бактерий отличается: 20 млрд КОЕ вместо 10 млрд у Пробиэль Био. Выбирают один пробиотик.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    40,
+    70
+  ],
+  "product_url": "https://usmall.ru/product/9252268-metagenics-ultraflora-restore-probiotic-20-billion-cfu-relief-for-occasional-loose-stools-supports-gut-health-with-clinically-tested-lactobacillus-bifidobacterium-strains-30-capsules-metagenics",
+  "label_url": "https://www.metagenics.com/en-us/product/ultraflora-restore-probiotic",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.probielle_alt.optional",
+  "use_status": "alternative_option_not_identical_formula_or_effect",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.probielle_alt",
+      "pages": [
+        40,
+        70
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "probielle_alt"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF16"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "probielle_alt",
+      "product_id": "probielle_alt",
+      "dose_descriptor": "20 млрд КОЕ",
+      "strength_amount_per_stock_unit_as_source": 20,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[35]",
+        "scenario_key": "probielle_alt"
+      },
+      "arithmetic_only": true,
+      "use_status": "alternative_option_not_identical_formula_or_effect",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "probielle_alt",
+            "unit": "capsule",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "probielle_alt",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 30,
+                "total_quantity": "30"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "30",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30",
+            "packages_to_buy": 1,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "1",
+      "intake_days": 30,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

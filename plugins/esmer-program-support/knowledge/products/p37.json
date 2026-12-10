@@ -1,0 +1,163 @@
+{
+  "product_id": "p37",
+  "name": "Host Defense Chaga",
+  "strength_and_package_label": "500 мг / капсула • 120 капсул",
+  "programme_portion": [
+    "2 капсулы по 500 мг с завтраком.",
+    "Всего 2 капсулы и 1000 мг в сутки. С 15-го дня восстановления.",
+    "Варианты закупочного периода: 45 или 90 дней от начала приёма."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    47
+  ],
+  "product_url": "https://usmall.ru/product/13558468-host-defense-chaga-mushrooms-antioxidant-dna-support-120-vcaps-host-defense",
+  "label_url": "https://hostdefense.com/products/chaga-capsules",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p37.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p37",
+      "pages": [
+        47
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p37",
+    "p37_90"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p37",
+      "product_id": "p37",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "120",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[133]",
+        "scenario_key": "p37"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p37",
+            "unit": "capsule",
+            "package_quantity": "120",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 45
+          },
+          "result": {
+            "id": "p37",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 45,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 45,
+                "total_quantity": "90"
+              }
+            ],
+            "package_quantity": "120",
+            "total_quantity": "90",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "90",
+            "packages_to_buy": 1,
+            "quantity_after_course": "30",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 45,
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "p37_90",
+      "product_id": "p37",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "120",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[134]",
+        "scenario_key": "p37_90"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p37_90",
+            "unit": "capsule",
+            "package_quantity": "120",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "p37_90",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 90,
+                "total_quantity": "180"
+              }
+            ],
+            "package_quantity": "120",
+            "total_quantity": "180",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "180",
+            "packages_to_buy": 2,
+            "quantity_after_course": "60",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

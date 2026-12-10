@@ -1,0 +1,201 @@
+{
+  "product_id": "sun200",
+  "name": "Sun Chlorella A",
+  "strength_and_package_label": "200 мг / таблетка • 300 таблеток",
+  "programme_portion": [
+    "Первые 10 дней: постепенно вводить по переносимости; половина таблетки этой формы - 100 мг, а не 500 мг.",
+    "После подготовки - 15 таблеток с завтраком в сутки, всего 3000 мг."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Закупка рассчитана с запасом по полной суточной порции. Точный расход подготовки зависит от темпа увеличения. Начало с половины таблетки 1000 мг относится только к соответствующей карточке NOW.",
+    "Base 10 preparation + 51 active days; conditional 91-day inventory is distinct from recovery leftover-only policy.",
+    "Таблицы на 91 день - условная полная закупка. На восстановлении v10 продолжение четырёх базовых групп из остатка не требует обязательной докупки."
+  ],
+  "source_catalogue_pages": [
+    10,
+    11
+  ],
+  "product_url": "https://deliherb.ru/products/sun-chlorella-chlorella-supplement-200-mg-300-tablets",
+  "label_url": "https://www.sunchlorellausa.com/products/sun-chlorella-tablets-200mg-300-tablets",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.sun200.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.sun200",
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "source_id": "user_decisions_20261119",
+      "location": "Подтверждённые порции/разгон; конкретная карточка"
+    }
+  ],
+  "stock_scenario_ids": [
+    "sun200"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "sun200",
+      "product_id": "sun200",
+      "dose_descriptor": "200 мг хлореллы",
+      "strength_amount_per_stock_unit_as_source": 200,
+      "source_unit_label": "таблетка",
+      "unit": "tablet",
+      "package_quantity": "300",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[8]",
+        "scenario_key": "sun200"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "start_61_days",
+          "input": {
+            "id": "sun200:start",
+            "unit": "tablet",
+            "package_quantity": "300",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "15",
+            "intake_days": 61
+          },
+          "result": {
+            "id": "sun200:start",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "15",
+                "intake_days": 61,
+                "total_quantity": "915"
+              }
+            ],
+            "package_quantity": "300",
+            "total_quantity": "915",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "915",
+            "packages_to_buy": 4,
+            "quantity_after_course": "285",
+            "warnings": [],
+            "full_intake_days_per_package": 20
+          }
+        },
+        {
+          "role": "conditional_full_91_days",
+          "input": {
+            "id": "sun200:full",
+            "unit": "tablet",
+            "package_quantity": "300",
+            "people": 1,
+            "remaining_quantity": "0",
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity": "15",
+                "intake_days": 61
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity": "15",
+                "intake_days": 30
+              }
+            ]
+          },
+          "result": {
+            "id": "sun200:full",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 91,
+            "segments": [
+              {
+                "label": "Подготовка и активный этап",
+                "daily_quantity_per_person": "15",
+                "intake_days": 61,
+                "total_quantity": "915"
+              },
+              {
+                "label": "Условное продолжение на первые30 дней восстановления",
+                "daily_quantity_per_person": "15",
+                "intake_days": 30,
+                "total_quantity": "450"
+              }
+            ],
+            "package_quantity": "300",
+            "total_quantity": "1365",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "1365",
+            "packages_to_buy": 5,
+            "quantity_after_course": "135",
+            "warnings": []
+          }
+        },
+        {
+          "role": "conditional_recovery_purchase_with_actual_calculated_balance",
+          "input": {
+            "id": "sun200:continuation",
+            "unit": "tablet",
+            "package_quantity": "300",
+            "people": 1,
+            "remaining_quantity": "285",
+            "daily_quantity": "15",
+            "intake_days": 30
+          },
+          "result": {
+            "id": "sun200:continuation",
+            "unit": "tablet",
+            "people": 1,
+            "intake_days": 30,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "15",
+                "intake_days": 30,
+                "total_quantity": "450"
+              }
+            ],
+            "package_quantity": "300",
+            "total_quantity": "450",
+            "remaining_quantity": "285",
+            "quantity_to_buy": "165",
+            "packages_to_buy": 1,
+            "quantity_after_course": "135",
+            "warnings": [],
+            "full_intake_days_per_package": 20
+          }
+        }
+      ],
+      "daily_quantity": "15",
+      "day_counts": {
+        "start": 61,
+        "conditional_total": 91,
+        "conditional_continuation": 30
+      },
+      "recovery_policy": "Conditional91-day purchasing arithmetic; does not override leftover-only recovery rule.",
+      "expected_catalogue_packages": {
+        "start": 4,
+        "total": 5,
+        "additional": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

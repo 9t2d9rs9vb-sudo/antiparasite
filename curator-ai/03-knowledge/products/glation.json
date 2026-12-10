@@ -1,0 +1,170 @@
+{
+  "product_id": "glation",
+  "name": "Глатион • глутатион",
+  "strength_and_package_label": "Глутатион • 600 мг × 5 флаконов",
+  "programme_portion": [
+    "Только учёт форм и упаковок для сметного примера подтверждённого клиникой плана. Доза, путь, растворитель, скорость и совместимость не назначаются этой карточкой.",
+    "Введение проводится медицинским работником.",
+    "Дозу, растворитель, скорость и сочетание препаратов задаёт назначение."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Количество упаковок ниже относится к финансовому примеру инфузионного блока.",
+    "Clinic purchasing example only; no self-administration or combined-infusion instruction."
+  ],
+  "source_catalogue_pages": [
+    55
+  ],
+  "product_url": "https://apteka.ru/product/glation-600-mg-5-sht-flakon-liofilizirovannyj-poroshok-dlya-prigotovleniya-rastvora-dlya-vnutrivennogo-i-vnutrimyshechnogo-vvedeniya-5e326604ca7bdc000192b874/",
+  "label_url": "https://aptekirossii.ru/instrukciya/inekciya-glation-oficialnaya-instrukciya.pdf",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.glation.optional",
+  "use_status": "clinic_budget_example_only_not_administration_instruction",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.glation",
+      "pages": [
+        55
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "glation_10",
+    "glation_20"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "glation_10",
+      "product_id": "glation",
+      "dose_descriptor": "Глутатион • 600 мг × 5 флаконов",
+      "strength_amount_per_stock_unit_as_source": null,
+      "source_unit_label": "флакон 600 мг",
+      "unit": "portion",
+      "package_quantity": "5",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[57]",
+        "scenario_key": "glation_10"
+      },
+      "arithmetic_only": true,
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "calculations": [
+        {
+          "role": "clinic_purchasing_example",
+          "input": {
+            "id": "glation_10",
+            "unit": "portion",
+            "package_quantity": "5",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.0",
+            "intake_days": 5
+          },
+          "result": {
+            "id": "glation_10",
+            "unit": "portion",
+            "people": 1,
+            "intake_days": 5,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 5,
+                "total_quantity": "5"
+              }
+            ],
+            "package_quantity": "5",
+            "total_quantity": "5",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "5",
+            "packages_to_buy": 1,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 5
+          }
+        }
+      ],
+      "units_per_relevant_session": "1.0",
+      "relevant_sessions": 5,
+      "planned_total_clinic_visits": 10,
+      "counted_days_are_clinic_sessions": true,
+      "horizon_note": "Counts for a clinic budget only; no dose, route, compatibility or administration approval.",
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "glation_20",
+      "product_id": "glation",
+      "dose_descriptor": "Глутатион • 600 мг × 5 флаконов",
+      "strength_amount_per_stock_unit_as_source": null,
+      "source_unit_label": "флакон 600 мг",
+      "unit": "portion",
+      "package_quantity": "5",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[58]",
+        "scenario_key": "glation_20"
+      },
+      "arithmetic_only": true,
+      "use_status": "clinic_budget_example_only_not_administration_instruction",
+      "calculations": [
+        {
+          "role": "clinic_purchasing_example",
+          "input": {
+            "id": "glation_20",
+            "unit": "portion",
+            "package_quantity": "5",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.0",
+            "intake_days": 10
+          },
+          "result": {
+            "id": "glation_20",
+            "unit": "portion",
+            "people": 1,
+            "intake_days": 10,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1",
+                "intake_days": 10,
+                "total_quantity": "10"
+              }
+            ],
+            "package_quantity": "5",
+            "total_quantity": "10",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "10",
+            "packages_to_buy": 2,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 5
+          }
+        }
+      ],
+      "units_per_relevant_session": "1.0",
+      "relevant_sessions": 10,
+      "planned_total_clinic_visits": 20,
+      "counted_days_are_clinic_sessions": true,
+      "horizon_note": "Counts for a clinic budget only; no dose, route, compatibility or administration approval.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

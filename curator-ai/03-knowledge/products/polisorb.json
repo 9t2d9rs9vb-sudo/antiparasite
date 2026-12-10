@@ -1,0 +1,104 @@
+{
+  "product_id": "polisorb",
+  "name": "Полисорб МП",
+  "strength_and_package_label": "Кремния диоксид коллоидный • порошок • 50 г",
+  "programme_portion": [
+    "Пример расхода: 1,5 г порошка в сутки на 51 день.",
+    "Порошок принимают в виде водной суспензии, отдельно от лекарств."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Массу Полисорба не определяют по объёму ложки Энтеросгеля. Курс - по инструкции и назначению.",
+    "Individual medical decision and manufacturer instructions; catalogue arithmetic is not a universal programme prescription."
+  ],
+  "source_catalogue_pages": [
+    33
+  ],
+  "product_url": "https://uteka.ru/product/polisorb-mp-19332/",
+  "label_url": "https://www.polisorb.com/ru/instrukcija/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.polisorb.optional",
+  "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.polisorb",
+      "pages": [
+        33
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "polisorb"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "polisorb",
+      "product_id": "polisorb",
+      "dose_descriptor": "суточная масса из закупочного примера",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "г",
+      "unit": "g",
+      "package_quantity": "50",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[30]",
+        "scenario_key": "polisorb"
+      },
+      "arithmetic_only": true,
+      "use_status": "medicine_specific_indication_and_course_not_automatic_phase_length",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "polisorb",
+            "unit": "g",
+            "package_quantity": "50",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "1.5",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "polisorb",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "1.5",
+                "intake_days": 51,
+                "total_quantity": "76.5"
+              }
+            ],
+            "package_quantity": "50",
+            "total_quantity": "76.5",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "76.5",
+            "packages_to_buy": 2,
+            "quantity_after_course": "23.5",
+            "warnings": [],
+            "full_intake_days_per_package": 33
+          }
+        }
+      ],
+      "daily_quantity": "1.5",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

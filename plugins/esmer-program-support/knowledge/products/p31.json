@@ -1,0 +1,103 @@
+{
+  "product_id": "p31",
+  "name": "Shiseido The Collagen Powder",
+  "strength_and_package_label": "126 г • в 6 г порошка 5 000 мг коллагена",
+  "programme_portion": [
+    "6 г порошка в день.",
+    "С 15-го дня восстановления, в течение 90 дней."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    44
+  ],
+  "product_url": "https://japan-store.ru/shiseido_poroshkovyj_21_den",
+  "label_url": "https://www.shiseido.co.jp/collagen/products/powder/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p31.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p31",
+      "pages": [
+        44
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p31"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p31",
+      "product_id": "p31",
+      "dose_descriptor": "доза коллагена из карточки",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "г",
+      "unit": "g",
+      "package_quantity": "126",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[44]",
+        "scenario_key": "p31"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p31",
+            "unit": "g",
+            "package_quantity": "126",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "6",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "p31",
+            "unit": "g",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "6",
+                "intake_days": 90,
+                "total_quantity": "540"
+              }
+            ],
+            "package_quantity": "126",
+            "total_quantity": "540",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "540",
+            "packages_to_buy": 5,
+            "quantity_after_course": "90",
+            "warnings": [],
+            "full_intake_days_per_package": 21
+          }
+        }
+      ],
+      "daily_quantity": "6",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 5
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

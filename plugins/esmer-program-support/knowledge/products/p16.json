@@ -1,0 +1,103 @@
+{
+  "product_id": "p16",
+  "name": "Масло чёрного тмина • Life Extension",
+  "strength_and_package_label": "500 мг масла чёрного тмина / капсула • 60 капсул",
+  "programme_portion": [
+    "По 1 капсуле 500 мг с завтраком и с ужином - 1000 мг масла в сутки.",
+    "Активный этап - 51 день."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days."
+  ],
+  "source_catalogue_pages": [
+    18
+  ],
+  "product_url": "https://enzym.ru/product/life-extension-black-cumin-seed-oil-60softgel/",
+  "label_url": "https://www.lifeextension.com/vitamins-supplements/item01709/black-cumin-seed-oil",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.p16.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.p16",
+      "pages": [
+        18
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "p16"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "p16",
+      "product_id": "p16",
+      "dose_descriptor": "500 мг масла",
+      "strength_amount_per_stock_unit_as_source": 500,
+      "source_unit_label": "капсула",
+      "unit": "capsule",
+      "package_quantity": "60",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[18]",
+        "scenario_key": "p16"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "p16",
+            "unit": "capsule",
+            "package_quantity": "60",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "p16",
+            "unit": "capsule",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 51,
+                "total_quantity": "102"
+              }
+            ],
+            "package_quantity": "60",
+            "total_quantity": "102",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "102",
+            "packages_to_buy": 2,
+            "quantity_after_course": "18",
+            "warnings": [],
+            "full_intake_days_per_package": 30
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

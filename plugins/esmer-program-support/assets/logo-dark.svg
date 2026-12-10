@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Книга и сообщение, тёмная версия">
+  <rect width="512" height="512" rx="112" fill="#10271F"/>
+  <path d="M104 146c58-21 110-15 152 14 42-29 94-35 152-14v219c-58-20-110-14-152 14-42-28-94-34-152-14z" fill="#173B2D" stroke="#F7F0E8" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 160v219M142 208c28-4 51 0 75 12M142 259c28-4 51 0 75 12M295 209c25-10 47-13 73-10" fill="none" stroke="#C1D7C9" stroke-width="17" stroke-linecap="round"/>
+  <rect x="290" y="258" width="146" height="104" rx="32" fill="#E7B4C1"/>
+  <path d="M318 352v35l39-27" fill="#E7B4C1"/>
+  <circle cx="327" cy="310" r="8" fill="#10271F"/><circle cx="363" cy="310" r="8" fill="#10271F"/><circle cx="399" cy="310" r="8" fill="#10271F"/>
+</svg>

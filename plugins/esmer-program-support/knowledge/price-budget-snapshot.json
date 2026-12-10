@@ -1,0 +1,473 @@
+{
+  "snapshot_date": "2026-11-19",
+  "currency": "RUB",
+  "not_current_market_prices": true,
+  "scope": "Historical whole-package planning snapshot from the dated catalogue; verify current prices, delivery and availability before purchase.",
+  "source": {
+    "title": "Anti-Age - расширенный список препаратов",
+    "version": "19.11.2026",
+    "locations": [
+      "prices",
+      "budget"
+    ]
+  },
+  "prices": {
+    "artichoke": [
+      1353,
+      2389
+    ],
+    "ashwagandha": [
+      2350,
+      2350
+    ],
+    "chlorella": [
+      1551.5,
+      1890
+    ],
+    "lecithin": [
+      1690,
+      2300
+    ],
+    "silver": [
+      1547,
+      2470
+    ],
+    "melatonin": [
+      2160,
+      2160
+    ],
+    "tudca": [
+      3621,
+      3621
+    ],
+    "tudca_allmax": [
+      4110,
+      4110
+    ],
+    "blend": [
+      850,
+      850
+    ],
+    "espenel": [
+      3000,
+      3000
+    ],
+    "blackseed": [
+      1499,
+      1499
+    ],
+    "bioray": [
+      7859,
+      7859
+    ],
+    "immune": [
+      7253,
+      9773
+    ],
+    "candidase": [
+      3037,
+      3037
+    ],
+    "repair": [
+      7072,
+      7072
+    ],
+    "repair60": [
+      4148,
+      4148
+    ],
+    "mucostop": [
+      6552,
+      6552
+    ],
+    "mucostop48": [
+      3469,
+      3469
+    ],
+    "ferritin": [
+      3122,
+      3122
+    ],
+    "urso250_50": [
+      769,
+      880
+    ],
+    "urso500_50": [
+      2114,
+      2114
+    ],
+    "enterosgel": [
+      522,
+      807
+    ],
+    "polisorb": [
+      570,
+      728
+    ],
+    "probielle": [
+      364,
+      910
+    ],
+    "collagen_dhc": [
+      4300,
+      4300
+    ],
+    "collagen_meiji": [
+      3800,
+      3800
+    ],
+    "collagen_shiseido": [
+      4990,
+      4990
+    ],
+    "daigo10": [
+      27900,
+      27900
+    ],
+    "daigo5": [
+      14900,
+      14900
+    ],
+    "chaga": [
+      6080,
+      8100
+    ],
+    "turkey": [
+      6080,
+      8100
+    ],
+    "reishi": [
+      2510,
+      3340
+    ],
+    "ahcc": [
+      10980,
+      10980
+    ],
+    "walnut_na": [
+      1700,
+      2260
+    ],
+    "walnut_caps": [
+      1359,
+      1749
+    ],
+    "wormwood": [
+      304,
+      558
+    ],
+    "device": [
+      67150,
+      67150
+    ],
+    "magnesium": [
+      2369,
+      2369
+    ],
+    "potassium": [
+      1052,
+      1052
+    ],
+    "reamberin": [
+      972,
+      1140
+    ],
+    "heptral": [
+      1698,
+      2069
+    ],
+    "glation": [
+      3740,
+      3780
+    ],
+    "laennec": [
+      12192,
+      16384
+    ],
+    "now_complex": [
+      1890,
+      1890
+    ],
+    "actoflor": [
+      600,
+      900
+    ],
+    "hylak": [
+      600,
+      1050
+    ],
+    "maxilac": [
+      670,
+      854
+    ],
+    "metagenics": [
+      8380,
+      8380
+    ]
+  },
+  "budget": {
+    "base": [
+      33325.0,
+      40289
+    ],
+    "active": [
+      33573,
+      48485
+    ],
+    "active_fixed": [
+      30247,
+      32767
+    ],
+    "active_options": [
+      [
+        "Полынь + NOW Black Walnut Hulls",
+        [
+          33573,
+          37381
+        ]
+      ],
+      [
+        "Полынь + Nature’s Answer Black Walnut",
+        [
+          37655,
+          42923
+        ]
+      ],
+      [
+        "BIORAY Artemisia & Clove",
+        [
+          45965,
+          48485
+        ]
+      ],
+      [
+        "NOW Wormwood Complex",
+        [
+          34027,
+          36547
+        ]
+      ]
+    ],
+    "optional_mucostop": [
+      6552,
+      6552
+    ],
+    "active_rx": [
+      3351,
+      4254
+    ],
+    "recovery": [
+      7617.5,
+      10630
+    ],
+    "collagen": [
+      [
+        "DHC",
+        [
+          4300,
+          4300
+        ]
+      ],
+      [
+        "Meiji Premium",
+        [
+          15200,
+          15200
+        ]
+      ],
+      [
+        "Shiseido",
+        [
+          24950,
+          24950
+        ]
+      ]
+    ],
+    "daigo": [
+      83700,
+      83700
+    ],
+    "fungi45": [
+      [
+        "Chaga 45 дней + Turkey Tail 45 дней",
+        [
+          12160,
+          16200
+        ]
+      ],
+      [
+        "Chaga 45 дней + Reishi 45 дней",
+        [
+          18630,
+          24800
+        ]
+      ],
+      [
+        "Chaga 45 дней + AHCC 8 недель",
+        [
+          28040,
+          30060
+        ]
+      ],
+      [
+        "Chaga + Turkey Tail + Reishi, по 45 дней",
+        [
+          24710,
+          32900
+        ]
+      ]
+    ],
+    "alternatives": {
+      "actoflor30": [
+        1200,
+        1800
+      ],
+      "actoflor90": [
+        3600,
+        5400
+      ],
+      "hylak30": [
+        1200,
+        3150
+      ],
+      "hylak90": [
+        3600,
+        9450
+      ],
+      "metagenics": [
+        8380,
+        8380
+      ],
+      "maxilac": [
+        2010,
+        2562
+      ]
+    },
+    "iv10_drugs": [
+      30794,
+      39757
+    ],
+    "iv20_drugs": [
+      49396,
+      63130
+    ],
+    "iv10": [
+      50794,
+      79757
+    ],
+    "iv20": [
+      89396,
+      143130
+    ],
+    "bulk_inventory": "Blend: 1 pack of 200g for the 51-day stage, as confirmed by the user; no gram-per-spoon assumption. Lecithin powder: 4g/day -> 1 jar, 5g/day -> 2 jars of 454g/91 days. Lecithin spoon masses are assumptions, not measurements.",
+    "fungi90": [
+      [
+        "Chaga 90 дней + Turkey Tail 90 дней",
+        [
+          24320,
+          32400
+        ]
+      ],
+      [
+        "Chaga 90 дней + Reishi 90 дней",
+        [
+          34750,
+          46260
+        ]
+      ],
+      [
+        "Chaga 90 дней + AHCC 12 недель",
+        [
+          45100,
+          49140
+        ]
+      ],
+      [
+        "Chaga + Turkey Tail + Reishi, по 90 дней",
+        [
+          46910,
+          62460
+        ]
+      ]
+    ],
+    "enzyme_recovery": [
+      {
+        "label": "Грибы 45 дней",
+        "recovery_days": 59,
+        "days": 110,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 1,
+          "p25": 0,
+          "mucostop": 1
+        },
+        "cost": [
+          10290,
+          12810
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "Грибы 90 дней",
+        "recovery_days": 104,
+        "days": 155,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 2,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          20399,
+          22919
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "AHCC 8 недель",
+        "recovery_days": 70,
+        "days": 121,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 1,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          17362,
+          19882
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      },
+      {
+        "label": "AHCC 12 недель",
+        "recovery_days": 98,
+        "days": 149,
+        "additional_packs": {
+          "p23": 1,
+          "p24": 2,
+          "p25": 1,
+          "mucostop": 1
+        },
+        "cost": [
+          20399,
+          22919
+        ],
+        "optional_mucostop": [
+          6552,
+          6552
+        ]
+      }
+    ],
+    "confirmed_portions": "Artichoke 2+1; ashwagandha 1+1; powder lecithin unchanged; NOW1000mg chlorella starts at half a tablet."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "product_id": "reishi",
+  "name": "Nature’s Answer Reishi",
+  "strength_and_package_label": "Экстракт рейши без спирта • 1 000 мг в 1 мл • 30 мл",
+  "programme_portion": [
+    "По 1 мл трижды в день между приёмами пищи, с водой.",
+    "Всего 3 мл в сутки. С 15-го дня восстановления. Отмерять миллилитры по шкале."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate."
+  ],
+  "source_catalogue_pages": [
+    48
+  ],
+  "product_url": "https://usmall.ru/product/12283902-natures-answer-reishi-mushroom-extract-alcohol-free-1-fl-oz-30-ml-natures-answer",
+  "label_url": "https://naturesanswer.com/products/reishi-mushroom-af-1oz",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.reishi.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.reishi",
+      "pages": [
+        48
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "reishi",
+    "reishi_90"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "reishi",
+      "product_id": "reishi",
+      "dose_descriptor": "Экстракт рейши без спирта • 1 000 мг в 1 мл • 30 мл",
+      "strength_amount_per_stock_unit_as_source": 1000,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[48]",
+        "scenario_key": "reishi"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "reishi",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "3",
+            "intake_days": 45
+          },
+          "result": {
+            "id": "reishi",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 45,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "3",
+                "intake_days": 45,
+                "total_quantity": "135"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "135",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "135",
+            "packages_to_buy": 5,
+            "quantity_after_course": "15",
+            "warnings": [],
+            "full_intake_days_per_package": 10
+          }
+        }
+      ],
+      "daily_quantity": "3",
+      "intake_days": 45,
+      "expected_catalogue_packages": {
+        "packages": 5
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "reishi_90",
+      "product_id": "reishi",
+      "dose_descriptor": "",
+      "strength_amount_per_stock_unit_as_source": 1000,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[137]",
+        "scenario_key": "reishi_90"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "reishi_90",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "3",
+            "intake_days": 90
+          },
+          "result": {
+            "id": "reishi_90",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 90,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "3",
+                "intake_days": 90,
+                "total_quantity": "270"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "270",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "270",
+            "packages_to_buy": 9,
+            "quantity_after_course": "0",
+            "warnings": [],
+            "full_intake_days_per_package": 10
+          }
+        }
+      ],
+      "daily_quantity": "3",
+      "intake_days": 90,
+      "expected_catalogue_packages": {
+        "packages": 9
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

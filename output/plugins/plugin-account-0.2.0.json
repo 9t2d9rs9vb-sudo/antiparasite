@@ -1,0 +1,130 @@
+{
+  "plugin_id": "plugins_6b078a5db24081918b8a8655f73edad3",
+  "name": "esmer-program-support",
+  "description": "Помощник проектов Эсмер: ответы участницам, проверка составов и упаковок, методология программы и приватная база анкет и переписки 3 потока.",
+  "version": "0.2.0",
+  "current_release_id": "pluginrel_6b079cff3ba8819182caa6474fd497f5",
+  "scope": "USER",
+  "discoverability": "PRIVATE",
+  "plugin_url": "https://chatgpt.com/plugins/plugins_6b078a5db24081918b8a8655f73edad3",
+  "release_id": "pluginrel_6b079cff3ba8819182caa6474fd497f5",
+  "latest_release_id": "pluginrel_6b079cff3ba8819182caa6474fd497f5",
+  "status": "updated",
+  "previous_release_id": "pluginrel_6b078a5f419c81918a846d32cc44aa83",
+  "archive": "/Users/gr_jspv/Documents/Антипаразитарная чистка/output/plugins/esmer-program-support-0.2.0.zip",
+  "archive_sha256": "c96e6a406da98df614ba3b3b949f3bafbd5f04959a9c6d7b51e3d1629cc8aee6",
+  "verification": {
+    "saved_release_read_back": true,
+    "remote_file_count": 262,
+    "expected_file_count": 262,
+    "selected_files_verified": 17,
+    "readback_comparison": [
+      {
+        "path": "plugin.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": ".codex-plugin/plugin.json",
+        "equal_text": false,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "skills/participant-support/SKILL.md",
+        "equal_text": true,
+        "equal_json": null,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "skills/project-methodology/SKILL.md",
+        "equal_text": true,
+        "equal_json": null,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "skills/participant-profile/SKILL.md",
+        "equal_text": true,
+        "equal_json": null,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/coverage.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/products/index.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/cohort3/index.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/cohort3/unmatched-index.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/products/wormwood.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/products/p21.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/products/silver.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/faq.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "assets/logo.svg",
+        "equal_text": true,
+        "equal_json": null,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "assets/logo-dark.svg",
+        "equal_text": true,
+        "equal_json": null,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/cohort3/participants/7151436459.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      },
+      {
+        "path": "knowledge/cohort3/unmatched-questionnaires/520302330.json",
+        "equal_text": true,
+        "equal_json": true,
+        "changed_top_level_keys": []
+      }
+    ],
+    "default_prompts_and_assets_preserved": true,
+    "all_metadata_and_knowledge_checked": "2026-11-26",
+    "local_validation_report": "/Users/gr_jspv/Documents/Антипаразитарная чистка/output/plugins/validation-0.2.0.json",
+    "installed_client_invocation_tested": false
+  }
+}

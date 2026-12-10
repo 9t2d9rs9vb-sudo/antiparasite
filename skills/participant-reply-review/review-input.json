@@ -1,0 +1,79 @@
+{
+  "records": [
+    {
+      "id": "visterra-110g-95ml",
+      "unit": "ml",
+      "daily_quantity": 6,
+      "package_quantity": 95,
+      "manufacturer_course_days": 30,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "nature-answer-hull-manufacturer",
+      "unit": "ml",
+      "daily_quantity": 6,
+      "package_quantity": 30,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "nature-answer-hull-pdf",
+      "unit": "ml",
+      "daily_quantity": 2,
+      "package_quantity": 30,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "nature-answer-complex-lower-label",
+      "unit": "ml",
+      "daily_quantity": 3,
+      "package_quantity": 30,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "herb-pharm-walnut-lower-label",
+      "unit": "ml",
+      "daily_quantity": 1.4,
+      "package_quantity": 30,
+      "calendar_days": 51,
+      "labelled_cycle": {
+        "on_days": 42,
+        "off_days": 14
+      }
+    },
+    {
+      "id": "maju-program-oil-mass",
+      "unit": "g",
+      "daily_quantity": 1,
+      "package_quantity": 225,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "surskie-wormwood-60-lower-label-conditional",
+      "unit": "capsule",
+      "daily_quantity": 1,
+      "package_quantity": 60,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "surskie-wormwood-60-upper-label-conditional",
+      "unit": "capsule",
+      "daily_quantity": 2,
+      "package_quantity": 60,
+      "arithmetic_intake_days": 51
+    },
+    {
+      "id": "otvarchik-90-manufacturer-page-text",
+      "unit": "capsule",
+      "daily_quantity": 4,
+      "package_quantity": 90,
+      "manufacturer_course_days": 15
+    },
+    {
+      "id": "otvarchik-90-manufacturer-image-upper-course",
+      "unit": "capsule",
+      "daily_quantity": 4,
+      "package_quantity": 90,
+      "manufacturer_course_days": 28
+    }
+  ]
+}

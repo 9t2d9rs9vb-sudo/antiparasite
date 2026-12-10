@@ -1,0 +1,170 @@
+{
+  "product_id": "melatonin",
+  "name": "ProBioLab Liposomal Melatonin",
+  "strength_and_package_label": "1 мг мелатонина в 0,5 мл • 30 мл",
+  "programme_portion": [
+    "0,5 мл - 1 мг мелатонина, перед сном под язык.",
+    "По инструкции - не более 8 недель."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Инструкция ограничивает курс восемью неделями. Закупка двух флаконов не задаёт продление курса; длительность согласуют отдельно.",
+    "Exact listed product/form; programme choice, label instructions and purchasing horizon must remain separate.",
+    "Инструкция производителя: не более 56 дней; более длинный закупочный горизонт не продлевает курс."
+  ],
+  "source_catalogue_pages": [
+    16
+  ],
+  "product_url": "https://probiolab.ru/product/liposomal-melatonin/",
+  "label_url": "https://probiolab.ru/product/liposomal-melatonin/",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.melatonin.optional",
+  "use_status": "conditional_personal_scheme_with_manufacturer_course_limit",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.melatonin",
+      "pages": [
+        16
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "melatonin_61",
+    "melatonin_56"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "melatonin_61",
+      "product_id": "melatonin",
+      "dose_descriptor": "1 мг в 0,5 мл",
+      "strength_amount_per_stock_unit_as_source": 2,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[24]",
+        "scenario_key": "melatonin_61"
+      },
+      "arithmetic_only": true,
+      "use_status": "conditional_personal_scheme_with_manufacturer_course_limit",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "melatonin_61",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "0.5",
+            "intake_days": 61,
+            "manufacturer_course_days": 56
+          },
+          "result": {
+            "id": "melatonin_61",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 61,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "0.5",
+                "intake_days": 61,
+                "total_quantity": "30.5"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "30.5",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "30.5",
+            "packages_to_buy": 2,
+            "quantity_after_course": "29.5",
+            "warnings": [
+              "Расчётные приёмные дни превышают указанный курс производителя. Расчёт запаса не разрешает продление или повторение курса."
+            ],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "0.5",
+      "intake_days": 61,
+      "manufacturer_course_field_basis": "Текущая инструкция ProBioLab: максимум8 недель.",
+      "expected_catalogue_packages": {
+        "packages": 2
+      },
+      "catalogue_package_count_matches": true
+    },
+    {
+      "scenario_id": "melatonin_56",
+      "product_id": "melatonin",
+      "dose_descriptor": "1 мг в 0,5 мл",
+      "strength_amount_per_stock_unit_as_source": 2,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[25]",
+        "scenario_key": "melatonin_56"
+      },
+      "arithmetic_only": true,
+      "use_status": "conditional_personal_scheme_with_manufacturer_course_limit",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "melatonin_56",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "0.5",
+            "intake_days": 56,
+            "manufacturer_course_days": 56
+          },
+          "result": {
+            "id": "melatonin_56",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 56,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "0.5",
+                "intake_days": 56,
+                "total_quantity": "28"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "28",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "28",
+            "packages_to_buy": 1,
+            "quantity_after_course": "2",
+            "warnings": [],
+            "full_intake_days_per_package": 60
+          }
+        }
+      ],
+      "daily_quantity": "0.5",
+      "intake_days": 56,
+      "manufacturer_course_field_basis": "Текущая инструкция ProBioLab: максимум8 недель.",
+      "expected_catalogue_packages": {
+        "packages": 1
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ]
+}

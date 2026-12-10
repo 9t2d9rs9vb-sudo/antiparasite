@@ -1,0 +1,107 @@
+{
+  "product_id": "walnut_na",
+  "name": "Nature’s Answer Black Walnut Hull",
+  "strength_and_package_label": "2 000 мг экстракта в порции 2 мл • без спирта • 30 мл",
+  "programme_portion": [
+    "В расчёте программы - 2 мл в сутки.",
+    "Запас на 51 день. Отмерять в миллилитрах по шкале."
+  ],
+  "manufacturer_distinction_or_limits": [
+    "Это закупочный расчёт для указанной порции, а не эквивалент дозировки капсул. Режим и длительность согласуют с учётом инструкции выбранного экстракта.",
+    "Active-phase purchasing example; 51 calendar days is not proof of 51 uninterrupted intake days."
+  ],
+  "source_catalogue_pages": [
+    21
+  ],
+  "product_url": "https://usmall.ru/product/11256775-natures-answer-black-walnut-hull-2000mg-1oz-alcohol-free-non-gmo-natures-answer",
+  "label_url": "https://naturesanswer.com/products/black-walnut-hulls-alcohol-free-1oz",
+  "optional": false,
+  "optional_source": "catalogue_20261119 items.walnut_na.optional",
+  "use_status": "programme_content_or_choice_not_individual_medical_approval",
+  "sources": [
+    {
+      "source_id": "catalogue_20261119",
+      "location": "items.walnut_na",
+      "pages": [
+        21
+      ]
+    }
+  ],
+  "stock_scenario_ids": [
+    "walnut_na"
+  ],
+  "knowledge_checked_date": "2026-11-26",
+  "fact_layer": "Programme source portion and purchasing arithmetic; manufacturer differences are separate.",
+  "composition_fact_ids": [
+    "CF04"
+  ],
+  "composition_reference": "knowledge/composition.json",
+  "stock_scenarios": [
+    {
+      "scenario_id": "walnut_na",
+      "product_id": "walnut_na",
+      "dose_descriptor": "порция в мл",
+      "strength_amount_per_stock_unit_as_source": 1,
+      "source_unit_label": "мл",
+      "unit": "ml",
+      "package_quantity": "30",
+      "count_source": {
+        "source_id": "catalogue_20261119",
+        "location": "stock_arithmetic[20]",
+        "scenario_key": "walnut_na"
+      },
+      "arithmetic_only": true,
+      "use_status": "programme_content_or_choice_not_individual_medical_approval",
+      "calculations": [
+        {
+          "role": "stated_intake_day_stock",
+          "input": {
+            "id": "walnut_na",
+            "unit": "ml",
+            "package_quantity": "30",
+            "people": 1,
+            "remaining_quantity": "0",
+            "daily_quantity": "2",
+            "intake_days": 51
+          },
+          "result": {
+            "id": "walnut_na",
+            "unit": "ml",
+            "people": 1,
+            "intake_days": 51,
+            "segments": [
+              {
+                "label": "1",
+                "daily_quantity_per_person": "2",
+                "intake_days": 51,
+                "total_quantity": "102"
+              }
+            ],
+            "package_quantity": "30",
+            "total_quantity": "102",
+            "remaining_quantity": "0",
+            "quantity_to_buy": "102",
+            "packages_to_buy": 4,
+            "quantity_after_course": "18",
+            "warnings": [],
+            "full_intake_days_per_package": 15
+          }
+        }
+      ],
+      "daily_quantity": "2",
+      "intake_days": 51,
+      "expected_catalogue_packages": {
+        "packages": 4
+      },
+      "catalogue_package_count_matches": true
+    }
+  ],
+  "stock_only_not_course_authorization": true,
+  "stock_use_rules": [
+    "Дни расчёта означают приёмные дни для этой арифметики. Они не разрешают непрерывный курс, повторение или сочетание.",
+    "Если есть индивидуальный календарь, перерывы, титрация, остаток или другая фасовка, пересчитать по ним.",
+    "Сценарии 91 дня и докупки базы на восстановление условные; не заменяют правило продолжения из остатка.",
+    "Свежая читаемая маркировка точной версии товара может отличаться от снимка; сравнить перед рекомендацией."
+  ],
+  "important_limit": "Взаимоисключающие ветки не складываются. 51 приёмный день в расчёте запаса не подтверждает длительность производителя. Не строить тройную схему из неизвестных долей proprietary blends."
+}
